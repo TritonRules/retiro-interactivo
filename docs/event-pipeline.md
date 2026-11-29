@@ -2,7 +2,7 @@
 
 ## Flujo
 
-1. `events:collect` — descarga Madrid Open Data (UA identificable, timeout, reintentos, caché en `automation/cache/`). Un fetch fallido o `--offline` marca `complete: false` y **no** acredita `lastCheckedAt`.
+1. `events:collect` — descarga Madrid Open Data (UA identificable, timeout, reintentos, caché en `automation/cache/`). Un fetch fallido o `--offline` marca `complete: false` y **no** acredita `lastCheckedAt`. Si el JSON municipal trae caracteres de control (por ejemplo un salto de línea) sin escapar dentro de una cadena, se reparan para poder parsearlo; un JSON irrecuperable sigue contando como recolección incompleta.
 2. Normalización + filtrado geográfico (`automation/normalizers/normalize-events.mjs`). Zona `Europe/Madrid` con reglas IANA, no offset por mes. Ver `docs/iteracion-1/contrato-temporal.md`.
 3. Deduplicación por `sourceEventId` (fusión de exclusiones) y fingerprint título+sede+día+hora (un segundo pase no se borra).
 4. Validación Zod (`automation/validators/validate-events.mjs` y `src/utils/validateEvents.ts`).

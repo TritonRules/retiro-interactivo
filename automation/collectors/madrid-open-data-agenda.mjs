@@ -5,6 +5,7 @@
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseJsonAllowingRawControlChars } from '../lib/parse-json.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '../..');
@@ -46,7 +47,8 @@ async function fetchWithRetry(url, attempts = 3) {
       });
       clearTimeout(timer);
       if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
-      return await res.json();
+      const body = await res.text();
+      return parseJsonAllowingRawControlChars(body, { warn: console.warn });
     } catch (error) {
       lastError = error;
       const backoff = 500 * 2 ** i;
