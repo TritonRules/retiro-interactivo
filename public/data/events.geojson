@@ -6,42 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50454112",
-        "slug": "4-encuentro-ser-etica-tres-cosas-hay-en-la-vida-salud-dinero-y-amor-5045",
-        "title": "4º Encuentro SER Ética. Tres cosas hay en la vida: salud, dinero y amor",
-        "startAt": "2026-11-12T10:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.68618,
-          40.409435
-        ]
-      },
-      "properties": {
-        "id": "evt-50346030",
-        "slug": "90-anos-de-la-declaracion-del-parque-del-retiro-como-bien-de-interes-cul",
-        "title": "90 años de la declaración del Parque del Retiro como Bien de Interés Cultural",
-        "startAt": "2026-07-01T10:00:00+02:00",
-        "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -60,15 +24,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50125274",
+        "slug": "acto-de-entrega-del-premio-de-poesia-francisco-de-quevedo-2026-50125274",
+        "title": "Acto de entrega del Premio de Poesía Francisco de Quevedo 2026",
+        "startAt": "2026-12-09T19:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50478643",
+        "slug": "alas-un-cuento-de-luces-y-sombras-50478643",
+        "title": "Alas, un cuento de luces y sombras",
+        "startAt": "2026-12-28T00:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6866962,
           40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50425902",
-        "slug": "alicia-en-el-pais-de-las-maravillas-50425902",
-        "title": "Alicia en el país de las maravillas",
-        "startAt": "2026-11-21T12:30:00+01:00",
+        "id": "evt-50477257",
+        "slug": "animales-50477257",
+        "title": "Animales",
+        "startAt": "2026-12-24T12:30:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
       }
@@ -83,10 +83,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50146209",
-        "slug": "aqui-nunca-pasa-nada-50146209",
-        "title": "Aquí nunca pasa nada",
-        "startAt": "2026-11-21T18:30:00+01:00",
+        "id": "evt-50488525",
+        "slug": "canta-navidad-2026-50488525",
+        "title": "Canta Navidad 2026",
+        "startAt": "2026-12-19T12:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -96,17 +96,89 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50322562",
-        "slug": "caos-50322562",
-        "title": "Caos",
-        "startAt": "2026-11-01T19:00:00+01:00",
+        "id": "evt-50477204",
+        "slug": "chinchulina-y-el-ruisenor-de-la-china-50477204",
+        "title": "Chinchulina y el Ruiseñor de la China",
+        "startAt": "2027-01-05T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50490539",
+        "slug": "ciclo-comprender-el-antiguo-egipto-campesino-y-territorio-50490539",
+        "title": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
+        "startAt": "2026-12-01T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50477223",
+        "slug": "circoland-50477223",
+        "title": "CircOland",
+        "startAt": "2027-01-02T00:00:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50477254",
+        "slug": "clasicos-de-jordi-bertran-50477254",
+        "title": "Clásicos de Jordi Bertran",
+        "startAt": "2026-12-27T12:30:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50477251",
+        "slug": "clic-clac-mu-50477251",
+        "title": "Clic, Clac, Mú!",
+        "startAt": "2026-12-27T18:00:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -137,10 +209,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50322790",
-        "slug": "concierto-de-otono-50322790",
-        "title": "Concierto de otoño",
-        "startAt": "2026-11-13T19:00:00+01:00",
+        "id": "evt-50322778",
+        "slug": "concierto-de-alumnado-de-piano-cpm-joaquin-turina-50322778",
+        "title": "Concierto de alumnado de piano CPM Joaquín Turina",
+        "startAt": "2026-11-29T12:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -155,10 +227,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50145704",
-        "slug": "concierto-de-piano-50145704",
-        "title": "Concierto de piano",
-        "startAt": "2026-11-22T19:00:00+01:00",
+        "id": "evt-50486146",
+        "slug": "concierto-de-piano-especial-navidad-50486146",
+        "title": "Concierto de piano. Especial Navidad",
+        "startAt": "2026-12-12T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -168,53 +240,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6835,
-          40.4155
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50444475",
-        "slug": "conoce-una-estacion-de-vigilancia-de-la-calidad-del-aire-cabana-de-la-ro",
-        "title": "Conoce una Estación de Vigilancia de la Calidad del Aire (Cabaña de la Rosaleda. Parque de El Retiro)",
-        "startAt": "2026-11-11T10:30:00+01:00",
+        "id": "evt-50498207",
+        "slug": "concierto-luces-de-vispera-50498207",
+        "title": "Concierto 'Luces de víspera'",
+        "startAt": "2026-12-13T12:00:00+01:00",
         "status": "published",
-        "venue": "Jardines de El Buen Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6835,
-          40.4155
-        ]
-      },
-      "properties": {
-        "id": "evt-50105660",
-        "slug": "conoce-una-estacion-de-vigilancia-de-la-calidad-del-aire-cabana-de-la-ro-2",
-        "title": "Conoce una Estación de Vigilancia de la Calidad del Aire (Cabaña de la Rosaleda. Parque de El Retiro)",
-        "startAt": "2026-10-30T10:30:00+01:00",
-        "status": "published",
-        "venue": "Jardines de El Buen Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50322662",
-        "slug": "consecuencias-juridicas-y-economicas-de-la-musica-sintetica-50322662",
-        "title": "Consecuencias jurídicas y económicas de la música sintética",
-        "startAt": "2026-11-17T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -240,17 +276,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50462356",
-        "slug": "e-stato-cosi-50462356",
-        "title": "È Stato Cosí",
-        "startAt": "2026-11-08T19:00:00+01:00",
+        "id": "evt-50477226",
+        "slug": "el-bistro-de-julieta-50477226",
+        "title": "El Bistró de Julieta",
+        "startAt": "2026-12-31T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -276,17 +312,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50454169",
-        "slug": "el-joven-fionn-el-troll-de-las-estrellas-de-ezao-50454169",
-        "title": "El joven Fionn. El troll de las estrellas de Ezao",
-        "startAt": "2026-11-13T18:00:00+01:00",
+        "id": "evt-50477245",
+        "slug": "el-conejito-que-queria-bizcocho-50477245",
+        "title": "El conejito que quería bizcocho",
+        "startAt": "2026-12-28T12:30:00+01:00",
         "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -294,17 +330,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50147279",
-        "slug": "el-peluquero-y-su-guitarra-50147279",
-        "title": "El peluquero y su guitarra",
-        "startAt": "2026-11-24T19:00:00+01:00",
+        "id": "evt-50477201",
+        "slug": "el-mejor-regalo-de-los-reyes-magos-50477201",
+        "title": "El mejor regalo de los Reyes Magos",
+        "startAt": "2027-01-04T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50478653",
+        "slug": "el-principe-que-no-sabia-jugar-50478653",
+        "title": "El príncipe que no sabía jugar",
+        "startAt": "2026-12-29T17:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -321,6 +375,24 @@
         "slug": "el-traje-nuevo-del-emperador-50430426",
         "title": "El traje nuevo del emperador",
         "startAt": "2026-12-19T12:30:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50478655",
+        "slug": "elmer-el-elefante-de-colores-50478655",
+        "title": "Elmer, el elefante de colores",
+        "startAt": "2026-12-29T12:30:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
       }
@@ -348,17 +420,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50147338",
-        "slug": "festival-latina-50147338",
-        "title": "Festival + Latina",
-        "startAt": "2026-10-31T19:00:00+01:00",
+        "id": "evt-50250307",
+        "slug": "escenas-de-microteatro-50250307",
+        "title": "Escenas de microteatro",
+        "startAt": "2026-11-30T19:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -371,11 +443,11 @@
         ]
       },
       "properties": {
-        "id": "evt-50467376",
-        "slug": "historia-de-halloween-50467376",
-        "title": "Historia de Halloween",
-        "startAt": "2026-10-29T11:00:00+01:00",
-        "status": "expired",
+        "id": "evt-50487409",
+        "slug": "escritura-del-yo-50487409",
+        "title": "Escritura del Yo",
+        "startAt": "2026-11-30T19:00:00+01:00",
+        "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -389,10 +461,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50265531",
-        "slug": "iv-edicion-festival-alicia-de-larrocha-50265531",
-        "title": "IV Edición Festival Alicia de Larrocha",
-        "startAt": "2026-11-14T19:00:00+01:00",
+        "id": "evt-50487571",
+        "slug": "hodie-50487571",
+        "title": "Hodie",
+        "startAt": "2026-12-08T20:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -402,17 +474,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6866962,
-          40.4187197
+          -3.6840988,
+          40.4192106
         ]
       },
       "properties": {
-        "id": "evt-50425896",
-        "slug": "kukuryku-50425896",
-        "title": "Kukuryku",
-        "startAt": "2026-11-07T12:30:00+01:00",
+        "id": "evt-50487543",
+        "slug": "ileana-mora-canta-a-la-navidad-del-retiro-50487543",
+        "title": "Ileana Mora canta a la Navidad del Retiro",
+        "startAt": "2026-12-29T19:00:00+01:00",
         "status": "published",
-        "venue": "Teatro de Títeres de El Retiro"
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50478500",
+        "slug": "imaginando-las-cuatro-estaciones-50478500",
+        "title": "Imaginando las cuatro estaciones",
+        "startAt": "2027-01-02T18:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-50174257",
+        "slug": "iniciacion-a-la-fotografia-de-naturaleza-50174257",
+        "title": "Iniciación a la Fotografía de naturaleza",
+        "startAt": "2026-12-11T10:30:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50489540",
+        "slug": "instrumentos-occidentales-y-orientales-un-encuentro-musical-entre-cultur",
+        "title": "Instrumentos occidentales y orientales: un encuentro musical entre culturas",
+        "startAt": "2026-11-28T12:00:00+01:00",
+        "status": "expired",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -429,7 +555,7 @@
         "slug": "la-charo-celebracion-ancestral-retiro-50368535",
         "title": "La Charo, celebración ancestral - Retiro",
         "startAt": "2026-11-28T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -438,53 +564,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50289767",
-        "slug": "la-generacion-del-27-la-palabra-y-el-verso-50289767",
-        "title": "La Generación del 27. La palabra y el verso.",
-        "startAt": "2026-11-08T12:00:00+01:00",
+        "id": "evt-50477260",
+        "slug": "la-ratita-presumida-50477260",
+        "title": "La ratita presumida",
+        "startAt": "2026-12-23T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50289806",
-        "slug": "la-maga-bu-50289806",
-        "title": "La Maga Bu",
-        "startAt": "2026-11-22T00:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50147284",
-        "slug": "la-musica-de-las-palabras-50147284",
-        "title": "La música de las palabras",
-        "startAt": "2026-11-20T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -510,17 +600,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.68618,
-          40.409435
+          -3.6835,
+          40.4155
         ]
       },
       "properties": {
-        "id": "evt-50343647",
-        "slug": "los-mas-pequenos-tambien-plantamos-50343647",
-        "title": "Los más pequeños también plantamos",
-        "startAt": "2026-11-01T11:00:00+01:00",
+        "id": "evt-50069849",
+        "slug": "los-sonidos-de-madrid-50069849",
+        "title": "Los sonidos de Madrid",
+        "startAt": "2026-12-05T10:30:00+01:00",
         "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
+        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -528,17 +618,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.68618,
-          40.409435
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50431986",
-        "slug": "los-mas-pequenos-tambien-plantamos-50431986",
-        "title": "Los más pequeños también plantamos",
-        "startAt": "2026-11-23T11:00:00+01:00",
+        "id": "evt-50477229",
+        "slug": "madriguera-50477229",
+        "title": "Madriguera",
+        "startAt": "2026-12-30T00:00:00+01:00",
         "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -546,17 +636,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50146160",
-        "slug": "madrid-a-tempo-50146160",
-        "title": "Madrid a Tempo",
-        "startAt": "2026-11-01T12:00:00+01:00",
+        "id": "evt-50430468",
+        "slug": "maraton-iberoamericana-de-lectura-2026-50430468",
+        "title": "Maratón Iberoamericana de Lectura 2026",
+        "startAt": "2026-12-01T10:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -564,53 +654,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50322881",
-        "slug": "mar-berlanga-y-su-escuela-50322881",
-        "title": "Mar Berlanga y su escuela",
-        "startAt": "2026-11-14T12:00:00+01:00",
+        "id": "evt-50492678",
+        "slug": "muestra-crea-2026-50492678",
+        "title": "Muestra CREA 2026",
+        "startAt": "2026-11-28T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.68618,
-          40.409435
-        ]
-      },
-      "properties": {
-        "id": "evt-50343645",
-        "slug": "mari-la-mariquita-50343645",
-        "title": "Mari la mariquita",
-        "startAt": "2026-11-15T11:00:00+01:00",
-        "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50289667",
-        "slug": "mas-vivos-que-nunca-50289667",
-        "title": "Más vivos que nunca",
-        "startAt": "2026-11-19T18:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -636,34 +690,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50174266",
-        "slug": "pequenos-cientificos-fisica-y-quimica-50174266",
-        "title": "Pequeños científicos: Física y química",
-        "startAt": "2026-11-08T11:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6789381,
           40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50451751",
-        "slug": "presentacion-de-la-coleccion-talento-y-exilio-la-diaspora-del-conocimien",
-        "title": "Presentación de la colección 'Talento y exilio: la diáspora del conocimiento'",
-        "startAt": "2026-10-29T19:00:00+01:00",
-        "status": "expired",
+        "id": "evt-50477207",
+        "slug": "museo-de-ciencias-poco-naturales-50477207",
+        "title": "Museo de ciencias poco naturales",
+        "startAt": "2027-01-04T16:30:00+01:00",
+        "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -677,12 +713,66 @@
         ]
       },
       "properties": {
-        "id": "evt-50147340",
-        "slug": "requiem-por-un-sueno-50147340",
-        "title": "Réquiem por un sueño",
-        "startAt": "2026-11-03T17:00:00+01:00",
+        "id": "evt-50487541",
+        "slug": "nostalgia-del-tiempo-50487541",
+        "title": "Nostalgia del tiempo",
+        "startAt": "2026-12-28T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50478659",
+        "slug": "oceanicas-pioneras-de-la-oceanografia-50478659",
+        "title": "OCEÁNICAS: pioneras de la oceanografía",
+        "startAt": "2026-11-10T00:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50477232",
+        "slug": "peneque-el-sueno-de-los-titeres-50477232",
+        "title": "Peneque, el sueño de los títeres",
+        "startAt": "2026-12-30T12:30:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6866962,
+          40.4187197
+        ]
+      },
+      "properties": {
+        "id": "evt-50477248",
+        "slug": "perez-una-aventura-sin-dientes-50477248",
+        "title": "Pérez, una aventura sin dientes",
+        "startAt": "2026-12-26T12:30:00+01:00",
+        "status": "published",
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -695,10 +785,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50289724",
-        "slug": "rompe-el-silencio-50289724",
-        "title": "Rompe el silencio",
-        "startAt": "2026-11-25T19:00:00+01:00",
+        "id": "evt-50487544",
+        "slug": "recital-poetico-pianistico-50487544",
+        "title": "Recital poético-pianístico",
+        "startAt": "2026-12-30T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -708,107 +798,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
+          -3.6866962,
+          40.4187197
         ]
       },
       "properties": {
-        "id": "evt-50147445",
-        "slug": "semana-santa-de-cartagena-ritual-simbolo-y-comunidad-50147445",
-        "title": "Semana Santa de Cartagena: ritual, símbolo y comunidad",
-        "startAt": "2026-11-10T19:00:00+01:00",
+        "id": "evt-50477220",
+        "slug": "rojo-50477220",
+        "title": "Rojo",
+        "startAt": "2027-01-03T12:30:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50173923",
-        "slug": "senda-guiada-conoce-los-pavos-reales-del-parque-del-retiro-50173923",
-        "title": "Senda guiada 'Conoce los pavos reales del Parque del Retiro'",
-        "startAt": "2026-11-06T16:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50173965",
-        "slug": "senda-guiada-especies-exoticas-en-el-parque-del-retiro-50173965",
-        "title": "Senda guiada 'Especies exóticas en el Parque del Retiro'",
-        "startAt": "2026-11-20T00:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50148218",
-        "slug": "senda-guiada-las-aves-del-retiro-iniciacion-a-la-ornitologia-50148218",
-        "title": "Senda guiada 'Las aves del Retiro: iniciación a la Ornitología'",
-        "startAt": "2026-11-13T00:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50174274",
-        "slug": "senda-guiada-las-maravillas-del-retiro-50174274",
-        "title": "Senda guiada 'Las maravillas del Retiro'",
-        "startAt": "2026-11-07T10:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50173945",
-        "slug": "senda-guiada-los-frutos-del-otono-50173945",
-        "title": "Senda guiada 'Los frutos del otoño'",
-        "startAt": "2026-10-30T00:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
+        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -827,60 +827,6 @@
         "startAt": "2026-11-01T10:00:00+01:00",
         "status": "published",
         "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50148887",
-        "slug": "senda-descubriendo-los-frutos-del-otono-50148887",
-        "title": "Senda 'Descubriendo los frutos del otoño'",
-        "startAt": "2026-10-31T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50150274",
-        "slug": "sesiones-tematicas-de-huerto-50150274",
-        "title": "Sesiones temáticas de huerto",
-        "startAt": "2026-11-19T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.68618,
-          40.409435
-        ]
-      },
-      "properties": {
-        "id": "evt-11771345",
-        "slug": "taller-de-comederos-para-aves-11771345",
-        "title": "Taller de comederos para aves",
-        "startAt": "2026-11-15T11:00:00+01:00",
-        "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
       }
     },
     {
@@ -924,17 +870,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.68618,
-          40.409435
+          -3.6835,
+          40.4155
         ]
       },
       "properties": {
-        "id": "evt-11970930",
-        "slug": "taller-de-huerto-familiar-11970930",
-        "title": "Taller de huerto familiar",
-        "startAt": "2026-11-08T11:00:00+01:00",
+        "id": "evt-12756707",
+        "slug": "taller-de-consumo-y-etiquetado-12756707",
+        "title": "Taller de consumo y etiquetado",
+        "startAt": "2026-12-10T10:30:00+01:00",
         "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
+        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -978,6 +924,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-12756725",
+        "slug": "taller-el-ruido-de-mi-calle-12756725",
+        "title": "Taller El ruido de mi calle",
+        "startAt": "2026-12-04T10:30:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6789381,
           40.4167401
         ]
@@ -996,35 +960,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50148970",
-        "slug": "taller-iniciacion-a-la-astronomia-50148970",
-        "title": "Taller 'Iniciación a la astronomía'",
-        "startAt": "2026-11-22T11:00:00+01:00",
+        "id": "evt-50328610",
+        "slug": "taller-sobre-la-escritura-del-yo-50328610",
+        "title": "Taller sobre 'La Escritura del Yo'",
+        "startAt": "2026-12-01T18:00:00+01:00",
         "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50174252",
-        "slug": "taller-pequenos-cientificos-50174252",
-        "title": "Taller 'Pequeños científicos'",
-        "startAt": "2026-11-07T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -1037,28 +983,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50266169",
-        "slug": "tapirulan-50266169",
-        "title": "Tapirulan",
-        "startAt": "2026-11-06T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50146307",
-        "slug": "toc-toc-50146307",
-        "title": "Toc-Toc",
-        "startAt": "2026-11-15T16:30:00+01:00",
+        "id": "evt-50477210",
+        "slug": "un-rayo-de-luz-50477210",
+        "title": "Un rayo de luz",
+        "startAt": "2027-01-03T18:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
@@ -1079,24 +1007,6 @@
         "startAt": "2026-11-30T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6866962,
-          40.4187197
-        ]
-      },
-      "properties": {
-        "id": "evt-50425893",
-        "slug": "variete-halloween-50425893",
-        "title": "Varieté Halloween",
-        "startAt": "2026-10-31T12:30:00+01:00",
-        "status": "published",
-        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -1140,96 +1050,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50173921",
-        "slug": "visita-guiada-a-la-casa-de-campo-zona-lago-50173921",
-        "title": "Visita guiada a la Casa de Campo. Zona Lago",
-        "startAt": "2026-10-28T10:30:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50173958",
-        "slug": "visita-guiada-a-la-fuente-del-berro-50173958",
-        "title": "Visita guiada a la Fuente del Berro",
-        "startAt": "2026-11-18T10:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50148204",
-        "slug": "visita-guiada-al-campo-del-moro-50148204",
-        "title": "Visita guiada al Campo del Moro",
-        "startAt": "2026-11-04T10:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50145563",
-        "slug": "xii-ciclo-de-cine-y-bioetica-50145563",
-        "title": "XII Ciclo de Cine y Bioética",
-        "startAt": "2026-10-05T17:00:00+02:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50235439",
-        "slug": "xxviii-festival-internacional-coma-26-50235439",
-        "title": "XXVIII Festival Internacional COMA'26",
-        "startAt": "2026-11-07T12:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -1239,26 +1059,8 @@
         "slug": "yerma-50265465",
         "title": "Yerma",
         "startAt": "2026-11-28T12:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50174281",
-        "slug": "yincana-explorando-el-retiro-con-brujula-50174281",
-        "title": "Yincana 'Explorando el Retiro con brújula'",
-        "startAt": "2026-11-14T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
     {
@@ -1284,51 +1086,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50434551",
-        "slug": "yincana-el-jardin-de-los-sentidos-50434551",
-        "title": "Yincana 'El jardín de los sentidos'",
-        "startAt": "2026-11-21T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50288425",
-        "slug": "yincana-hoja-a-hoja-50288425",
-        "title": "Yincana 'hoja a hoja'",
-        "startAt": "2026-11-15T11:00:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6789381,
           40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50462340",
-        "slug": "azul-amarillo-danubio-un-viaje-en-vespa-hacia-el-corazon-de-europa-de-j",
-        "title": "'Azul, Amarillo, Danubio. Un viaje en Vespa hacia el corazón de Europa', de José Suárez",
-        "startAt": "2026-11-12T19:00:00+01:00",
+        "id": "evt-50498145",
+        "slug": "historias-de-navidad-50498145",
+        "title": "'Historias de Navidad'",
+        "startAt": "2026-12-11T19:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
@@ -1343,10 +1109,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50467412",
-        "slug": "cambios-medioambientales-en-la-geoestrategia-de-los-oceanos-por-alberto",
-        "title": "'Cambios medioambientales en la geoestrategia de los océanos' por Alberto Carbajo",
-        "startAt": "2026-11-04T18:30:00+01:00",
+        "id": "evt-50484927",
+        "slug": "la-silla-de-galdos-con-marti-gironell-y-javier-sierra-50484927",
+        "title": "'La silla de Galdós',  con Martí Gironell y Javier Sierra",
+        "startAt": "2026-12-10T19:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
@@ -1361,10 +1127,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50454185",
-        "slug": "caminar-sobre-la-huellas-de-los-sabios-de-maria-angeles-diaz-sanchez-50",
-        "title": "'Caminar sobre la huellas de los sabios', de María Ángeles Díaz Sánchez",
-        "startAt": "2026-11-15T12:00:00+01:00",
+        "id": "evt-50489726",
+        "slug": "los-belliquercus-musgon-y-el-viaje-a-lo-desconocido-50489726",
+        "title": "'Los Belliquercus. Musgón y el viaje a lo desconocido'",
+        "startAt": "2026-12-11T18:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
@@ -1379,10 +1145,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50462331",
-        "slug": "como-piensan-la-ia-y-el-cerebro-por-jose-corrales-50462331",
-        "title": "'Cómo piensan la IA y el cerebro', por José Corrales",
-        "startAt": "2026-11-05T18:30:00+01:00",
+        "id": "evt-50490568",
+        "slug": "presentacion-del-libro-defiendete-y-taller-practico-50490568",
+        "title": "'Presentación del libro 'Defiéndete' y taller práctico",
+        "startAt": "2026-12-02T19:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
@@ -1397,154 +1163,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50403469",
-        "slug": "cuentos-de-empezar-y-no-terminar-con-pingui-50403469",
-        "title": "'Cuentos de empezar y no terminar' con Pingüi",
-        "startAt": "2026-10-28T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50449861",
-        "slug": "del-arte-de-escribir-al-goce-de-leer-de-carmen-s-caraballo-50449861",
-        "title": "'Del arte de escribir al goce de leer' de Carmen S. Caraballo",
-        "startAt": "2026-10-29T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50457908",
-        "slug": "detras-de-una-estrella-de-fernando-trias-de-bes-50457908",
-        "title": "'Detrás de una estrella' de Fernando Trías de Bes",
-        "startAt": "2026-11-04T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50456158",
-        "slug": "kumo-no-nagare-el-fluir-de-las-nubes-50456158",
-        "title": "'Kumo no nagare: El fluir de las nubes'",
-        "startAt": "2026-10-30T18:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50455446",
-        "slug": "quevedo-senor-de-letras-y-sombras-50455446",
-        "title": "'Quevedo. Señor de letras y sombras'",
-        "startAt": "2026-10-29T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50466650",
-        "slug": "repercusion-y-actualidad-de-la-crisis-de-ormuz-y-las-elecciones-en-eeuu",
-        "title": "'Repercusión y actualidad de la crisis de Ormuz y las elecciones en EEUU e Israel'",
-        "startAt": "2026-10-28T18:30:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50457870",
-        "slug": "tejiendo-unidos-sumando-vida-50457870",
-        "title": "'Tejiendo unidos sumando vida'",
-        "startAt": "2026-10-31T10:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50462336",
-        "slug": "cuando-dejo-la-vivienda-de-ser-un-hogar-la-crisis-de-la-vivienda-vista",
-        "title": "'¿Cuándo dejó la vivienda de ser un hogar? La crisis de la vivienda vista desde las ciencias sociales', con Javier Gil",
-        "startAt": "2026-11-05T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50291004",
-        "slug": "ciclo-comprender-el-antiguo-egipto-que-sabemos-50291004",
-        "title": "Ciclo 'Comprender el Antiguo Egipto': ¿Qué sabemos?",
-        "startAt": "2026-11-03T18:30:00+01:00",
+        "id": "evt-50372868",
+        "slug": "stone-soup-con-mamen-storyteller-50372868",
+        "title": "'Stone soup', con Mamen Storyteller",
+        "startAt": "2026-12-09T18:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }

@@ -1,79 +1,5 @@
 [
   {
-    "id": "evt-50454112",
-    "slug": "4-encuentro-ser-etica-tres-cosas-hay-en-la-vida-salud-dinero-y-amor-5045",
-    "title": "4º Encuentro SER Ética. Tres cosas hay en la vida: salud, dinero y amor",
-    "shortDescription": "4º Encuentro SER Ética. Tres cosas hay en la vida: salud, dinero y amor",
-    "startAt": "2026-11-12T10:00:00+01:00",
-    "endAt": "2026-11-12T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9dbbc27046851a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9dbbc27046851a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50454112",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-13T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50346030",
-    "slug": "90-anos-de-la-declaracion-del-parque-del-retiro-como-bien-de-interes-cul",
-    "title": "90 años de la declaración del Parque del Retiro como Bien de Interés Cultural",
-    "shortDescription": "90 años de la declaración del Parque del Retiro como Bien de Interés Cultural",
-    "startAt": "2026-07-01T10:00:00+02:00",
-    "endAt": "2026-10-31T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
-    "coordinates": [
-      -3.68618,
-      40.409435
-    ],
-    "category": "Exposiciones",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=df7bd881d7dfe910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=df7bd881d7dfe910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50346030",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:00"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-01T00:00:00+01:00",
-        "excludedDays": []
-      }
-    }
-  },
-  {
     "id": "evt-50104191",
     "slug": "93-salon-de-otono-50104191",
     "title": "93 Salón de Otoño",
@@ -92,7 +18,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=822beadf2652a910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50104191",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -117,12 +43,74 @@
     }
   },
   {
-    "id": "evt-50425902",
-    "slug": "alicia-en-el-pais-de-las-maravillas-50425902",
-    "title": "Alicia en el país de las maravillas",
-    "shortDescription": "Alicia en el país de las maravillas",
-    "startAt": "2026-11-21T12:30:00+01:00",
-    "endAt": "2026-11-22T23:59:00+01:00",
+    "id": "evt-50125274",
+    "slug": "acto-de-entrega-del-premio-de-poesia-francisco-de-quevedo-2026-50125274",
+    "title": "Acto de entrega del Premio de Poesía Francisco de Quevedo 2026",
+    "shortDescription": "Acto de entrega del Premio de Poesía Francisco de Quevedo 2026",
+    "startAt": "2026-12-09T19:00:00+01:00",
+    "endAt": "2026-12-09T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "ConcursosCertamenes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9a62037109d5a910VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9a62037109d5a910VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50125274",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-10T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50478643",
+    "slug": "alas-un-cuento-de-luces-y-sombras-50478643",
+    "title": "Alas, un cuento de luces y sombras",
+    "shortDescription": "Alas, un cuento de luces y sombras",
+    "startAt": "2026-12-28T00:00:00+01:00",
+    "endAt": "2026-12-28T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ec910a30aeaa1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ec910a30aeaa1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50478643",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-29T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "unknown",
+      "sessionTimes": []
+    }
+  },
+  {
+    "id": "evt-50477257",
+    "slug": "animales-50477257",
+    "title": "Animales",
+    "shortDescription": "Animales",
+    "startAt": "2026-12-24T12:30:00+01:00",
+    "endAt": "2026-12-24T23:59:00+01:00",
     "venue": "Teatro de Títeres de El Retiro",
     "coordinates": [
       -3.6866962,
@@ -132,58 +120,106 @@
     "audience": [
       "Familias"
     ],
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e125fa46443b0a10VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c3aeb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e125fa46443b0a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c3aeb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50425902",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-23T00:00:00+01:00",
+    "sourceEventId": "50477257",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-25T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
         "12:30"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-23T00:00:00+01:00",
-        "excludedDays": []
-      }
+      ]
     }
   },
   {
-    "id": "evt-50146209",
-    "slug": "aqui-nunca-pasa-nada-50146209",
-    "title": "Aquí nunca pasa nada",
-    "shortDescription": "Teatro en conmemoración del 25N. Compañía: Teatro sin papeles. Intérpretes: Olga Compte y Susana Álvarez. Dirección: Moisés Mato. Edad recomendada: público adulto. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar afor",
-    "startAt": "2026-11-21T18:30:00+01:00",
-    "endAt": "2026-11-21T23:59:00+01:00",
+    "id": "evt-50488525",
+    "slug": "canta-navidad-2026-50488525",
+    "title": "Canta Navidad 2026",
+    "shortDescription": "Música Escuela Coral de Madrid Director: José Mena Polo Piano: Manuel Pacheco Entradas gratuitas en la taquilla del Centro Cultural desde 1 hora antes. Máximo 2 entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-19T12:00:00+01:00",
+    "endAt": "2026-12-19T23:59:00+01:00",
     "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
       -3.6840988,
       40.4192106
     ],
-    "category": "TeatroPerformance",
+    "category": "FiestasNavidadesReyes",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d2f4832f37fba910VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7323e9e5669e1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d2f4832f37fba910VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7323e9e5669e1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50146209",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-22T00:00:00+01:00",
+    "sourceEventId": "50488525",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-20T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477204",
+    "slug": "chinchulina-y-el-ruisenor-de-la-china-50477204",
+    "title": "Chinchulina y el Ruiseñor de la China",
+    "shortDescription": "Chinchulina y el Ruiseñor de la China",
+    "startAt": "2027-01-05T12:30:00+01:00",
+    "endAt": "2027-01-05T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=53cbb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=53cbb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477204",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-06T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50490539",
+    "slug": "ciclo-comprender-el-antiguo-egipto-campesino-y-territorio-50490539",
+    "title": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
+    "shortDescription": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
+    "startAt": "2026-12-01T18:30:00+01:00",
+    "endAt": "2026-12-01T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "ConferenciasColoquios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20a7fce8d73f1a10VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20a7fce8d73f1a10VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50490539",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-02T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -194,32 +230,96 @@
     }
   },
   {
-    "id": "evt-50322562",
-    "slug": "caos-50322562",
-    "title": "Caos",
-    "shortDescription": "Teatro Compañía: Patricia Berot Sinopsis: La obra mezcla dos obras de microteatro, ambas marcadas por la comedia y por un caos que rompe la tranquilidad de las protagonistas y pone su vida patas arribas. Ríe con las delicadas situaciones que se le presentan a nuestros personajes ",
-    "startAt": "2026-11-01T19:00:00+01:00",
-    "endAt": "2026-11-01T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "id": "evt-50477223",
+    "slug": "circoland-50477223",
+    "title": "CircOland",
+    "shortDescription": "CircOland",
+    "startAt": "2027-01-02T00:00:00+01:00",
+    "endAt": "2027-01-02T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
     "coordinates": [
-      -3.6840988,
-      40.4192106
+      -3.6866962,
+      40.4187197
     ],
-    "category": "TeatroPerformance",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=17ff484b7096e910VgnVCM100000891ecb1aRCRD",
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=982db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=17ff484b7096e910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=982db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50322562",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-02T00:00:00+01:00",
+    "sourceEventId": "50477223",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-03T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "unknown",
+      "sessionTimes": []
+    }
+  },
+  {
+    "id": "evt-50477254",
+    "slug": "clasicos-de-jordi-bertran-50477254",
+    "title": "Clásicos de Jordi Bertran",
+    "shortDescription": "Clásicos de Jordi Bertran",
+    "startAt": "2026-12-27T12:30:00+01:00",
+    "endAt": "2026-12-27T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae8eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae8eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477254",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "19:00"
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477251",
+    "slug": "clic-clac-mu-50477251",
+    "title": "Clic, Clac, Mú!",
+    "shortDescription": "Clic, Clac, Mú!",
+    "startAt": "2026-12-27T18:00:00+01:00",
+    "endAt": "2026-12-27T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=877eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=877eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477251",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-28T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "18:00"
       ]
     }
   },
@@ -242,7 +342,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=279fb54babf90a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50415948",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2027-06-24T00:00:00+02:00",
     "confidence": 0.9,
     "status": "published",
@@ -263,12 +363,12 @@
     }
   },
   {
-    "id": "evt-50322790",
-    "slug": "concierto-de-otono-50322790",
-    "title": "Concierto de otoño",
-    "shortDescription": "Concierto. Dirige: Jorge L. Benito Santamaría. Coro BBVA Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-13T19:00:00+01:00",
-    "endAt": "2026-11-13T23:59:00+01:00",
+    "id": "evt-50322778",
+    "slug": "concierto-de-alumnado-de-piano-cpm-joaquin-turina-50322778",
+    "title": "Concierto de alumnado de piano CPM Joaquín Turina",
+    "shortDescription": "Concierto. Alumnado de piano del CPM Joaquín Turnia Domingo 29 de noviembre a las 12:00 horas. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-11-29T12:00:00+01:00",
+    "endAt": "2026-11-29T23:59:00+01:00",
     "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
       -3.6840988,
@@ -276,13 +376,43 @@
     ],
     "category": "Musica",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=030b0775d496e910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5e47369e9396e910VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=030b0775d496e910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5e47369e9396e910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50322790",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-14T00:00:00+01:00",
+    "sourceEventId": "50322778",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-11-30T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50486146",
+    "slug": "concierto-de-piano-especial-navidad-50486146",
+    "title": "Concierto de piano. Especial Navidad",
+    "shortDescription": "Madrid a Tempo. Jóvenes + Clásicos. Con obras de Bach, Chopin, Brahms, Scarlatti, Rachamaninov. Intérpretes: Julio Flores, Bruno Rodríguez, Ofelia Cabello, Sergio Rastrilla y Mario Fernández. Horario: 19:00 a 20:00 horas. Reparto de entradas desde una hora antes en el centro cult",
+    "startAt": "2026-12-12T19:00:00+01:00",
+    "endAt": "2026-12-12T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=137349a64c4d1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=137349a64c4d1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50486146",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-13T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -293,122 +423,32 @@
     }
   },
   {
-    "id": "evt-50145704",
-    "slug": "concierto-de-piano-50145704",
-    "title": "Concierto de piano",
-    "shortDescription": "Música. Rodrigo Pérez Ortíz, pianista. Edad recomendada: Todos los públicos Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-22T19:00:00+01:00",
-    "endAt": "2026-11-22T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "id": "evt-50498207",
+    "slug": "concierto-luces-de-vispera-50498207",
+    "title": "Concierto 'Luces de víspera'",
+    "shortDescription": "Concierto 'Luces de víspera'",
+    "startAt": "2026-12-13T12:00:00+01:00",
+    "endAt": "2026-12-13T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
-      -3.6840988,
-      40.4192106
+      -3.6789381,
+      40.4167401
     ],
     "category": "Musica",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=91ee7f3291fba910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5336a39073c12a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=91ee7f3291fba910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5336a39073c12a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50145704",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-23T00:00:00+01:00",
+    "sourceEventId": "50498207",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50444475",
-    "slug": "conoce-una-estacion-de-vigilancia-de-la-calidad-del-aire-cabana-de-la-ro",
-    "title": "Conoce una Estación de Vigilancia de la Calidad del Aire (Cabaña de la Rosaleda. Parque de El Retiro)",
-    "shortDescription": "La importancia de la calidad del aire de nuestra ciudad, el aire que respiramos, ha tomado especial relevancia en los últimos tiempos. ¿Quieres saber cómo se mide esta calidad? El taller se compone de: Sesión teórica. Revisaremos que entendemos por aire o contaminación, y cómo se",
-    "startAt": "2026-11-11T10:30:00+01:00",
-    "endAt": "2026-11-11T23:59:00+01:00",
-    "venue": "Jardines de El Buen Retiro",
-    "coordinates": [
-      -3.6835,
-      40.4155
-    ],
-    "category": "ExcursionesItinerariosVisitas",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e0b86192e8511a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e0b86192e8511a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50444475",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-12T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50105660",
-    "slug": "conoce-una-estacion-de-vigilancia-de-la-calidad-del-aire-cabana-de-la-ro-2",
-    "title": "Conoce una Estación de Vigilancia de la Calidad del Aire (Cabaña de la Rosaleda. Parque de El Retiro)",
-    "shortDescription": "La importancia de la calidad del aire de nuestra ciudad, el aire que respiramos, ha tomado especial relevancia en los últimos tiempos. ¿Quieres saber cómo se mide esta calidad? El taller se compone de: Sesión teórica. Revisaremos que entendemos por aire o contaminación, y cómo se",
-    "startAt": "2026-10-30T10:30:00+01:00",
-    "endAt": "2026-10-30T23:59:00+01:00",
-    "venue": "Jardines de El Buen Retiro",
-    "coordinates": [
-      -3.6835,
-      40.4155
-    ],
-    "category": "ExcursionesItinerariosVisitas",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=52edc2dd3ba2a910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=52edc2dd3ba2a910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50105660",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-31T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50322662",
-    "slug": "consecuencias-juridicas-y-economicas-de-la-musica-sintetica-50322662",
-    "title": "Consecuencias jurídicas y económicas de la música sintética",
-    "shortDescription": "Conferencia. FORO DENAE Duración: 60 minutos Edad recomendada: público adulto. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-17T19:00:00+01:00",
-    "endAt": "2026-11-17T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20731efd3196e910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20731efd3196e910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50322662",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-18T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
+        "12:00"
       ]
     }
   },
@@ -431,7 +471,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=683260d8a95ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50148940",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -457,32 +497,35 @@
     }
   },
   {
-    "id": "evt-50462356",
-    "slug": "e-stato-cosi-50462356",
-    "title": "È Stato Cosí",
-    "shortDescription": "Danza. CFest X Edición 2026 Compagnia Francesca Selva/ConCorda Público: adulto Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-08T19:00:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "id": "evt-50477226",
+    "slug": "el-bistro-de-julieta-50477226",
+    "title": "El Bistró de Julieta",
+    "shortDescription": "El Bistró de Julieta",
+    "startAt": "2026-12-31T12:30:00+01:00",
+    "endAt": "2026-12-31T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
     "coordinates": [
-      -3.6840988,
-      40.4192106
+      -3.6866962,
+      40.4187197
     ],
-    "category": "DanzaBaile",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d4d5ddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8d3db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d4d5ddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8d3db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50462356",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
+    "sourceEventId": "50477226",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-01T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "19:00"
+        "12:30"
       ]
     }
   },
@@ -507,7 +550,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=46ddc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430430",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -534,12 +577,76 @@
     }
   },
   {
-    "id": "evt-50454169",
-    "slug": "el-joven-fionn-el-troll-de-las-estrellas-de-ezao-50454169",
-    "title": "El joven Fionn. El troll de las estrellas de Ezao",
-    "shortDescription": "El joven Fionn. El troll de las estrellas de Ezao",
-    "startAt": "2026-11-13T18:00:00+01:00",
-    "endAt": "2026-11-13T23:59:00+01:00",
+    "id": "evt-50477245",
+    "slug": "el-conejito-que-queria-bizcocho-50477245",
+    "title": "El conejito que quería bizcocho",
+    "shortDescription": "El conejito que quería bizcocho",
+    "startAt": "2026-12-28T12:30:00+01:00",
+    "endAt": "2026-12-28T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=515eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=515eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477245",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-29T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477201",
+    "slug": "el-mejor-regalo-de-los-reyes-magos-50477201",
+    "title": "El mejor regalo de los Reyes Magos",
+    "shortDescription": "El mejor regalo de los Reyes Magos",
+    "startAt": "2027-01-04T12:30:00+01:00",
+    "endAt": "2027-01-04T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=44abb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=44abb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477201",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-05T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50478653",
+    "slug": "el-principe-que-no-sabia-jugar-50478653",
+    "title": "El príncipe que no sabía jugar",
+    "shortDescription": "El príncipe que no sabía jugar",
+    "startAt": "2026-12-29T17:30:00+01:00",
+    "endAt": "2026-12-29T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
@@ -547,52 +654,23 @@
     ],
     "category": "CuentacuentosTiteresMarionetas",
     "audience": [
-      "Niños"
+      "Niños",
+      "Familias"
     ],
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=273bd74c48851a10VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b7960a30aeaa1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=273bd74c48851a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b7960a30aeaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50454169",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-14T00:00:00+01:00",
+    "sourceEventId": "50478653",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "18:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50147279",
-    "slug": "el-peluquero-y-su-guitarra-50147279",
-    "title": "El peluquero y su guitarra",
-    "shortDescription": "Música. Asociación de Amigos de los Jardines del Buen Retiro. Intérprete: Eladio Bies. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-24T19:00:00+01:00",
-    "endAt": "2026-11-24T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=1520e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=1520e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50147279",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-25T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
+        "17:30"
       ]
     }
   },
@@ -617,7 +695,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b12dc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430426",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -644,6 +722,40 @@
     }
   },
   {
+    "id": "evt-50478655",
+    "slug": "elmer-el-elefante-de-colores-50478655",
+    "title": "Elmer, el elefante de colores",
+    "shortDescription": "Elmer, el elefante de colores",
+    "startAt": "2026-12-29T12:30:00+01:00",
+    "endAt": "2026-12-29T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0e770a30aeaa1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0e770a30aeaa1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50478655",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-30T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
     "id": "evt-50221891",
     "slug": "enfermos-de-amor-50221891",
     "title": "Enfermos de amor",
@@ -662,7 +774,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5e05cff3cf74c910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50221891",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -674,86 +786,26 @@
     }
   },
   {
-    "id": "evt-50147338",
-    "slug": "festival-latina-50147338",
-    "title": "Festival + Latina",
-    "shortDescription": "Música Concierto y experiencia visual. Ícaro - Allin Alive Alberto Pereney Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-10-31T19:00:00+01:00",
-    "endAt": "2026-10-31T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=2026e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=2026e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50147338",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50467376",
-    "slug": "historia-de-halloween-50467376",
-    "title": "Historia de Halloween",
-    "shortDescription": "Historia de Halloween",
-    "startAt": "2026-10-29T11:00:00+01:00",
-    "endAt": "2026-10-29T23:59:00+01:00",
+    "id": "evt-50250307",
+    "slug": "escenas-de-microteatro-50250307",
+    "title": "Escenas de microteatro",
+    "shortDescription": "Escenas de microteatro",
+    "startAt": "2026-11-30T19:00:00+01:00",
+    "endAt": "2026-11-30T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
       40.4167401
     ],
-    "category": "CursosTalleres",
+    "category": "TeatroPerformance",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=48ec572797d71a10VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a284adeb6dc910VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=48ec572797d71a10VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a284adeb6dc910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50467376",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-30T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50265531",
-    "slug": "iv-edicion-festival-alicia-de-larrocha-50265531",
-    "title": "IV Edición Festival Alicia de Larrocha",
-    "shortDescription": "Música. Alumnos del profesor Francisco Fierro Edad recomendada: adultos. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-14T19:00:00+01:00",
-    "endAt": "2026-11-14T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a8d5e042bd42d910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a8d5e042bd42d910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50265531",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-15T00:00:00+01:00",
+    "sourceEventId": "50250307",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-01T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -764,51 +816,187 @@
     }
   },
   {
-    "id": "evt-50425896",
-    "slug": "kukuryku-50425896",
-    "title": "Kukuryku",
-    "shortDescription": "Kukuryku",
-    "startAt": "2026-11-07T12:30:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Teatro de Títeres de El Retiro",
+    "id": "evt-50487409",
+    "slug": "escritura-del-yo-50487409",
+    "title": "Escritura del Yo",
+    "shortDescription": "Escritura del Yo",
+    "startAt": "2026-11-30T19:00:00+01:00",
+    "endAt": "2026-11-30T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
-      -3.6866962,
-      40.4187197
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "ConferenciasColoquios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c9756f1cd34e1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c9756f1cd34e1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50487409",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-01T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50487571",
+    "slug": "hodie-50487571",
+    "title": "Hodie",
+    "shortDescription": "Música. Concierto Coro Nox Director: Alfonso Martín. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-08T20:00:00+01:00",
+    "endAt": "2026-12-08T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=240a72212b4e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=240a72212b4e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50487571",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-09T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "20:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50487543",
+    "slug": "ileana-mora-canta-a-la-navidad-del-retiro-50487543",
+    "title": "Ileana Mora canta a la Navidad del Retiro",
+    "shortDescription": "Música. Ilia, nacida en Venezuela, es cantante, compositora y productora, cuyo arte toca el alma y despierta profunda emociones e intensos sentimientos. Llega a Casa de Vacas con este musical para celebrar juntos estas fechas en el corazón de los Jardines del Buen Retiro. Reparto",
+    "startAt": "2026-12-29T19:00:00+01:00",
+    "endAt": "2026-12-29T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20cac942e84e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20cac942e84e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50487543",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-30T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50478500",
+    "slug": "imaginando-las-cuatro-estaciones-50478500",
+    "title": "Imaginando las cuatro estaciones",
+    "shortDescription": "Imaginando las cuatro estaciones",
+    "startAt": "2027-01-02T18:00:00+01:00",
+    "endAt": "2027-01-02T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
     ],
     "category": "CuentacuentosTiteresMarionetas",
     "audience": [
       "Niños",
       "Familias"
     ],
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=2ea4fa46443b0a10VgnVCM200000f921e388RCRD",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a98ac505bdaa1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=2ea4fa46443b0a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a98ac505bdaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50425896",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
+    "sourceEventId": "50478500",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-03T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "12:30"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-09T00:00:00+01:00",
-        "excludedDays": []
-      }
+        "18:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50174257",
+    "slug": "iniciacion-a-la-fotografia-de-naturaleza-50174257",
+    "title": "Iniciación a la Fotografía de naturaleza",
+    "shortDescription": "Taller presencial donde aprenderemos sobre los derechos y responsabilidades de los consumidores, del consumo sostenible y las etiquetas principales que podemos encontrar en la actualidad. Es un taller dividido en una sesión teórica y otra práctica para interiorizar los conocimien",
+    "startAt": "2026-12-11T10:30:00+01:00",
+    "endAt": "2026-12-11T23:59:00+01:00",
+    "venue": "Jardines de El Buen Retiro",
+    "coordinates": [
+      -3.6835,
+      40.4155
+    ],
+    "category": "CursosTalleres",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e4b164933864b910VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e4b164933864b910VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50174257",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-12T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "10:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50489540",
+    "slug": "instrumentos-occidentales-y-orientales-un-encuentro-musical-entre-cultur",
+    "title": "Instrumentos occidentales y orientales: un encuentro musical entre culturas",
+    "shortDescription": "Instrumentos occidentales y orientales: un encuentro musical entre culturas",
+    "startAt": "2026-11-28T12:00:00+01:00",
+    "endAt": "2026-11-28T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "Musica",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=fad51e2067ee1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=fad51e2067ee1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50489540",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-11-29T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "expired",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
+      ]
     }
   },
   {
@@ -830,10 +1018,10 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0ad305fabd29f910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50368535",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-29T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "published",
+    "status": "expired",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
@@ -842,95 +1030,34 @@
     }
   },
   {
-    "id": "evt-50289767",
-    "slug": "la-generacion-del-27-la-palabra-y-el-verso-50289767",
-    "title": "La Generación del 27. La palabra y el verso.",
-    "shortDescription": "Poesía, música y danza. Ponentes: Antonino Nieto Rodríguez, Juana Vázquez, Enrique Gracia Trinidad, Margarita Álvarez y Carlos D´Ors. Poetas: Amelia Serraller, Andrés Pinar, Eva Barro, Charo Pastor, Enrique Bazako, Margarita Campos y Victoria Olaya Magadán. Música: Theo Acedo (Gu",
-    "startAt": "2026-11-08T12:00:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "id": "evt-50477260",
+    "slug": "la-ratita-presumida-50477260",
+    "title": "La ratita presumida",
+    "shortDescription": "La ratita presumida",
+    "startAt": "2026-12-23T12:30:00+01:00",
+    "endAt": "2026-12-23T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
     "coordinates": [
-      -3.6840988,
-      40.4192106
+      -3.6866962,
+      40.4187197
     ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=99c65c4116fbd910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=99c65c4116fbd910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50289767",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50289806",
-    "slug": "la-maga-bu-50289806",
-    "title": "La Maga Bu",
-    "shortDescription": "Teatro infantil. Compañía: Ditirambo Sinopsis: Bu vive feliz en su castillo con sus plantas y sus infusiones hasta que un día descubre que hay alguien más que no deja de hacer travesuras y de descolocar todo lo que ella tiene bien ordenado. ¿Podrá descubrir quién es con la ayuda ",
-    "startAt": "2026-11-22T00:00:00+01:00",
-    "endAt": "2026-11-22T00:00:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "TeatroPerformance",
+    "category": "CuentacuentosTiteresMarionetas",
     "audience": [
-      "Niños"
+      "Familias"
     ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0575176cd6fbd910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=89deb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0575176cd6fbd910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=89deb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50289806",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-21T23:00:01.000Z",
+    "sourceEventId": "50477260",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-24T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "00:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50147284",
-    "slug": "la-musica-de-las-palabras-50147284",
-    "title": "La música de las palabras",
-    "shortDescription": "Concierto Recital con poemas de Juan Ramón Jiménez, Premio Nobel de Literatura 1956. Grupo Retablo. Intéprete: Mayte Domínguez. Piano y composición: Pablo Bethencourt. Abre el acto: Javier Mateo Hidalgo, poeta y escritor. Reparto de entradas desde una hora antes en el centro cult",
-    "startAt": "2026-11-20T19:00:00+01:00",
-    "endAt": "2026-11-20T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f520e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f520e77de60ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50147284",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-21T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
+        "12:30"
       ]
     }
   },
@@ -957,7 +1084,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a373caddd43d0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50431987",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-15T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -969,195 +1096,141 @@
     }
   },
   {
-    "id": "evt-50343647",
-    "slug": "los-mas-pequenos-tambien-plantamos-50343647",
-    "title": "Los más pequeños también plantamos",
-    "shortDescription": "Los más pequeños también plantamos",
-    "startAt": "2026-11-01T11:00:00+01:00",
-    "endAt": "2026-11-01T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
+    "id": "evt-50069849",
+    "slug": "los-sonidos-de-madrid-50069849",
+    "title": "Los sonidos de Madrid",
+    "shortDescription": "Taller presencial que consta de: Una primera parte teórica en la que se abordan los conceptos básicos del sonido, la percepción y el paisaje sonoro . Una parte práctica con un recorrido para interiorizar los conceptos aprendidos. Lugar de realización: la Cabaña de la Rosaleda en ",
+    "startAt": "2026-12-05T10:30:00+01:00",
+    "endAt": "2026-12-05T23:59:00+01:00",
+    "venue": "Jardines de El Buen Retiro",
     "coordinates": [
-      -3.68618,
-      40.409435
+      -3.6835,
+      40.4155
     ],
-    "category": "actividad",
+    "category": "CursosTalleres",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a35bf675499910VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a35bf675499910VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50069849",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-06T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "10:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477229",
+    "slug": "madriguera-50477229",
+    "title": "Madriguera",
+    "shortDescription": "Hora: Tres pases: 16:30 h, 17:30 h y 18:30 h. Duración: 30 minutos Lugar: Biblioteca Municipal Eugenio Trías Edad: A partir de 3 años Acceso mediante descarga previa de entrada gratuita desde el 28 de diciembre de 2026 a las 10 horas (Una vez iniciado el espectáculo no se permiti",
+    "startAt": "2026-12-30T00:00:00+01:00",
+    "endAt": "2026-12-30T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
     "audience": [
       "Niños",
       "Familias"
     ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7a70b2de0feee910VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ca4db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7a70b2de0feee910VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ca4db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50343647",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-02T00:00:00+01:00",
+    "sourceEventId": "50477229",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-31T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "unknown",
+      "sessionTimes": []
+    }
+  },
+  {
+    "id": "evt-50430468",
+    "slug": "maraton-iberoamericana-de-lectura-2026-50430468",
+    "title": "Maratón Iberoamericana de Lectura 2026",
+    "shortDescription": "Maratón Iberoamericana de Lectura 2026",
+    "startAt": "2026-12-01T10:00:00+01:00",
+    "endAt": "2026-12-01T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "ConferenciasColoquios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4d73c7fc21dc0a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4d73c7fc21dc0a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50430468",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-02T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "11:00"
+        "10:00"
       ]
     }
   },
   {
-    "id": "evt-50431986",
-    "slug": "los-mas-pequenos-tambien-plantamos-50431986",
-    "title": "Los más pequeños también plantamos",
-    "shortDescription": "Los más pequeños también plantamos",
-    "startAt": "2026-11-23T11:00:00+01:00",
-    "endAt": "2026-11-23T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
+    "id": "evt-50492678",
+    "slug": "muestra-crea-2026-50492678",
+    "title": "Muestra CREA 2026",
+    "shortDescription": "Muestra CREA 2026",
+    "startAt": "2026-11-28T12:30:00+01:00",
+    "endAt": "2026-11-29T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
     "coordinates": [
-      -3.68618,
-      40.409435
+      -3.6866962,
+      40.4187197
     ],
-    "category": "actividad",
+    "category": "CuentacuentosTiteresMarionetas",
     "audience": [
-      "Niños",
       "Familias"
     ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=6673caddd43d0a10VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=076967a2d4802a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=6673caddd43d0a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=076967a2d4802a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50431986",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-24T00:00:00+01:00",
+    "sourceEventId": "50492678",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50146160",
-    "slug": "madrid-a-tempo-50146160",
-    "title": "Madrid a Tempo",
-    "shortDescription": "Madrid a Tempo. Jóvenes + Clásicos en el Retiro Recital de piano. Intérprete: Marina Sánchez Viso Obras de: Claude Debussy, Enriqu Granados, Frédéric Chopin. Horario: de 12:00 a 13:00 horas. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por p",
-    "startAt": "2026-11-01T12:00:00+01:00",
-    "endAt": "2026-11-01T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5619832f37fba910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5619832f37fba910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50146160",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-02T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50322881",
-    "slug": "mar-berlanga-y-su-escuela-50322881",
-    "title": "Mar Berlanga y su escuela",
-    "shortDescription": "Música y danza en conmemoración del patrimonio musical español. Mar Berlanga y su escuela de baile y castañuelas. El espectáculo consiste en la interpretación de varias piezas de música clásica española que incluye un repertorio de canciones de zarzuela, una saeta, pasodoble y fl",
-    "startAt": "2026-11-14T12:00:00+01:00",
-    "endAt": "2026-11-14T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "DanzaBaile",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9ec51bbd9696e910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9ec51bbd9696e910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50322881",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-15T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50343645",
-    "slug": "mari-la-mariquita-50343645",
-    "title": "Mari la mariquita",
-    "shortDescription": "Mari la mariquita",
-    "startAt": "2026-11-15T11:00:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
-    "coordinates": [
-      -3.68618,
-      40.409435
-    ],
-    "category": "actividad",
-    "audience": [
-      "Niños",
-      "Familias"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=53cdb2de0feee910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=53cdb2de0feee910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50343645",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50289667",
-    "slug": "mas-vivos-que-nunca-50289667",
-    "title": "Más vivos que nunca",
-    "shortDescription": "Cine foro Cantalejo Dirigida: Alfredo J. Anzola. Guión: Laura Romero. Duración: 87 minutos. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-19T18:00:00+01:00",
-    "endAt": "2026-11-19T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "CineActividadesAudiovisuales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f52ad04694fbd910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f52ad04694fbd910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50289667",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-20T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:00"
-      ]
+        "12:30"
+      ],
+      "recurrence": {
+        "frequency": "WEEKLY",
+        "interval": 1,
+        "byDay": [
+          "MO",
+          "TU",
+          "WE",
+          "TH",
+          "FR",
+          "SA",
+          "SU"
+        ],
+        "untilExclusive": "2026-11-30T00:00:00+01:00",
+        "excludedDays": []
+      }
     }
   },
   {
@@ -1179,7 +1252,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5b5c2c4d6a9a9910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50080228",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-31T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1208,119 +1281,59 @@
     }
   },
   {
-    "id": "evt-50174266",
-    "slug": "pequenos-cientificos-fisica-y-quimica-50174266",
-    "title": "Pequeños científicos: Física y química",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Actividad dirigida a grupos familiares.. Domingo 8 de noviembre de 11:00 a 12:30 horas. Dirigido a: niños y niñas a partir de 8 años. Punto de encuentro: Aula Ambiental La",
-    "startAt": "2026-11-08T11:00:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "CursosTalleres",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c28764933864b910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c28764933864b910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50174266",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50451751",
-    "slug": "presentacion-de-la-coleccion-talento-y-exilio-la-diaspora-del-conocimien",
-    "title": "Presentación de la colección 'Talento y exilio: la diáspora del conocimiento'",
-    "shortDescription": "Presentación de la colección 'Talento y exilio: la diáspora del conocimiento'",
-    "startAt": "2026-10-29T19:00:00+01:00",
-    "endAt": "2026-10-29T23:59:00+01:00",
+    "id": "evt-50477207",
+    "slug": "museo-de-ciencias-poco-naturales-50477207",
+    "title": "Museo de ciencias poco naturales",
+    "shortDescription": "Museo de ciencias poco naturales",
+    "startAt": "2027-01-04T16:30:00+01:00",
+    "endAt": "2027-01-04T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
       40.4167401
     ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7457a5bb09441a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7457a5bb09441a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50451751",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-30T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50147340",
-    "slug": "requiem-por-un-sueno-50147340",
-    "title": "Réquiem por un sueño",
-    "shortDescription": "XII Ciclo de Cine y Bioética Película: Réquiem por un sueño. Miradas sobre la salud mental y la experiencia humana. Temática: Las adicciones. Presentación: Benjamín Herreros, Instituto de Ética Clínica Francisco Vallés. Introducción: Pilar Pinto, Universidad Complutense de Madrid",
-    "startAt": "2026-11-03T17:00:00+01:00",
-    "endAt": "2026-11-03T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
     ],
-    "category": "CineActividadesAudiovisuales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=eda6e77de60ca910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=09ebb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=eda6e77de60ca910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=09ebb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50147340",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-04T00:00:00+01:00",
+    "sourceEventId": "50477207",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "17:00"
+        "16:30"
       ]
     }
   },
   {
-    "id": "evt-50289724",
-    "slug": "rompe-el-silencio-50289724",
-    "title": "Rompe el silencio",
-    "shortDescription": "Teatro Adultos. Compañía: Susana Paz. Sinopsis: Tres personas anónimas, dos mujeres y un hombre, llegan a la sala de espera de Rompe el Silencio: un lugar experimental que acaba de crearse para que la gente pueda contar sus traumas más ocultos. Cada uno de esos personajes sufre u",
-    "startAt": "2026-11-25T19:00:00+01:00",
-    "endAt": "2026-11-25T23:59:00+01:00",
+    "id": "evt-50487541",
+    "slug": "nostalgia-del-tiempo-50487541",
+    "title": "Nostalgia del tiempo",
+    "shortDescription": "Música. Cantante, pianista y compositora, Edith Salazar llega a Casa de Vacas para presentarnos su nuevo trabajo discográfico, Nostalgia del tiempo, un regreso al piano en su dimensión más íntima. Como artista invitada le acompaña la bailarina Vanesa Gálvez, en un diálogo vivo en",
+    "startAt": "2026-12-28T19:00:00+01:00",
+    "endAt": "2026-12-28T23:59:00+01:00",
     "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
       -3.6840988,
       40.4192106
     ],
-    "category": "TeatroPerformance",
+    "category": "DanzaBaile",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=01665cb735fbd910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7768c942e84e1a10VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=01665cb735fbd910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7768c942e84e1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50289724",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-26T00:00:00+01:00",
+    "sourceEventId": "50487541",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-29T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -1331,222 +1344,26 @@
     }
   },
   {
-    "id": "evt-50147445",
-    "slug": "semana-santa-de-cartagena-ritual-simbolo-y-comunidad-50147445",
-    "title": "Semana Santa de Cartagena: ritual, símbolo y comunidad",
-    "shortDescription": "Conferencia. Ponente: Santi García Lorca Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-10T19:00:00+01:00",
-    "endAt": "2026-11-10T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "id": "evt-50478659",
+    "slug": "oceanicas-pioneras-de-la-oceanografia-50478659",
+    "title": "OCEÁNICAS: pioneras de la oceanografía",
+    "shortDescription": "OCEÁNICAS: pioneras de la oceanografía",
+    "startAt": "2026-11-10T00:00:00+01:00",
+    "endAt": "2026-11-30T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
-      -3.6840988,
-      40.4192106
+      -3.6789381,
+      40.4167401
     ],
-    "category": "ConferenciasColoquios",
+    "category": "Exposiciones",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=566cd441c61ca910VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=70f938b4efaa1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=566cd441c61ca910VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=70f938b4efaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50147445",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-11T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50173923",
-    "slug": "senda-guiada-conoce-los-pavos-reales-del-parque-del-retiro-50173923",
-    "title": "Senda guiada 'Conoce los pavos reales del Parque del Retiro'",
-    "shortDescription": "Itinerarios guiados por los Jardines del Buen Retiro dirigidos a público adulto. Descubre y observa a estos animales mientras aprendes sobre su biología, comportamiento y cómo se han adaptado a vivir en el Parque del Retiro, acercándote a ellos desde una mirada más atenta y respe",
-    "startAt": "2026-11-06T16:00:00+01:00",
-    "endAt": "2026-11-27T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4ce5b24e5754b910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4ce5b24e5754b910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50173923",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-28T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:00"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-28T00:00:00+01:00",
-        "excludedDays": [
-          "2026-11-13",
-          "2026-11-20"
-        ]
-      }
-    }
-  },
-  {
-    "id": "evt-50173965",
-    "slug": "senda-guiada-especies-exoticas-en-el-parque-del-retiro-50173965",
-    "title": "Senda guiada 'Especies exóticas en el Parque del Retiro'",
-    "shortDescription": "Itinerario guiado por los Jardines del Buen Retiro dirigidos a público adulto. Ruta enfocada a conocer y aprender sobre las especies exóticas y especies exóticas invasoras de plantas y animales que podemos encontrar en el Parque del Retiro. Viernes 20 de noviembre de 16:30 a 18:0",
-    "startAt": "2026-11-20T00:00:00+01:00",
-    "endAt": "2026-11-22T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e53eef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e53eef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50173965",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-23T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "unknown",
-      "sessionTimes": [],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-23T00:00:00+01:00",
-        "excludedDays": []
-      }
-    }
-  },
-  {
-    "id": "evt-50148218",
-    "slug": "senda-guiada-las-aves-del-retiro-iniciacion-a-la-ornitologia-50148218",
-    "title": "Senda guiada 'Las aves del Retiro: iniciación a la Ornitología'",
-    "shortDescription": "Itinerario guiado por los Jardines del Buen Retiro dirigidos a público adulto. Senda de observación y escucha para conocer las aves del Parque del Retiro e iniciarse en su observación e identificación. Viernes 13 de noviembre: de 16:30 a 18:00 horas. Sábado 14 de noviembre: 10:00",
-    "startAt": "2026-11-13T00:00:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=aa8d95a1d05ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=aa8d95a1d05ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50148218",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "unknown",
-      "sessionTimes": [],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-16T00:00:00+01:00",
-        "excludedDays": []
-      }
-    }
-  },
-  {
-    "id": "evt-50174274",
-    "slug": "senda-guiada-las-maravillas-del-retiro-50174274",
-    "title": "Senda guiada 'Las maravillas del Retiro'",
-    "shortDescription": "Itinerarios guiados por los Jardines del Buen Retiro dirigidos a público adulto. Ruta botánica e histórica enfocada a conocer los ejemplares de árboles singulares del Parque del Retiro. Sábado 7 de noviembre: 10:00 a 11:30 horas y de 12:00 a 13:30 horas. Domingo 8 de noviembre: 1",
-    "startAt": "2026-11-07T10:00:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4a684c9c7a64b910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4a684c9c7a64b910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50174274",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:00"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-09T00:00:00+01:00",
-        "excludedDays": []
-      }
-    }
-  },
-  {
-    "id": "evt-50173945",
-    "slug": "senda-guiada-los-frutos-del-otono-50173945",
-    "title": "Senda guiada 'Los frutos del otoño'",
-    "shortDescription": "Itinerario guiado por los Jardines del Buen Retiro dirigidos a público adulto. Ruta botánica centrada en conocer algunas de las especies del Parque del Retiro que producen frutos durante el otoño. Viernes 30 de octubre: de 16:30 a 18:00 horas. Sábado 31 de octubre: de 10:00 a 11:",
-    "startAt": "2026-10-30T00:00:00+01:00",
-    "endAt": "2026-10-31T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f4ebef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f4ebef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50173945",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-01T00:00:00+01:00",
+    "sourceEventId": "50478659",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-01T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -1564,9 +1381,135 @@
           "SA",
           "SU"
         ],
-        "untilExclusive": "2026-11-01T00:00:00+01:00",
+        "untilExclusive": "2026-12-01T00:00:00+01:00",
         "excludedDays": []
       }
+    }
+  },
+  {
+    "id": "evt-50477232",
+    "slug": "peneque-el-sueno-de-los-titeres-50477232",
+    "title": "Peneque, el sueño de los títeres",
+    "shortDescription": "Peneque, el sueño de los títeres",
+    "startAt": "2026-12-30T12:30:00+01:00",
+    "endAt": "2026-12-30T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=667db620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=667db620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477232",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-31T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477248",
+    "slug": "perez-una-aventura-sin-dientes-50477248",
+    "title": "Pérez, una aventura sin dientes",
+    "shortDescription": "Pérez, una aventura sin dientes",
+    "startAt": "2026-12-26T12:30:00+01:00",
+    "endAt": "2026-12-26T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=036eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=036eb620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477248",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-27T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50487544",
+    "slug": "recital-poetico-pianistico-50487544",
+    "title": "Recital poético-pianístico",
+    "shortDescription": "Un encuentro entre la poesía y la música, donde la palabra y el piano dialogan en un viaje emocional de versos y composiciones propias. La poeta Laura Codosero y el pianista y compositor Guillaume Jamard nos ofrecen este recital en Casa de Vacas, en el corazón de los Jardines del",
+    "startAt": "2026-12-30T19:00:00+01:00",
+    "endAt": "2026-12-30T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "RecitalesPresentacionesActosLiterarios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ccacc942e84e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ccacc942e84e1a10VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50487544",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-31T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50477220",
+    "slug": "rojo-50477220",
+    "title": "Rojo",
+    "shortDescription": "Rojo. Teatro de Títeres de El Retiro",
+    "startAt": "2027-01-03T12:30:00+01:00",
+    "endAt": "2027-01-03T23:59:00+01:00",
+    "venue": "Teatro de Títeres de El Retiro",
+    "coordinates": [
+      -3.6866962,
+      40.4187197
+    ],
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Familias"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3a1db620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3a1db620276a1a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50477220",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-04T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:30"
+      ]
     }
   },
   {
@@ -1588,7 +1531,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=92881a97f94bd910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50287004",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1617,99 +1560,6 @@
     }
   },
   {
-    "id": "evt-50148887",
-    "slug": "senda-descubriendo-los-frutos-del-otono-50148887",
-    "title": "Senda 'Descubriendo los frutos del otoño'",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Sábado 31 de octubre: de 16:30 a 18:00 horas. Dirigido a niños y niñas a partir de 8 años. Punto de encuentro: Aula Ambiental La Cabaña del Retiro. Inscripción: Se requier",
-    "startAt": "2026-10-31T16:30:00+01:00",
-    "endAt": "2026-10-31T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f0549985385ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f0549985385ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50148887",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50150274",
-    "slug": "sesiones-tematicas-de-huerto-50150274",
-    "title": "Sesiones temáticas de huerto",
-    "shortDescription": "Programa de sesiones independientes dirigidas a personas adultas interesadas en profundizar en diferentes temáticas relacionadas con el huerto, la alimentación sostenible, la biodiversidad y la relación entre las personas y el territorio. Cada sesión abordará un tema específico m",
-    "startAt": "2026-11-19T16:30:00+01:00",
-    "endAt": "2026-11-19T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=006afa263daca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=006afa263daca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50150274",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-20T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-11771345",
-    "slug": "taller-de-comederos-para-aves-11771345",
-    "title": "Taller de comederos para aves",
-    "shortDescription": "En los meses fríos nos vienen muchas aves insectívoras que aprovechan para buscar frutos y semillas de las que alimentarse. Pero los ecosistemas urbanos tienen pocos recursos de los que alimentarse. Como solución para mantener estas poblaciones proponemos la instalación de comede",
-    "startAt": "2026-11-15T11:00:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
-    "coordinates": [
-      -3.68618,
-      40.409435
-    ],
-    "category": "actividad",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7430ef951fa33810VgnVCM1000001d4a900aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7430ef951fa33810VgnVCM1000001d4a900aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "11771345",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
     "id": "evt-11771354",
     "slug": "taller-de-comederos-para-aves-11771354",
     "title": "Taller de comederos para aves",
@@ -1728,7 +1578,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ba51ef951fa33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771354",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1758,7 +1608,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=68d0ef951fa33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771349",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1770,32 +1620,32 @@
     }
   },
   {
-    "id": "evt-11970930",
-    "slug": "taller-de-huerto-familiar-11970930",
-    "title": "Taller de huerto familiar",
-    "shortDescription": "El huerto es una herramienta didáctica muy atractiva para trabajar la concienciación ambiental, los hábitos saludables y las relaciones sociales. Los más pequeños disfrutan en contacto con la tierra y aprenden valores como la responsabilidad y el trabajo colaborativo. Se realizar",
-    "startAt": "2026-11-08T11:00:00+01:00",
-    "endAt": "2026-11-08T23:59:00+01:00",
-    "venue": "Centro de Educación Ambiental El Retiro",
+    "id": "evt-12756707",
+    "slug": "taller-de-consumo-y-etiquetado-12756707",
+    "title": "Taller de consumo y etiquetado",
+    "shortDescription": "Taller presencial donde aprenderemos sobre los derechos y responsabilidades de los consumidores, del consumo sostenible y las etiquetas principales que podemos encontrar en la actualidad. Es un taller dividido en una sesión teórica y otra práctica para interiorizar los conocimien",
+    "startAt": "2026-12-10T10:30:00+01:00",
+    "endAt": "2026-12-10T23:59:00+01:00",
+    "venue": "Jardines de El Buen Retiro",
     "coordinates": [
-      -3.68618,
-      40.409435
+      -3.6835,
+      40.4155
     ],
-    "category": "actividad",
+    "category": "CursosTalleres",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4888815c82327810VgnVCM1000001d4a900aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c5e8d673f4756910VgnVCM2000001f4a900aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4888815c82327810VgnVCM1000001d4a900aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c5e8d673f4756910VgnVCM2000001f4a900aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "11970930",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-09T00:00:00+01:00",
+    "sourceEventId": "12756707",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "11:00"
+        "10:30"
       ]
     }
   },
@@ -1818,7 +1668,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=02d8815c82327810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11970931",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1848,7 +1698,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=80461f7a68a33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771303",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1856,6 +1706,36 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "11:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-12756725",
+    "slug": "taller-el-ruido-de-mi-calle-12756725",
+    "title": "Taller El ruido de mi calle",
+    "shortDescription": "Taller presencial que consta de: Una primera parte teórica en la que se abordan los conceptos básicos sobre contaminación acústica, su medición y gestión. Una parte práctica con un recorrido para interiorizar los conceptos aprendidos. Lugar de realización: la Cabaña de la Rosaled",
+    "startAt": "2026-12-04T10:30:00+01:00",
+    "endAt": "2026-12-04T23:59:00+01:00",
+    "venue": "Jardines de El Buen Retiro",
+    "coordinates": [
+      -3.6835,
+      40.4155
+    ],
+    "category": "CursosTalleres",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=75bad673f4756910VgnVCM2000001f4a900aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=75bad673f4756910VgnVCM2000001f4a900aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "12756725",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-05T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "10:30"
       ]
     }
   },
@@ -1878,7 +1758,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=6a8395081c580a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50408098",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-17T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1905,128 +1785,65 @@
     }
   },
   {
-    "id": "evt-50148970",
-    "slug": "taller-iniciacion-a-la-astronomia-50148970",
-    "title": "Taller 'Iniciación a la astronomía'",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Dirigido a: niños y niñas mayores de 8 años. Domingo 22 de noviembre: de 11:00 a 12:30 horas. Punto de encuentro: Aula Ambiental La Cabaña del Retiro. Inscripción: Se requ",
-    "startAt": "2026-11-22T11:00:00+01:00",
-    "endAt": "2026-11-22T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
+    "id": "evt-50328610",
+    "slug": "taller-sobre-la-escritura-del-yo-50328610",
+    "title": "Taller sobre 'La Escritura del Yo'",
+    "shortDescription": "Taller sobre 'La Escritura del Yo'",
+    "startAt": "2026-12-01T18:00:00+01:00",
+    "endAt": "2026-12-01T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
-      -3.679318,
-      40.409123
+      -3.6789381,
+      40.4167401
     ],
     "category": "CursosTalleres",
-    "audience": [
-      "Niños"
-    ],
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae1460d8a95ca910VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0b85001da9c8e910VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae1460d8a95ca910VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0b85001da9c8e910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50148970",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-23T00:00:00+01:00",
+    "sourceEventId": "50328610",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-02T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "11:00"
+        "18:00"
       ]
     }
   },
   {
-    "id": "evt-50174252",
-    "slug": "taller-pequenos-cientificos-50174252",
-    "title": "Taller 'Pequeños científicos'",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Sábado 7 de noviembre de 16:30 a 18:00 horas. Dirigido a: niños y niñas de 4 a 7 años. Punto de encuentro: Aula Ambiental La Cabaña del Retiro. Inscripción: Se requiere re",
-    "startAt": "2026-11-07T16:30:00+01:00",
-    "endAt": "2026-11-07T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "CursosTalleres",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d73164933864b910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d73164933864b910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50174252",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-08T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50266169",
-    "slug": "tapirulan-50266169",
-    "title": "Tapirulan",
-    "shortDescription": "Danza. CFest X Edición 2026 Compañía: Gruppo e-motion. Público: adulto. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-06T19:00:00+01:00",
-    "endAt": "2026-11-06T23:59:00+01:00",
+    "id": "evt-50477210",
+    "slug": "un-rayo-de-luz-50477210",
+    "title": "Un rayo de luz",
+    "shortDescription": "Un rayo de luz",
+    "startAt": "2027-01-03T18:00:00+01:00",
+    "endAt": "2027-01-03T23:59:00+01:00",
     "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
       -3.6840988,
       40.4192106
     ],
-    "category": "DanzaBaile",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3814e1509792d910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3814e1509792d910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50266169",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-07T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50146307",
-    "slug": "toc-toc-50146307",
-    "title": "Toc-Toc",
-    "shortDescription": "Teatro. Compañía: Wuachin y Medicina Sesiones: 16:30 y 19:00 horas. Sinopsis: Una comedia para perder la cabeza. Público: Adulto. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-15T16:30:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños",
+      "Familias"
     ],
-    "category": "TeatroPerformance",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=bdc35252a8fba910VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3f6cb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=bdc35252a8fba910VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3f6cb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50146307",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
+    "sourceEventId": "50477210",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2027-01-04T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "16:30"
+        "18:00"
       ]
     }
   },
@@ -2049,7 +1866,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=98c308f16296e910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50322723",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-01T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2058,53 +1875,6 @@
       "sessionTimes": [
         "19:00"
       ]
-    }
-  },
-  {
-    "id": "evt-50425893",
-    "slug": "variete-halloween-50425893",
-    "title": "Varieté Halloween",
-    "shortDescription": "Varieté Halloween",
-    "startAt": "2026-10-31T12:30:00+01:00",
-    "endAt": "2026-11-01T23:59:00+01:00",
-    "venue": "Teatro de Títeres de El Retiro",
-    "coordinates": [
-      -3.6866962,
-      40.4187197
-    ],
-    "category": "CuentacuentosTiteresMarionetas",
-    "audience": [
-      "Familias"
-    ],
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e394fa46443b0a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e394fa46443b0a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50425893",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-02T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:30"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-11-02T00:00:00+01:00",
-        "excludedDays": []
-      }
     }
   },
   {
@@ -2128,7 +1898,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=aa7cc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430423",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2173,7 +1943,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=259200d72623e810VgnVCM2000001f4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "12316290",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2181,184 +1951,6 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50173921",
-    "slug": "visita-guiada-a-la-casa-de-campo-zona-lago-50173921",
-    "title": "Visita guiada a la Casa de Campo. Zona Lago",
-    "shortDescription": "Visita externa guiada para público adulto. Miércoles 28 de octubre: de 10:30 a 13:00 horas. Punto de encuentro salida Metro Lago. Inscripción: Se requiere reserva previa a través de formulario , teléfono (915133250 - 915040131) o de forma presencial. Todas las actividades son gra",
-    "startAt": "2026-10-28T10:30:00+01:00",
-    "endAt": "2026-10-28T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ExcursionesItinerariosVisitas",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3eb4b24e5754b910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3eb4b24e5754b910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50173921",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-29T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50173958",
-    "slug": "visita-guiada-a-la-fuente-del-berro-50173958",
-    "title": "Visita guiada a la Fuente del Berro",
-    "shortDescription": "Salida externa dirigida a público adulto. Miércoles 18 de noviembre de 10:30 a 13:00 horas. Punto de encuentro: Metro O´Donnell salida Jorge Juan - Doctor Esquerdo. Inscripción: Se requiere reserva previa a través de formulario , teléfono (915133250 - 915040131) o de forma presen",
-    "startAt": "2026-11-18T10:30:00+01:00",
-    "endAt": "2026-11-18T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a63eef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a63eef7e4a54b910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50173958",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-19T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50148204",
-    "slug": "visita-guiada-al-campo-del-moro-50148204",
-    "title": "Visita guiada al Campo del Moro",
-    "shortDescription": "Visita externa guiada para público adulto. Miércoles 4 de noviembre de 10:30 a 13:00 horas. Miércoles 25 de noviembre de 10:30 a 13:00 horas. Punto de encuentro: Puerta del paseo de la Virgen del Puerto. Inscripción: Se requiere reserva previa a través de formulario , teléfono (9",
-    "startAt": "2026-11-04T10:30:00+01:00",
-    "endAt": "2026-11-25T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=adf895a1d05ca910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=adf895a1d05ca910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50148204",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-26T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "WE"
-        ],
-        "untilExclusive": "2026-11-26T00:00:00+01:00",
-        "excludedDays": [
-          "2026-11-11",
-          "2026-11-18"
-        ]
-      }
-    }
-  },
-  {
-    "id": "evt-50145563",
-    "slug": "xii-ciclo-de-cine-y-bioetica-50145563",
-    "title": "XII Ciclo de Cine y Bioética",
-    "shortDescription": "XII Ciclo de Cine y Bioética. Miradas sobre la salud mental y la experiencia humana. El Ciclo aborda los conflictos éticos y sociales que plantea la medicina moderna, analiza por qué los cineastas incorporan la medicina en sus películas y explora cómo el cine influye en los debat",
-    "startAt": "2026-10-05T17:00:00+02:00",
-    "endAt": "2026-11-03T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "CineActividadesAudiovisuales",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9fa5817478bba910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9fa5817478bba910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50145563",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-04T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "17:00"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU"
-        ],
-        "untilExclusive": "2026-11-04T00:00:00+01:00",
-        "excludedDays": [
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-20",
-          "2026-10-27",
-          "2026-11-02"
-        ]
-      }
-    }
-  },
-  {
-    "id": "evt-50235439",
-    "slug": "xxviii-festival-internacional-coma-26-50235439",
-    "title": "XXVIII Festival Internacional COMA'26",
-    "shortDescription": "Festival de música contemporánea de Madrid. Laura Ferré, piano. Obras: Miguel Bustamante, Gustavo Díaz-Jeréz, Graciela Jiménez, Federico Jusid y Ángel Luis Rodríguez. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar a",
-    "startAt": "2026-11-07T12:00:00+01:00",
-    "endAt": "2026-11-07T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d0938dfacaf8c910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d0938dfacaf8c910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50235439",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-08T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
       ]
     }
   },
@@ -2381,47 +1973,14 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3b446dbb5b42d910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50265465",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-29T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "published",
+    "status": "expired",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
         "12:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50174281",
-    "slug": "yincana-explorando-el-retiro-con-brujula-50174281",
-    "title": "Yincana 'Explorando el Retiro con brújula'",
-    "shortDescription": "Actividades dirigidas a grupos familiares. Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Sábado 14 de noviembre: de 16:30 a 18:00 horas. Dirigido a: niños y niñas a partir de 8 años. Punto de encuentro: Aula Ambiental",
-    "startAt": "2026-11-14T16:30:00+01:00",
-    "endAt": "2026-11-14T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "CursosTalleres",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=21004c9c7a64b910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=21004c9c7a64b910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50174281",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-15T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:30"
       ]
     }
   },
@@ -2447,7 +2006,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f87cede7c4aca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50149656",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
     "expiresAt": "2026-11-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2474,92 +2033,26 @@
     }
   },
   {
-    "id": "evt-50434551",
-    "slug": "yincana-el-jardin-de-los-sentidos-50434551",
-    "title": "Yincana 'El jardín de los sentidos'",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Sábado 21 de noviembre: de 16:30 a 18:00 horas. Dirigido a: niños y niñas de 4 a 7 años. Punto de encuentro: Aula Ambiental La Cabaña del Retiro. Inscripción: Se requiere ",
-    "startAt": "2026-11-21T16:30:00+01:00",
-    "endAt": "2026-11-21T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=1e0f79535c8e0a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=1e0f79535c8e0a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50434551",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-22T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "16:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50288425",
-    "slug": "yincana-hoja-a-hoja-50288425",
-    "title": "Yincana 'hoja a hoja'",
-    "shortDescription": "Dinámicas participativas para grupos familiares, que incluyen recorridos por el Parque y talleres creativos. Dirigido a: niños y niñas de 4 a 7 años. Domingo 15 de noviembre: de 11:00 a 12:30 horas. Punto de encuentro: Aula Ambiental La Cabaña del Retiro Inscripción: Se requiere ",
-    "startAt": "2026-11-15T11:00:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
-    "venue": "Aula ambiental La Cabaña del Retiro",
-    "coordinates": [
-      -3.679318,
-      40.409123
-    ],
-    "category": "ItinerariosOtrasActividadesAmbientales",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e7fee4b825abd910VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e7fee4b825abd910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50288425",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50462340",
-    "slug": "azul-amarillo-danubio-un-viaje-en-vespa-hacia-el-corazon-de-europa-de-j",
-    "title": "'Azul, Amarillo, Danubio. Un viaje en Vespa hacia el corazón de Europa', de José Suárez",
-    "shortDescription": "'Azul, Amarillo, Danubio. Un viaje en Vespa hacia el corazón de Europa', de José Suárez",
-    "startAt": "2026-11-12T19:00:00+01:00",
-    "endAt": "2026-11-12T23:59:00+01:00",
+    "id": "evt-50498145",
+    "slug": "historias-de-navidad-50498145",
+    "title": "'Historias de Navidad'",
+    "shortDescription": "'Historias de Navidad'",
+    "startAt": "2026-12-11T19:00:00+01:00",
+    "endAt": "2026-12-11T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
       40.4167401
     ],
-    "category": "RecitalesPresentacionesActosLiterarios",
+    "category": "TeatroPerformance",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3392ddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ac82f083f2c12a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3392ddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ac82f083f2c12a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50462340",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-13T00:00:00+01:00",
+    "sourceEventId": "50498145",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
@@ -2570,42 +2063,12 @@
     }
   },
   {
-    "id": "evt-50467412",
-    "slug": "cambios-medioambientales-en-la-geoestrategia-de-los-oceanos-por-alberto",
-    "title": "'Cambios medioambientales en la geoestrategia de los océanos' por Alberto Carbajo",
-    "shortDescription": "'Cambios medioambientales en la geoestrategia de los océanos' por Alberto Carbajo",
-    "startAt": "2026-11-04T18:30:00+01:00",
-    "endAt": "2026-11-04T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=98b48b7818d71a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=98b48b7818d71a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50467412",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-05T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50454185",
-    "slug": "caminar-sobre-la-huellas-de-los-sabios-de-maria-angeles-diaz-sanchez-50",
-    "title": "'Caminar sobre la huellas de los sabios', de María Ángeles Díaz Sánchez",
-    "shortDescription": "'Caminar sobre la huellas de los sabios', de María Ángeles Díaz Sánchez",
-    "startAt": "2026-11-15T12:00:00+01:00",
-    "endAt": "2026-11-15T23:59:00+01:00",
+    "id": "evt-50484927",
+    "slug": "la-silla-de-galdos-con-marti-gironell-y-javier-sierra-50484927",
+    "title": "'La silla de Galdós',  con Martí Gironell y Javier Sierra",
+    "shortDescription": "'La silla de Galdós', con Martí Gironell y Javier Sierra",
+    "startAt": "2026-12-10T19:00:00+01:00",
+    "endAt": "2026-12-10T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
@@ -2613,59 +2076,91 @@
     ],
     "category": "RecitalesPresentacionesActosLiterarios",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=da44143a18851a10VgnVCM100000891ecb1aRCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae16365cb8fc1a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=da44143a18851a10VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae16365cb8fc1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50454185",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-16T00:00:00+01:00",
+    "sourceEventId": "50484927",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "12:00"
+        "19:00"
       ]
     }
   },
   {
-    "id": "evt-50462331",
-    "slug": "como-piensan-la-ia-y-el-cerebro-por-jose-corrales-50462331",
-    "title": "'Cómo piensan la IA y el cerebro', por José Corrales",
-    "shortDescription": "'Cómo piensan la IA y el cerebro', por José Corrales",
-    "startAt": "2026-11-05T18:30:00+01:00",
-    "endAt": "2026-11-05T23:59:00+01:00",
+    "id": "evt-50489726",
+    "slug": "los-belliquercus-musgon-y-el-viaje-a-lo-desconocido-50489726",
+    "title": "'Los Belliquercus. Musgón y el viaje a lo desconocido'",
+    "shortDescription": "La Biblioteca Pública Municipal Eugenio Trías acoge la presentación de 'Los Belliquercus. Musgón y el viaje a lo desconocido', de la autora Ezao. A través de esta entrañable historia, los participantes descubrirán el universo de los Belliquercus y acompañarán a Musgón en una aven",
+    "startAt": "2026-12-11T18:00:00+01:00",
+    "endAt": "2026-12-11T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
       40.4167401
     ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=226eddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "category": "CuentacuentosTiteresMarionetas",
+    "audience": [
+      "Niños"
+    ],
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3fd136245bee1a10VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=226eddf26e861a10VgnVCM100000891ecb1aRCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3fd136245bee1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50462331",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-06T00:00:00+01:00",
+    "sourceEventId": "50489726",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "18:30"
+        "18:00"
       ]
     }
   },
   {
-    "id": "evt-50403469",
-    "slug": "cuentos-de-empezar-y-no-terminar-con-pingui-50403469",
-    "title": "'Cuentos de empezar y no terminar' con Pingüi",
-    "shortDescription": "¿Te gustan las historias mágicas, los personajes divertidos y los mundos imaginarios? Ven a la biblioteca y disfruta de una sesión de cuentacuentos llena de emoción y aventuras. Una actividad pensada para despertar la imaginación y el amor por los libros desde la infancia. Para n",
-    "startAt": "2026-10-28T18:00:00+01:00",
-    "endAt": "2026-10-28T23:59:00+01:00",
+    "id": "evt-50490568",
+    "slug": "presentacion-del-libro-defiendete-y-taller-practico-50490568",
+    "title": "'Presentación del libro 'Defiéndete' y taller práctico",
+    "shortDescription": "'Presentación del libro 'Defiéndete' y taller práctico",
+    "startAt": "2026-12-02T19:00:00+01:00",
+    "endAt": "2026-12-02T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "RecitalesPresentacionesActosLiterarios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=05bc7443593f1a10VgnVCM100000891ecb1aRCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=05bc7443593f1a10VgnVCM100000891ecb1aRCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50490568",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-03T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50372868",
+    "slug": "stone-soup-con-mamen-storyteller-50372868",
+    "title": "'Stone soup', con Mamen Storyteller",
+    "shortDescription": "Con estos cuentos viajaremos a mundos mágicos, conoceremos personajes divertidos y viviremosemocionantes aventuras… ¡todo en inglés! Ven a disfrutar de una sesión especial de cuentacuentos, donde los más pequeños descubrirán elplacer de las historias mientras se familiarizan con ",
+    "startAt": "2026-12-09T18:00:00+01:00",
+    "endAt": "2026-12-09T23:59:00+01:00",
     "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
     "coordinates": [
       -3.6789381,
@@ -2676,259 +2171,19 @@
       "Niños"
     ],
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=379dcdf8dc660a10VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=910544cbaf1bf910VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=379dcdf8dc660a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=910544cbaf1bf910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50403469",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-29T00:00:00+01:00",
+    "sourceEventId": "50372868",
+    "lastCheckedAt": "2026-11-29T10:04:59.424Z",
+    "expiresAt": "2026-12-10T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "expired",
+    "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
         "18:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50449861",
-    "slug": "del-arte-de-escribir-al-goce-de-leer-de-carmen-s-caraballo-50449861",
-    "title": "'Del arte de escribir al goce de leer' de Carmen S. Caraballo",
-    "shortDescription": "'Del arte de escribir al goce de leer' de Carmen S. Caraballo",
-    "startAt": "2026-10-29T19:00:00+01:00",
-    "endAt": "2026-10-29T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c79a466bcf931a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c79a466bcf931a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50449861",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-30T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50457908",
-    "slug": "detras-de-una-estrella-de-fernando-trias-de-bes-50457908",
-    "title": "'Detrás de una estrella' de Fernando Trías de Bes",
-    "shortDescription": "'Detrás de una estrella' de Fernando Trías de Bes",
-    "startAt": "2026-11-04T19:00:00+01:00",
-    "endAt": "2026-11-04T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5f836140c1861a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5f836140c1861a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50457908",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-05T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50456158",
-    "slug": "kumo-no-nagare-el-fluir-de-las-nubes-50456158",
-    "title": "'Kumo no nagare: El fluir de las nubes'",
-    "shortDescription": "'Kumo no nagare: El fluir de las nubes'",
-    "startAt": "2026-10-30T18:30:00+01:00",
-    "endAt": "2026-10-30T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0695286a61361a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0695286a61361a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50456158",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-31T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50455446",
-    "slug": "quevedo-senor-de-letras-y-sombras-50455446",
-    "title": "'Quevedo. Señor de letras y sombras'",
-    "shortDescription": "'Quevedo. Señor de letras y sombras'",
-    "startAt": "2026-10-29T19:00:00+01:00",
-    "endAt": "2026-10-29T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0396134d84e51a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0396134d84e51a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50455446",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-30T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50466650",
-    "slug": "repercusion-y-actualidad-de-la-crisis-de-ormuz-y-las-elecciones-en-eeuu",
-    "title": "'Repercusión y actualidad de la crisis de Ormuz y las elecciones en EEUU e Israel'",
-    "shortDescription": "'Repercusión y actualidad de la crisis de Ormuz y las elecciones en EEUU e Israel'",
-    "startAt": "2026-10-28T18:30:00+01:00",
-    "endAt": "2026-10-28T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ab7aa4faebc71a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ab7aa4faebc71a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50466650",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-10-29T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50457870",
-    "slug": "tejiendo-unidos-sumando-vida-50457870",
-    "title": "'Tejiendo unidos sumando vida'",
-    "shortDescription": "'Tejiendo unidos sumando vida'",
-    "startAt": "2026-10-31T10:30:00+01:00",
-    "endAt": "2026-10-31T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ad6162d370861a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ad6162d370861a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50457870",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50462336",
-    "slug": "cuando-dejo-la-vivienda-de-ser-un-hogar-la-crisis-de-la-vivienda-vista",
-    "title": "'¿Cuándo dejó la vivienda de ser un hogar? La crisis de la vivienda vista desde las ciencias sociales', con Javier Gil",
-    "shortDescription": "'¿Cuándo dejó la vivienda de ser un hogar? La crisis de la vivienda vista desde las ciencias sociales', con Javier Gil",
-    "startAt": "2026-11-05T19:00:00+01:00",
-    "endAt": "2026-11-05T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c041ddf26e861a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c041ddf26e861a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50462336",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-06T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50291004",
-    "slug": "ciclo-comprender-el-antiguo-egipto-que-sabemos-50291004",
-    "title": "Ciclo 'Comprender el Antiguo Egipto': ¿Qué sabemos?",
-    "shortDescription": "Ciclo 'Comprender el Antiguo Egipto': ¿Qué sabemos?",
-    "startAt": "2026-11-03T18:30:00+01:00",
-    "endAt": "2026-11-03T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=587c01cb7cdcd910VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=587c01cb7cdcd910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50291004",
-    "lastCheckedAt": "2026-10-30T10:53:18.048Z",
-    "expiresAt": "2026-11-04T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:30"
       ]
     }
   }
