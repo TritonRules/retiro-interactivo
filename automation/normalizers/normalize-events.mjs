@@ -239,10 +239,16 @@ export function normalizeRawEvent(raw, sourceId, sourceMeta, checkContext = {}) 
   const status = parseIssues.length ? 'needs-review' : 'published';
   const lastCheckedAt = checkContext.lastSuccessfulFetchAt || undefined;
 
-  const shortDescription = String(raw.description || title)
+  const venue = gate.venue || 'Parque del Retiro';
+  let shortDescription = String(raw.description || title)
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 280);
+  if (shortDescription.length < 5) shortDescription = title;
+  // El esquema exige ≥ 5 caracteres; títulos reales como «Rojo» no bastan solos.
+  if (shortDescription.length < 5) {
+    shortDescription = `${title}. ${venue}`.replace(/\s+/g, ' ').trim();
+  }
 
   return {
     discarded: false,
@@ -250,10 +256,10 @@ export function normalizeRawEvent(raw, sourceId, sourceMeta, checkContext = {}) 
       id,
       slug: slugBase || id,
       title,
-      shortDescription: shortDescription.length >= 5 ? shortDescription : title,
+      shortDescription,
       startAt,
       endAt,
-      venue: gate.venue || 'Parque del Retiro',
+      venue,
       coordinates: gate.coords,
       category,
       audience,

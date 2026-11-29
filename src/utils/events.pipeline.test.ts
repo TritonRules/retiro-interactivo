@@ -117,4 +117,26 @@ describe('event pipeline helpers', () => {
     expect(slug.length).toBeLessThanOrEqual(72);
     expect(slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   });
+
+  it('completa shortDescription si el título tiene menos de 5 caracteres', async () => {
+    const { normalizeRawEvent } = await import('../../automation/normalizers/normalize-events.mjs');
+    const result = normalizeRawEvent(
+      {
+        title: 'Rojo',
+        description: '',
+        'event-location': 'Teatro de Títeres de El Retiro',
+        dtstart: '2027-01-03 12:30:00.0',
+        id: '50477220',
+        link: 'https://www.madrid.es/',
+      },
+      'madrid-agenda-general',
+      { name: 'Agenda', url: 'https://datos.madrid.es/' },
+      { lastSuccessfulFetchAt: '2026-11-29T08:00:00.000Z' },
+    );
+    expect(result.discarded).toBe(false);
+    expect(result.event.title).toBe('Rojo');
+    expect(result.event.shortDescription.length).toBeGreaterThanOrEqual(5);
+    expect(result.event.shortDescription).toMatch(/^Rojo/);
+    expect(result.event.shortDescription).toContain('Teatro de Títeres de El Retiro');
+  });
 });

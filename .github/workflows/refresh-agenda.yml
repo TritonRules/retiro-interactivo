@@ -21,7 +21,8 @@ concurrency:
 jobs:
   refresh:
     if: github.repository == 'TritonRules/retiro-interactivo'
-    runs-on: ubuntu-latest
+    # ubuntu-latest es ya 26.04; Playwright 1.55.1 no instala Chromium ahí.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
       contents: write # commit + push de los datos a beta
