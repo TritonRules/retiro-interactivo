@@ -15,7 +15,7 @@
         "slug": "93-salon-de-otono-50104191",
         "title": "93 Salón de Otoño",
         "startAt": "2026-10-29T00:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -213,7 +213,7 @@
         "slug": "concierto-de-alumnado-de-piano-cpm-joaquin-turina-50322778",
         "title": "Concierto de alumnado de piano CPM Joaquín Turina",
         "startAt": "2026-11-29T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -411,7 +411,7 @@
         "slug": "enfermos-de-amor-50221891",
         "title": "Enfermos de amor",
         "startAt": "2026-11-29T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -663,7 +663,7 @@
         "slug": "muestra-crea-2026-50492678",
         "title": "Muestra CREA 2026",
         "startAt": "2026-11-28T12:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Teatro de Títeres de El Retiro"
       }
     },
@@ -825,7 +825,7 @@
         "slug": "senda-guiada-los-frutos-del-otono-50287004",
         "title": "Senda guiada 'Los frutos del otoño'",
         "startAt": "2026-11-01T10:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1041,7 +1041,7 @@
         "slug": "visita-familiar-al-vivero-de-estufas-y-nendo-dango-12316290",
         "title": "Visita familiar al Vivero de Estufas y Nendo Dango",
         "startAt": "2026-11-29T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro de Educación Ambiental El Retiro"
       }
     },
@@ -1077,7 +1077,7 @@
         "slug": "yincana-descubriendo-los-frutos-del-otono-50149656",
         "title": "Yincana 'Descubriendo los frutos del otoño'",
         "startAt": "2026-11-01T00:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
