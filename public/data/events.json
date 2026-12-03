@@ -18,7 +18,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=9a62037109d5a910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50125274",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-10T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -52,7 +52,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ec910a30aeaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50478643",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-29T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -82,7 +82,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c3aeb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477257",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-25T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -112,7 +112,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5e05cff3cf74c910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50221891",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-13T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -142,7 +142,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7323e9e5669e1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50488525",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-20T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -172,7 +172,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=566cd441c61ca910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50147445",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-06T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -205,7 +205,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=53cbb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477204",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-06T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -213,36 +213,6 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "12:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50490539",
-    "slug": "ciclo-comprender-el-antiguo-egipto-campesino-y-territorio-50490539",
-    "title": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
-    "shortDescription": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
-    "startAt": "2026-12-01T18:30:00+01:00",
-    "endAt": "2026-12-01T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20a7fce8d73f1a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20a7fce8d73f1a10VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50490539",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-02T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:30"
       ]
     }
   },
@@ -265,7 +235,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=41d16cd458c22a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50500154",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-04T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -297,7 +267,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=982db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477223",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-03T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -327,7 +297,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae8eb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477254",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -359,7 +329,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=877eb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477251",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -389,7 +359,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=279fb54babf90a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50415948",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-06-24T00:00:00+02:00",
     "confidence": 0.9,
     "status": "published",
@@ -428,7 +398,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f9e80afdacb22a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50499632",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-22T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -471,7 +441,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=137349a64c4d1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50486146",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-13T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -501,7 +471,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5336a39073c12a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50498207",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -531,7 +501,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8a14e1509792d910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50266151",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-15T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -561,7 +531,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=683260d8a95ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50148940",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -605,7 +575,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3814e1509792d910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50266169",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -638,7 +608,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8d3db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477226",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-01T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -668,7 +638,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d4d5ddf26e861a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50462356",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -700,7 +670,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=46ddc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430430",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -747,7 +717,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=515eb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477245",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-29T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -755,6 +725,39 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "12:30"
+      ]
+    }
+  },
+  {
+    "id": "evt-50500568",
+    "slug": "el-libro-magico-de-la-navidad-50500568",
+    "title": "El libro mágico de la Navidad",
+    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-31T12:00:00+01:00",
+    "endAt": "2026-12-31T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "audience": [
+      "Niños"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b6600403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b6600403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500568",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2027-01-01T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
       ]
     }
   },
@@ -779,7 +782,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=44abb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477201",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -813,7 +816,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b7960a30aeaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50478653",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -845,7 +848,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b12dc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430426",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -894,7 +897,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0e770a30aeaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50478655",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -927,7 +930,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=898e392f1fb22a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50499715",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-24T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -939,62 +942,35 @@
     }
   },
   {
-    "id": "evt-50250307",
-    "slug": "escenas-de-microteatro-50250307",
-    "title": "Escenas de microteatro",
-    "shortDescription": "Escenas de microteatro",
-    "startAt": "2026-11-30T19:00:00+01:00",
-    "endAt": "2026-11-30T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "id": "evt-50500570",
+    "slug": "esperando-al-rey-50500570",
+    "title": "Esperando al Rey",
+    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2027-01-05T12:00:00+01:00",
+    "endAt": "2027-01-05T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
-      -3.6789381,
-      40.4167401
+      -3.6840988,
+      40.4192106
     ],
-    "category": "TeatroPerformance",
+    "category": "FiestasNavidadesReyes",
+    "audience": [
+      "Niños"
+    ],
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a284adeb6dc910VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=56710403d2e22a10VgnVCM200000f921e388RCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a284adeb6dc910VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=56710403d2e22a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
-    "sourceEventId": "50250307",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-01T00:00:00+01:00",
+    "sourceEventId": "50500570",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2027-01-06T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "expired",
+    "status": "published",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50487409",
-    "slug": "escritura-del-yo-50487409",
-    "title": "Escritura del Yo",
-    "shortDescription": "Escritura del Yo",
-    "startAt": "2026-11-30T19:00:00+01:00",
-    "endAt": "2026-11-30T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c9756f1cd34e1a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c9756f1cd34e1a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50487409",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
+        "12:00"
       ]
     }
   },
@@ -1017,7 +993,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3f27be4733eac910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50242272",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-06T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1025,6 +1001,36 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "11:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50500559",
+    "slug": "fundacion-piu-mosso-especial-navidad-50500559",
+    "title": "Fundación Piu Mosso. Especial Navidad.",
+    "shortDescription": "Teatro adulto. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-19T19:00:00+01:00",
+    "endAt": "2026-12-19T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=882c0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=882c0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500559",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2026-12-20T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
       ]
     }
   },
@@ -1047,7 +1053,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=240a72212b4e1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50487571",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-09T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1077,7 +1083,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20cac942e84e1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50487543",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-30T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1111,7 +1117,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a98ac505bdaa1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50478500",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-03T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1141,7 +1147,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e4b164933864b910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50174257",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1171,7 +1177,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b3dd19b58092d910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50265824",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1201,7 +1207,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=bdc35252a8fba910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50146307",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-18T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1231,7 +1237,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f520e77de60ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50147284",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-19T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1263,7 +1269,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=89deb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477260",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-24T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1293,7 +1299,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f1810afdacb22a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50499646",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-23T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1323,7 +1329,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=cfda47dd6fc22a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50500326",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-15T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1331,6 +1337,39 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50500560",
+    "slug": "los-duendes-del-like-50500560",
+    "title": "Los duendes del like",
+    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-26T12:00:00+01:00",
+    "endAt": "2026-12-26T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "audience": [
+      "Niños"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f2ed0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f2ed0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500560",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2026-12-27T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
       ]
     }
   },
@@ -1357,7 +1396,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a373caddd43d0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50431987",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-15T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1387,7 +1426,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=14a35bf675499910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50069849",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-06T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1417,7 +1456,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5619832f37fba910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50146160",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1450,43 +1489,13 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ca4db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477229",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-31T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
     "schedule": {
       "timePrecision": "unknown",
       "sessionTimes": []
-    }
-  },
-  {
-    "id": "evt-50430468",
-    "slug": "maraton-iberoamericana-de-lectura-2026-50430468",
-    "title": "Maratón Iberoamericana de Lectura 2026",
-    "shortDescription": "Maratón Iberoamericana de Lectura 2026",
-    "startAt": "2026-12-01T10:00:00+01:00",
-    "endAt": "2026-12-01T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "ConferenciasColoquios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4d73c7fc21dc0a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4d73c7fc21dc0a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50430468",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-02T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "10:00"
-      ]
     }
   },
   {
@@ -1508,7 +1517,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5b5c2c4d6a9a9910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50080228",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-31T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1558,7 +1567,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=09ebb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477207",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1588,7 +1597,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=7768c942e84e1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50487541",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-29T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1600,46 +1609,66 @@
     }
   },
   {
-    "id": "evt-50478659",
-    "slug": "oceanicas-pioneras-de-la-oceanografia-50478659",
-    "title": "OCEÁNICAS: pioneras de la oceanografía",
-    "shortDescription": "OCEÁNICAS: pioneras de la oceanografía",
-    "startAt": "2026-11-10T00:00:00+01:00",
-    "endAt": "2026-11-30T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "id": "evt-50322662",
+    "slug": "nuevos-horizontes-conceptuales-en-el-arte-50322662",
+    "title": "Nuevos horizontes conceptuales en el arte",
+    "shortDescription": "Conferencia. Pedro Ramón Jiménez Edad recomendada: público adulto. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-15T19:00:00+01:00",
+    "endAt": "2026-12-15T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
     "coordinates": [
-      -3.6789381,
-      40.4167401
+      -3.6840988,
+      40.4192106
     ],
-    "category": "Exposiciones",
+    "category": "ConferenciasColoquios",
     "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=70f938b4efaa1a10VgnVCM200000f921e388RCRD",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20731efd3196e910VgnVCM100000891ecb1aRCRD",
     "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=70f938b4efaa1a10VgnVCM200000f921e388RCRD",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20731efd3196e910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
-    "sourceEventId": "50478659",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-01T00:00:00+01:00",
+    "sourceEventId": "50322662",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2026-12-16T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "expired",
+    "status": "published",
     "schedule": {
-      "timePrecision": "unknown",
-      "sessionTimes": [],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "MO",
-          "TU",
-          "WE",
-          "TH",
-          "FR",
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2026-12-01T00:00:00+01:00",
-        "excludedDays": []
-      }
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50500569",
+    "slug": "pajes-reales-50500569",
+    "title": "Pajes Reales",
+    "shortDescription": "Animación infantil. Horario de 11:00 a 13:00 horas. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2027-01-02T11:00:00+01:00",
+    "endAt": "2027-01-02T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "audience": [
+      "Niños"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8ad00403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8ad00403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500569",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2027-01-03T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "11:00"
+      ]
     }
   },
   {
@@ -1663,7 +1692,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=667db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477232",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-31T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1695,7 +1724,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=036eb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477248",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-27T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1725,7 +1754,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=5e860afdacb22a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50499666",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-27T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1755,7 +1784,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ccacc942e84e1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50487544",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-31T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1787,7 +1816,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3a1db620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477220",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-04T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1817,7 +1846,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d97cede7c4aca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50149638",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1863,7 +1892,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=38ebef7e4a54b910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50173953",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-19T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1893,7 +1922,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=aa8d95a1d05ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50148218",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1931,7 +1960,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=54375a8b340eb910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50202480",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -1976,7 +2005,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4cd9fa263daca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50150270",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2015,7 +2044,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=006afa263daca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50150274",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2045,7 +2074,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=eda6e77de60ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50147340",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2075,7 +2104,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ba51ef951fa33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771354",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2105,7 +2134,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=68d0ef951fa33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771349",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2135,7 +2164,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=c5e8d673f4756910VgnVCM2000001f4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "12756707",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2165,7 +2194,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=02d8815c82327810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11970931",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2195,7 +2224,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=80461f7a68a33810VgnVCM1000001d4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "11771303",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2225,7 +2254,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=75bad673f4756910VgnVCM2000001f4a900aRCRD",
     "sourceTier": "A",
     "sourceEventId": "12756725",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2255,7 +2284,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=6a8395081c580a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50408098",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-17T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2282,36 +2311,6 @@
     }
   },
   {
-    "id": "evt-50328610",
-    "slug": "taller-sobre-la-escritura-del-yo-50328610",
-    "title": "Taller sobre 'La Escritura del Yo'",
-    "shortDescription": "Taller sobre 'La Escritura del Yo'",
-    "startAt": "2026-12-01T18:00:00+01:00",
-    "endAt": "2026-12-01T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "CursosTalleres",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0b85001da9c8e910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=0b85001da9c8e910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50328610",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-02T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "18:00"
-      ]
-    }
-  },
-  {
     "id": "evt-50202477",
     "slug": "taller-los-arboles-de-la-cabana-y-taller-herbario-50202477",
     "title": "Taller 'Los árboles de La Cabaña y taller herbario'",
@@ -2333,7 +2332,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4eef5a8b340eb910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50202477",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-13T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2366,7 +2365,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d73164933864b910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50174252",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-21T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2375,6 +2374,79 @@
       "sessionTimes": [
         "11:00"
       ]
+    }
+  },
+  {
+    "id": "evt-50217974",
+    "slug": "tertulia-literaria-hispanoamericana-rafael-montesinos-50217974",
+    "title": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
+    "shortDescription": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
+    "startAt": "2026-12-15T19:00:00+01:00",
+    "endAt": "2026-12-15T23:59:00+01:00",
+    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "coordinates": [
+      -3.6789381,
+      40.4167401
+    ],
+    "category": "RecitalesPresentacionesActosLiterarios",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=cd95908975d2c910VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=cd95908975d2c910VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50217974",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2026-12-16T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "19:00"
+      ]
+    }
+  },
+  {
+    "id": "evt-50500562",
+    "slug": "titeres-guillermo-50500562",
+    "title": "Títeres Guillermo",
+    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-27T17:30:00+01:00",
+    "endAt": "2027-01-03T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "audience": [
+      "Niños"
+    ],
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d62f0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d62f0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500562",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2027-01-04T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "17:30"
+      ],
+      "recurrence": {
+        "frequency": "WEEKLY",
+        "interval": 1,
+        "byDay": [
+          "SA",
+          "SU"
+        ],
+        "untilExclusive": "2027-01-04T00:00:00+01:00",
+        "excludedDays": []
+      }
     }
   },
   {
@@ -2396,7 +2468,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=76d13477341aa910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50140512",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2442,7 +2514,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3f6cb620276a1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50477210",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2027-01-04T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2472,7 +2544,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=17ff484b7096e910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50322562",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-10T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2480,36 +2552,6 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "19:30"
-      ]
-    }
-  },
-  {
-    "id": "evt-50322723",
-    "slug": "variedades-artisticas-50322723",
-    "title": "Variedades artísticas",
-    "shortDescription": "Concierto. Un recorrido por canciones que llegan al alma y se quedan en el corazón. Canciones modernas, melódicas, baladas, boleros, líricas, etc,. Reparto de entradas desde una hora antes en el centro cultural. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-11-30T19:00:00+01:00",
-    "endAt": "2026-11-30T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "Musica",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=98c308f16296e910VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Agenda de actividades y eventos",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=98c308f16296e910VgnVCM100000891ecb1aRCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50322723",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "expired",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
       ]
     }
   },
@@ -2534,7 +2576,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=aa7cc7fc21dc0a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50430423",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2561,6 +2603,36 @@
     }
   },
   {
+    "id": "evt-50500561",
+    "slug": "villancicos-de-navidad-50500561",
+    "title": "Villancicos de Navidad",
+    "shortDescription": "Música. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
+    "startAt": "2026-12-27T12:00:00+01:00",
+    "endAt": "2026-12-27T23:59:00+01:00",
+    "venue": "Centro Cultural Casa de Vacas (Retiro)",
+    "coordinates": [
+      -3.6840988,
+      40.4192106
+    ],
+    "category": "FiestasNavidadesReyes",
+    "priceNote": "Gratuito según fuente municipal",
+    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ff4e0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceName": "Agenda de actividades y eventos",
+    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ff4e0403d2e22a10VgnVCM200000f921e388RCRD",
+    "sourceTier": "A",
+    "sourceEventId": "50500561",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
+    "expiresAt": "2026-12-28T00:00:00+01:00",
+    "confidence": 0.9,
+    "status": "published",
+    "schedule": {
+      "timePrecision": "exact",
+      "sessionTimes": [
+        "12:00"
+      ]
+    }
+  },
+  {
     "id": "evt-50173958",
     "slug": "visita-guiada-a-la-fuente-del-berro-50173958",
     "title": "Visita guiada a la Fuente del Berro",
@@ -2579,10 +2651,10 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=a63eef7e4a54b910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50173958",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-03T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "published",
+    "status": "expired",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
@@ -2609,7 +2681,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=700d774d250eb910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50202482",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-24T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2639,7 +2711,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=adf895a1d05ca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50148204",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-17T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2669,7 +2741,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3b446dbb5b42d910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50265465",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-17T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2702,7 +2774,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f87cede7c4aca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50149656",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-28T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2750,7 +2822,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=21004c9c7a64b910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50174281",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-06T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2783,7 +2855,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=63b0317b12212a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50496278",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-07T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2816,7 +2888,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=746f2cd673aca910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50149587",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-14T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2849,7 +2921,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=e7fee4b825abd910VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50288425",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-20T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2879,7 +2951,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ac82f083f2c12a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50498145",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-12T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2909,7 +2981,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ae16365cb8fc1a10VgnVCM200000f921e388RCRD",
     "sourceTier": "A",
     "sourceEventId": "50484927",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-11T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2939,10 +3011,10 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=05bc7443593f1a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50490568",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-03T00:00:00+01:00",
     "confidence": 0.9,
-    "status": "published",
+    "status": "expired",
     "schedule": {
       "timePrecision": "exact",
       "sessionTimes": [
@@ -2972,7 +3044,7 @@
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=910544cbaf1bf910VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50372868",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-10T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",
@@ -2980,271 +3052,6 @@
       "timePrecision": "exact",
       "sessionTimes": [
         "18:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500568",
-    "slug": "el-libro-magico-de-la-navidad-50500568",
-    "title": "El libro mágico de la Navidad",
-    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-12-31T12:00:00+01:00",
-    "endAt": "2026-12-31T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b6600403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=b6600403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500568",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2027-01-01T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500570",
-    "slug": "esperando-al-rey-50500570",
-    "title": "Esperando al Rey",
-    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2027-01-05T12:00:00+01:00",
-    "endAt": "2027-01-05T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=56710403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=56710403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500570",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2027-01-06T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500559",
-    "slug": "fundacion-piu-mosso-especial-navidad-50500559",
-    "title": "Fundación Piu Mosso. Especial Navidad.",
-    "shortDescription": "Teatro adulto. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-12-19T19:00:00+01:00",
-    "endAt": "2026-12-19T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=882c0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=882c0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500559",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-20T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500560",
-    "slug": "los-duendes-del-like-50500560",
-    "title": "Los duendes del like",
-    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-12-26T12:00:00+01:00",
-    "endAt": "2026-12-26T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f2ed0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f2ed0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500560",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-27T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500569",
-    "slug": "pajes-reales-50500569",
-    "title": "Pajes Reales",
-    "shortDescription": "Animación infantil. Horario de 11:00 a 13:00 horas. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2027-01-02T11:00:00+01:00",
-    "endAt": "2027-01-02T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8ad00403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=8ad00403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500569",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2027-01-03T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "11:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50217974",
-    "slug": "tertulia-literaria-hispanoamericana-rafael-montesinos-50217974",
-    "title": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
-    "shortDescription": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
-    "startAt": "2026-12-15T19:00:00+01:00",
-    "endAt": "2026-12-15T23:59:00+01:00",
-    "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "coordinates": [
-      -3.6789381,
-      40.4167401
-    ],
-    "category": "RecitalesPresentacionesActosLiterarios",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=cd95908975d2c910VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=cd95908975d2c910VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50217974",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-16T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "19:00"
-      ]
-    }
-  },
-  {
-    "id": "evt-50500562",
-    "slug": "titeres-guillermo-50500562",
-    "title": "Títeres Guillermo",
-    "shortDescription": "Teatro infantil. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-12-27T17:30:00+01:00",
-    "endAt": "2027-01-03T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "audience": [
-      "Niños"
-    ],
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d62f0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=d62f0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500562",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2027-01-04T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "17:30"
-      ],
-      "recurrence": {
-        "frequency": "WEEKLY",
-        "interval": 1,
-        "byDay": [
-          "SA",
-          "SU"
-        ],
-        "untilExclusive": "2027-01-04T00:00:00+01:00",
-        "excludedDays": []
-      }
-    }
-  },
-  {
-    "id": "evt-50500561",
-    "slug": "villancicos-de-navidad-50500561",
-    "title": "Villancicos de Navidad",
-    "shortDescription": "Música. Entrada disponibles en el Centro Cultural desde una hora antes. Máximo dos entradas por persona hasta completar aforo.",
-    "startAt": "2026-12-27T12:00:00+01:00",
-    "endAt": "2026-12-27T23:59:00+01:00",
-    "venue": "Centro Cultural Casa de Vacas (Retiro)",
-    "coordinates": [
-      -3.6840988,
-      40.4192106
-    ],
-    "category": "FiestasNavidadesReyes",
-    "priceNote": "Gratuito según fuente municipal",
-    "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ff4e0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
-    "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=ff4e0403d2e22a10VgnVCM200000f921e388RCRD",
-    "sourceTier": "A",
-    "sourceEventId": "50500561",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
-    "expiresAt": "2026-12-28T00:00:00+01:00",
-    "confidence": 0.9,
-    "status": "published",
-    "schedule": {
-      "timePrecision": "exact",
-      "sessionTimes": [
-        "12:00"
       ]
     }
   },
@@ -3263,11 +3070,11 @@
     "category": "ConferenciasColoquios",
     "priceNote": "Gratuito según fuente municipal",
     "registrationUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4fb195376f132a10VgnVCM100000891ecb1aRCRD",
-    "sourceName": "Actividades culturales y de ocio municipal en los próximos 100 días",
+    "sourceName": "Agenda de actividades y eventos",
     "sourceUrl": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=4fb195376f132a10VgnVCM100000891ecb1aRCRD",
     "sourceTier": "A",
     "sourceEventId": "50506139",
-    "lastCheckedAt": "2026-12-01T22:41:50.539Z",
+    "lastCheckedAt": "2026-12-03T03:52:58.844Z",
     "expiresAt": "2026-12-05T00:00:00+01:00",
     "confidence": 0.9,
     "status": "published",

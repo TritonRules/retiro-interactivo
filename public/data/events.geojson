@@ -137,24 +137,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50490539",
-        "slug": "ciclo-comprender-el-antiguo-egipto-campesino-y-territorio-50490539",
-        "title": "Ciclo 'Comprender el Antiguo Egipto': Campesino y territorio",
-        "startAt": "2026-12-01T18:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
         "id": "evt-50500154",
         "slug": "ciclo-prometeo-en-el-jardin-dolares-y-franquismo-agentes-redes-y-diploma",
         "title": "Ciclo 'Prometeo en el jardín': Dólares y franquismo: agentes, redes y diplomacia económica",
@@ -420,6 +402,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500568",
+        "slug": "el-libro-magico-de-la-navidad-50500568",
+        "title": "El libro mágico de la Navidad",
+        "startAt": "2026-12-31T12:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -510,35 +510,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
+          -3.6840988,
+          40.4192106
         ]
       },
       "properties": {
-        "id": "evt-50250307",
-        "slug": "escenas-de-microteatro-50250307",
-        "title": "Escenas de microteatro",
-        "startAt": "2026-11-30T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50487409",
-        "slug": "escritura-del-yo-50487409",
-        "title": "Escritura del Yo",
-        "startAt": "2026-11-30T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+        "id": "evt-50500570",
+        "slug": "esperando-al-rey-50500570",
+        "title": "Esperando al Rey",
+        "startAt": "2027-01-05T12:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -557,6 +539,24 @@
         "startAt": "2026-12-05T11:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500559",
+        "slug": "fundacion-piu-mosso-especial-navidad-50500559",
+        "title": "Fundación Piu Mosso. Especial Navidad.",
+        "startAt": "2026-12-19T19:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -744,6 +744,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500560",
+        "slug": "los-duendes-del-like-50500560",
+        "title": "Los duendes del like",
+        "startAt": "2026-12-26T12:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.68618,
           40.409435
         ]
@@ -816,24 +834,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50430468",
-        "slug": "maraton-iberoamericana-de-lectura-2026-50430468",
-        "title": "Maratón Iberoamericana de Lectura 2026",
-        "startAt": "2026-12-01T10:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.68618,
           40.409435
         ]
@@ -888,17 +888,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
+          -3.6840988,
+          40.4192106
         ]
       },
       "properties": {
-        "id": "evt-50478659",
-        "slug": "oceanicas-pioneras-de-la-oceanografia-50478659",
-        "title": "OCEÁNICAS: pioneras de la oceanografía",
-        "startAt": "2026-11-10T00:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+        "id": "evt-50322662",
+        "slug": "nuevos-horizontes-conceptuales-en-el-arte-50322662",
+        "title": "Nuevos horizontes conceptuales en el arte",
+        "startAt": "2026-12-15T19:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500569",
+        "slug": "pajes-reales-50500569",
+        "title": "Pajes Reales",
+        "startAt": "2027-01-02T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -1248,24 +1266,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50328610",
-        "slug": "taller-sobre-la-escritura-del-yo-50328610",
-        "title": "Taller sobre 'La Escritura del Yo'",
-        "startAt": "2026-12-01T18:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.679318,
           40.409123
         ]
@@ -1295,6 +1295,42 @@
         "startAt": "2026-12-20T11:00:00+01:00",
         "status": "published",
         "venue": "Aula ambiental La Cabaña del Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50217974",
+        "slug": "tertulia-literaria-hispanoamericana-rafael-montesinos-50217974",
+        "title": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
+        "startAt": "2026-12-15T19:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500562",
+        "slug": "titeres-guillermo-50500562",
+        "title": "Títeres Guillermo",
+        "startAt": "2026-12-27T17:30:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -1356,24 +1392,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50322723",
-        "slug": "variedades-artisticas-50322723",
-        "title": "Variedades artísticas",
-        "startAt": "2026-11-30T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -1392,6 +1410,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500561",
+        "slug": "villancicos-de-navidad-50500561",
+        "title": "Villancicos de Navidad",
+        "startAt": "2026-12-27T12:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.679318,
           40.409123
         ]
@@ -1401,7 +1437,7 @@
         "slug": "visita-guiada-a-la-fuente-del-berro-50173958",
         "title": "Visita guiada a la Fuente del Berro",
         "startAt": "2026-12-02T10:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1599,7 +1635,7 @@
         "slug": "presentacion-del-libro-defiendete-y-taller-practico-50490568",
         "title": "'Presentación del libro 'Defiéndete' y taller práctico",
         "startAt": "2026-12-02T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1619,150 +1655,6 @@
         "startAt": "2026-12-09T18:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500568",
-        "slug": "el-libro-magico-de-la-navidad-50500568",
-        "title": "El libro mágico de la Navidad",
-        "startAt": "2026-12-31T12:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500570",
-        "slug": "esperando-al-rey-50500570",
-        "title": "Esperando al Rey",
-        "startAt": "2027-01-05T12:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500559",
-        "slug": "fundacion-piu-mosso-especial-navidad-50500559",
-        "title": "Fundación Piu Mosso. Especial Navidad.",
-        "startAt": "2026-12-19T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500560",
-        "slug": "los-duendes-del-like-50500560",
-        "title": "Los duendes del like",
-        "startAt": "2026-12-26T12:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500569",
-        "slug": "pajes-reales-50500569",
-        "title": "Pajes Reales",
-        "startAt": "2027-01-02T11:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50217974",
-        "slug": "tertulia-literaria-hispanoamericana-rafael-montesinos-50217974",
-        "title": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
-        "startAt": "2026-12-15T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500562",
-        "slug": "titeres-guillermo-50500562",
-        "title": "Títeres Guillermo",
-        "startAt": "2026-12-27T17:30:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50500561",
-        "slug": "villancicos-de-navidad-50500561",
-        "title": "Villancicos de Navidad",
-        "startAt": "2026-12-27T12:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
