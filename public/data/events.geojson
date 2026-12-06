@@ -123,7 +123,7 @@
         "slug": "caracter-la-rueda-zodiacal-50147445",
         "title": "Carácter. La Rueda Zodiacal",
         "startAt": "2026-12-05T18:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -573,7 +573,7 @@
         "slug": "forro-en-la-biblio-50242272",
         "title": "Forró en la Biblio",
         "startAt": "2026-12-05T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -825,7 +825,7 @@
         "slug": "los-sonidos-de-madrid-50069849",
         "title": "Los sonidos de Madrid",
         "startAt": "2026-12-05T10:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Jardines de El Buen Retiro"
       }
     },
@@ -1158,24 +1158,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50147340",
-        "slug": "si-no-te-hubiese-conocido-50147340",
-        "title": "Si no te hubiese conocido",
-        "startAt": "2026-12-04T18:30:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.68618,
           40.409435
         ]
@@ -1259,24 +1241,6 @@
         "startAt": "2026-12-20T11:00:00+01:00",
         "status": "published",
         "venue": "Centro de Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6835,
-          40.4155
-        ]
-      },
-      "properties": {
-        "id": "evt-12756725",
-        "slug": "taller-el-ruido-de-mi-calle-12756725",
-        "title": "Taller El ruido de mi calle",
-        "startAt": "2026-12-04T10:30:00+01:00",
-        "status": "expired",
-        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -1563,7 +1527,7 @@
         "slug": "yincana-el-tesoro-de-la-cabana-50174281",
         "title": "Yincana 'El tesoro de La Cabaña'",
         "startAt": "2026-12-05T16:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1672,24 +1636,6 @@
         "title": "'Stone soup', con Mamen Storyteller",
         "startAt": "2026-12-09T18:00:00+01:00",
         "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50506139",
-        "slug": "tradiciones-e-historias-de-una-cultura-milenaria-50506139",
-        "title": "'Tradiciones e historias de una cultura milenaria'",
-        "startAt": "2026-12-04T18:00:00+01:00",
-        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }

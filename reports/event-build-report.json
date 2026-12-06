@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-05T13:24:22.783Z",
+  "ranAt": "2026-12-06T13:34:39.139Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,17 +8,13 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [
-    "evt-50509339",
-    "evt-50509331",
-    "evt-50509342",
-    "evt-50509336"
-  ],
+  "added": [],
   "changed": [
     "evt-50125274",
     "evt-50478643",
     "evt-50477257",
     "evt-50221891",
+    "evt-50509339",
     "evt-50488525",
     "evt-50147445",
     "evt-50477204",
@@ -36,7 +32,9 @@
     "evt-50462356",
     "evt-50430430",
     "evt-50477245",
+    "evt-50509331",
     "evt-50500568",
+    "evt-50509342",
     "evt-50477201",
     "evt-50478653",
     "evt-50430426",
@@ -76,19 +74,18 @@
     "evt-50202480",
     "evt-50150270",
     "evt-50150274",
-    "evt-50147340",
     "evt-11771354",
     "evt-11771349",
     "evt-12756707",
     "evt-11970931",
     "evt-11771303",
-    "evt-12756725",
     "evt-50408098",
     "evt-50202477",
     "evt-50174252",
     "evt-50217974",
     "evt-50500562",
     "evt-50140512",
+    "evt-50509336",
     "evt-50477210",
     "evt-50322562",
     "evt-50430423",
@@ -103,16 +100,15 @@
     "evt-50288425",
     "evt-50498145",
     "evt-50484927",
-    "evt-50372868",
-    "evt-50506139"
+    "evt-50372868"
   ],
   "removed": [
-    "evt-50500154",
-    "evt-50173958",
-    "evt-50490568"
+    "evt-50147340",
+    "evt-12756725",
+    "evt-50506139"
   ],
-  "discarded": 3289,
-  "duplicates": 94,
+  "discarded": 3199,
+  "duplicates": 91,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -122,19 +118,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-05T13:24:22.783Z",
-      "lastSuccessfulFetchAt": "2026-12-05T13:24:22.783Z",
+      "fetchedAt": "2026-12-06T13:34:39.139Z",
+      "lastSuccessfulFetchAt": "2026-12-06T13:34:39.139Z",
       "fetchError": null,
-      "graphCount": 1891
+      "graphCount": 1839
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-05T13:24:22.783Z",
-      "lastSuccessfulFetchAt": "2026-12-05T13:24:22.783Z",
+      "fetchedAt": "2026-12-06T13:34:39.139Z",
+      "lastSuccessfulFetchAt": "2026-12-06T13:34:39.139Z",
       "fetchError": null,
-      "graphCount": 1586
+      "graphCount": 1542
     }
   ],
   "discardSamples": [
@@ -182,16 +178,6 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50335115",
       "title": "27 Generation Tour"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito",
-        "sin-localizacion"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50499388",
-      "title": "32ª Edición del Cross Escolar de Tetuán"
     },
     {
       "discarded": true,
@@ -274,6 +260,15 @@
       ],
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50410916",
+      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50411175",
       "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
@@ -384,28 +379,28 @@
       "merged": true
     }
   ],
-  "publishedCount": 94,
+  "publishedCount": 91,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-05T13:24:22.783Z",
-    "datasetHash": "7dfcbec9442c0bd8d79fe5ab84db6fd8dbc7b59b0291098562c0935a5e494aca",
+    "publishedAt": "2026-12-06T13:34:39.139Z",
+    "datasetHash": "624f96a26ae2ad71c6efeae7acfdff66c5890667fe8ee982a7b05fbe621a240a",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-05T13:24:22.783Z",
-        "lastAttemptAt": "2026-12-05T13:24:22.783Z",
+        "lastSuccessfulFetchAt": "2026-12-06T13:34:39.139Z",
+        "lastAttemptAt": "2026-12-06T13:34:39.139Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-05T13:24:22.783Z",
-        "lastAttemptAt": "2026-12-05T13:24:22.783Z",
+        "lastSuccessfulFetchAt": "2026-12-06T13:34:39.139Z",
+        "lastAttemptAt": "2026-12-06T13:34:39.139Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 91
+  "publishedUpcoming": 87
 }
