@@ -843,7 +843,7 @@
         "slug": "madrid-a-tempo-50146160",
         "title": "Madrid a Tempo",
         "startAt": "2026-12-06T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -1131,7 +1131,7 @@
         "slug": "senda-guiada-los-origenes-del-retiro-50150270",
         "title": "Senda guiada 'Los orígenes del Retiro'",
         "startAt": "2026-12-04T00:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1221,7 +1221,7 @@
         "slug": "taller-de-huerto-familiar-11970931",
         "title": "Taller de huerto familiar",
         "startAt": "2026-12-06T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro de Educación Ambiental El Retiro"
       }
     },
@@ -1419,7 +1419,7 @@
         "slug": "verne-50430423",
         "title": "Verne",
         "startAt": "2026-12-05T12:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Teatro de Títeres de El Retiro"
       }
     },
@@ -1545,7 +1545,7 @@
         "slug": "yincana-reciclaje-50496278",
         "title": "Yincana 'Reciclaje'",
         "startAt": "2026-12-06T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
