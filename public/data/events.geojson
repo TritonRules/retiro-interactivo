@@ -114,24 +114,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50147445",
-        "slug": "caracter-la-rueda-zodiacal-50147445",
-        "title": "Carácter. La Rueda Zodiacal",
-        "startAt": "2026-12-05T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -564,24 +546,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50242272",
-        "slug": "forro-en-la-biblio-50242272",
-        "title": "Forró en la Biblio",
-        "startAt": "2026-12-05T11:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -809,42 +773,6 @@
         "startAt": "2026-12-14T11:00:00+01:00",
         "status": "published",
         "venue": "Centro de Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6835,
-          40.4155
-        ]
-      },
-      "properties": {
-        "id": "evt-50069849",
-        "slug": "los-sonidos-de-madrid-50069849",
-        "title": "Los sonidos de Madrid",
-        "startAt": "2026-12-05T10:30:00+01:00",
-        "status": "expired",
-        "venue": "Jardines de El Buen Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50146160",
-        "slug": "madrid-a-tempo-50146160",
-        "title": "Madrid a Tempo",
-        "startAt": "2026-12-06T12:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -1127,24 +1055,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50150270",
-        "slug": "senda-guiada-los-origenes-del-retiro-50150270",
-        "title": "Senda guiada 'Los orígenes del Retiro'",
-        "startAt": "2026-12-04T00:00:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50150274",
         "slug": "sesiones-tematicas-de-huerto-50150274",
         "title": "Sesiones temáticas de huerto",
@@ -1205,24 +1115,6 @@
         "startAt": "2026-12-10T10:30:00+01:00",
         "status": "published",
         "venue": "Jardines de El Buen Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.68618,
-          40.409435
-        ]
-      },
-      "properties": {
-        "id": "evt-11970931",
-        "slug": "taller-de-huerto-familiar-11970931",
-        "title": "Taller de huerto familiar",
-        "startAt": "2026-12-06T11:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro de Educación Ambiental El Retiro"
       }
     },
     {
@@ -1410,24 +1302,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6866962,
-          40.4187197
-        ]
-      },
-      "properties": {
-        "id": "evt-50430423",
-        "slug": "verne-50430423",
-        "title": "Verne",
-        "startAt": "2026-12-05T12:30:00+01:00",
-        "status": "expired",
-        "venue": "Teatro de Títeres de El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -1510,42 +1384,6 @@
         "title": "Yincana Navideña",
         "startAt": "2026-12-26T00:00:00+01:00",
         "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50174281",
-        "slug": "yincana-el-tesoro-de-la-cabana-50174281",
-        "title": "Yincana 'El tesoro de La Cabaña'",
-        "startAt": "2026-12-05T16:30:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50496278",
-        "slug": "yincana-reciclaje-50496278",
-        "title": "Yincana 'Reciclaje'",
-        "startAt": "2026-12-06T11:00:00+01:00",
-        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
