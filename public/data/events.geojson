@@ -15,7 +15,7 @@
         "slug": "acto-de-entrega-del-premio-de-poesia-francisco-de-quevedo-2026-50125274",
         "title": "Acto de entrega del Premio de Poesía Francisco de Quevedo 2026",
         "startAt": "2026-12-09T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -233,6 +233,24 @@
         "startAt": "2026-12-12T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50158002",
+        "slug": "concierto-grupo-arima-50158002",
+        "title": "Concierto grupo 'ARIMA'",
+        "startAt": "2026-12-12T12:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -556,24 +574,6 @@
         "title": "Fundación Piu Mosso. Especial Navidad.",
         "startAt": "2026-12-19T19:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50487571",
-        "slug": "hodie-50487571",
-        "title": "Hodie",
-        "startAt": "2026-12-08T20:00:00+01:00",
-        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -1293,7 +1293,7 @@
         "slug": "una-familia-muy-honrada-50322562",
         "title": "Una familia muy honrada",
         "startAt": "2026-12-09T19:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -1433,6 +1433,24 @@
         ]
       },
       "properties": {
+        "id": "evt-50510469",
+        "slug": "el-pais-invisible-de-vladimir-cruz-50510469",
+        "title": "'El país invisible' de Vladimir Cruz",
+        "startAt": "2026-12-11T19:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
         "id": "evt-50498145",
         "slug": "historias-de-navidad-50498145",
         "title": "'Historias de Navidad'",
@@ -1473,7 +1491,7 @@
         "slug": "stone-soup-con-mamen-storyteller-50372868",
         "title": "'Stone soup', con Mamen Storyteller",
         "startAt": "2026-12-09T18:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }

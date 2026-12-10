@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-09T17:57:19.696Z",
+  "ranAt": "2026-12-10T19:44:42.554Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,7 +8,10 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [],
+  "added": [
+    "evt-50158002",
+    "evt-50510469"
+  ],
   "changed": [
     "evt-50125274",
     "evt-50478643",
@@ -41,7 +44,6 @@
     "evt-50499715",
     "evt-50500570",
     "evt-50500559",
-    "evt-50487571",
     "evt-50487543",
     "evt-50478500",
     "evt-50174257",
@@ -93,9 +95,11 @@
     "evt-50484927",
     "evt-50372868"
   ],
-  "removed": [],
-  "discarded": 3070,
-  "duplicates": 82,
+  "removed": [
+    "evt-50487571"
+  ],
+  "discarded": 3087,
+  "duplicates": 80,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -105,19 +109,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-09T17:57:19.696Z",
-      "lastSuccessfulFetchAt": "2026-12-09T17:57:19.696Z",
+      "fetchedAt": "2026-12-10T19:44:42.554Z",
+      "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
       "fetchError": null,
-      "graphCount": 1766
+      "graphCount": 1780
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-09T17:57:19.696Z",
-      "lastSuccessfulFetchAt": "2026-12-09T17:57:19.696Z",
+      "fetchedAt": "2026-12-10T19:44:42.554Z",
+      "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
       "fetchError": null,
-      "graphCount": 1468
+      "graphCount": 1470
     }
   ],
   "discardSamples": [
@@ -205,6 +209,15 @@
     {
       "discarded": true,
       "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "12233192",
+      "title": "A la fresca, con el ganchillo"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
         "fuera-ambito",
         "sin-localizacion"
       ],
@@ -248,25 +261,9 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50410916",
       "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50411175",
-      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
   "duplicateSamples": [
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50125274",
-      "droppedId": "evt-50125274",
-      "sourceEventId": "50125274",
-      "merged": true
-    },
     {
       "reason": "sourceEventId",
       "keptId": "evt-50478643",
@@ -353,6 +350,13 @@
     },
     {
       "reason": "sourceEventId",
+      "keptId": "evt-50158002",
+      "droppedId": "evt-50158002",
+      "sourceEventId": "50158002",
+      "merged": true
+    },
+    {
+      "reason": "sourceEventId",
       "keptId": "evt-50498207",
       "droppedId": "evt-50498207",
       "sourceEventId": "50498207",
@@ -366,28 +370,28 @@
       "merged": true
     }
   ],
-  "publishedCount": 82,
+  "publishedCount": 83,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-09T17:57:19.696Z",
-    "datasetHash": "c204532c488f46ac02249f8549ca6c00be7e42b9a54433e0f3710c1d5a55b732",
+    "publishedAt": "2026-12-10T19:44:42.554Z",
+    "datasetHash": "26af3c05e4354fc4d9ea91375283d60d5e44a13baa48bb95e730b59635c9f9dd",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-09T17:57:19.696Z",
-        "lastAttemptAt": "2026-12-09T17:57:19.696Z",
+        "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
+        "lastAttemptAt": "2026-12-10T19:44:42.554Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-09T17:57:19.696Z",
-        "lastAttemptAt": "2026-12-09T17:57:19.696Z",
+        "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
+        "lastAttemptAt": "2026-12-10T19:44:42.554Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 81
+  "publishedUpcoming": 80
 }
