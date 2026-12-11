@@ -11,24 +11,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50125274",
-        "slug": "acto-de-entrega-del-premio-de-poesia-francisco-de-quevedo-2026-50125274",
-        "title": "Acto de entrega del Premio de Poesía Francisco de Quevedo 2026",
-        "startAt": "2026-12-09T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
         "id": "evt-50478643",
         "slug": "alas-un-cuento-de-luces-y-sombras-50478643",
         "title": "Alas, un cuento de luces y sombras",
@@ -305,24 +287,6 @@
         "startAt": "2026-10-16T16:30:00+02:00",
         "status": "published",
         "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50266169",
-        "slug": "del-eden-al-tajo-50266169",
-        "title": "Del Edén 'al Tajo'",
-        "startAt": "2026-12-10T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -1050,24 +1014,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50150274",
-        "slug": "sesiones-tematicas-de-huerto-50150274",
-        "title": "Sesiones temáticas de huerto",
-        "startAt": "2026-12-10T16:30:00+01:00",
-        "status": "published",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.68618,
           40.409435
         ]
@@ -1097,24 +1043,6 @@
         "startAt": "2026-12-27T11:00:00+01:00",
         "status": "published",
         "venue": "Centro de Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6835,
-          40.4155
-        ]
-      },
-      "properties": {
-        "id": "evt-12756707",
-        "slug": "taller-de-consumo-y-etiquetado-12756707",
-        "title": "Taller de consumo y etiquetado",
-        "startAt": "2026-12-10T10:30:00+01:00",
-        "status": "published",
-        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -1289,24 +1217,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50322562",
-        "slug": "una-familia-muy-honrada-50322562",
-        "title": "Una familia muy honrada",
-        "startAt": "2026-12-09T19:30:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
         "id": "evt-50500561",
         "slug": "villancicos-de-navidad-50500561",
         "title": "Villancicos de Navidad",
@@ -1433,6 +1343,24 @@
         ]
       },
       "properties": {
+        "id": "evt-50426300",
+        "slug": "claves-y-enigmas-de-la-arquitectura-egipcia-analisis-constructivo-simbo",
+        "title": "'Claves y enigmas de la arquitectura egipcia: análisis constructivo, simbología y misterios del antiguo Egipto' con Lorenzo de la Plaza.",
+        "startAt": "2026-12-14T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
         "id": "evt-50510469",
         "slug": "el-pais-invisible-de-vladimir-cruz-50510469",
         "title": "'El país invisible' de Vladimir Cruz",
@@ -1456,42 +1384,6 @@
         "title": "'Historias de Navidad'",
         "startAt": "2026-12-11T19:00:00+01:00",
         "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50484927",
-        "slug": "la-silla-de-galdos-con-marti-gironell-y-javier-sierra-50484927",
-        "title": "'La silla de Galdós',  con Martí Gironell y Javier Sierra",
-        "startAt": "2026-12-10T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50372868",
-        "slug": "stone-soup-con-mamen-storyteller-50372868",
-        "title": "'Stone soup', con Mamen Storyteller",
-        "startAt": "2026-12-09T18:00:00+01:00",
-        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }

@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T19:44:42.554Z",
+  "ranAt": "2026-12-11T20:57:34.564Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -9,11 +9,9 @@
     "publish": "ok"
   },
   "added": [
-    "evt-50158002",
-    "evt-50510469"
+    "evt-50426300"
   ],
   "changed": [
-    "evt-50125274",
     "evt-50478643",
     "evt-50477257",
     "evt-50221891",
@@ -26,10 +24,10 @@
     "evt-50415948",
     "evt-50499632",
     "evt-50486146",
+    "evt-50158002",
     "evt-50498207",
     "evt-50266151",
     "evt-50148940",
-    "evt-50266169",
     "evt-50477226",
     "evt-50462356",
     "evt-50430430",
@@ -70,10 +68,8 @@
     "evt-50173953",
     "evt-50148218",
     "evt-50202480",
-    "evt-50150274",
     "evt-11771354",
     "evt-11771349",
-    "evt-12756707",
     "evt-11771303",
     "evt-50408098",
     "evt-50202477",
@@ -83,7 +79,6 @@
     "evt-50140512",
     "evt-50509336",
     "evt-50477210",
-    "evt-50322562",
     "evt-50500561",
     "evt-50202482",
     "evt-50148204",
@@ -91,15 +86,20 @@
     "evt-50149656",
     "evt-50149587",
     "evt-50288425",
-    "evt-50498145",
+    "evt-50510469",
+    "evt-50498145"
+  ],
+  "removed": [
+    "evt-50125274",
+    "evt-50266169",
+    "evt-50150274",
+    "evt-12756707",
+    "evt-50322562",
     "evt-50484927",
     "evt-50372868"
   ],
-  "removed": [
-    "evt-50487571"
-  ],
-  "discarded": 3087,
-  "duplicates": 80,
+  "discarded": 3067,
+  "duplicates": 77,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -109,19 +109,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-10T19:44:42.554Z",
-      "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
+      "fetchedAt": "2026-12-11T20:57:34.564Z",
+      "lastSuccessfulFetchAt": "2026-12-11T20:57:34.564Z",
       "fetchError": null,
-      "graphCount": 1780
+      "graphCount": 1765
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-10T19:44:42.554Z",
-      "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
+      "fetchedAt": "2026-12-11T20:57:34.564Z",
+      "lastSuccessfulFetchAt": "2026-12-11T20:57:34.564Z",
       "fetchError": null,
-      "graphCount": 1470
+      "graphCount": 1456
     }
   ],
   "discardSamples": [
@@ -237,6 +237,15 @@
     {
       "discarded": true,
       "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50511596",
+      "title": "Acercándonos a la Inteligencia Artificial"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
         "fuera-ambito",
         "sin-localizacion"
       ],
@@ -252,15 +261,6 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50498696",
       "title": "Actividad infantil: 'El Pozo Mágico'."
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50410916",
-      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
   "duplicateSamples": [
@@ -370,28 +370,28 @@
       "merged": true
     }
   ],
-  "publishedCount": 83,
+  "publishedCount": 77,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-10T19:44:42.554Z",
-    "datasetHash": "26af3c05e4354fc4d9ea91375283d60d5e44a13baa48bb95e730b59635c9f9dd",
+    "publishedAt": "2026-12-11T20:57:34.564Z",
+    "datasetHash": "ecd2f591717e5fec3f3dc34023b19887fe37e128212fe7f1dd910df56ef0cda7",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
-        "lastAttemptAt": "2026-12-10T19:44:42.554Z",
+        "lastSuccessfulFetchAt": "2026-12-11T20:57:34.564Z",
+        "lastAttemptAt": "2026-12-11T20:57:34.564Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-10T19:44:42.554Z",
-        "lastAttemptAt": "2026-12-10T19:44:42.554Z",
+        "lastSuccessfulFetchAt": "2026-12-11T20:57:34.564Z",
+        "lastAttemptAt": "2026-12-11T20:57:34.564Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 80
+  "publishedUpcoming": 77
 }
