@@ -285,7 +285,7 @@
         "slug": "curso-de-huerto-especializado-50148940",
         "title": "Curso de huerto especializado",
         "startAt": "2026-10-16T16:30:00+02:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -321,7 +321,7 @@
         "slug": "el-canto-de-la-sibila-50462356",
         "title": "El canto de la Sibila",
         "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -591,7 +591,7 @@
         "slug": "iniciacion-a-la-fotografia-de-naturaleza-50174257",
         "title": "Iniciación a la Fotografía de naturaleza",
         "startAt": "2026-12-11T10:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Jardines de El Buen Retiro"
       }
     },
@@ -1365,7 +1365,7 @@
         "slug": "el-pais-invisible-de-vladimir-cruz-50510469",
         "title": "'El país invisible' de Vladimir Cruz",
         "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1383,7 +1383,7 @@
         "slug": "historias-de-navidad-50498145",
         "title": "'Historias de Navidad'",
         "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }
