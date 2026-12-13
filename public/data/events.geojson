@@ -51,7 +51,7 @@
         "slug": "aqui-nunca-pasa-nada-50221891",
         "title": "Aquí nunca pasa nada",
         "startAt": "2026-12-12T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -213,7 +213,7 @@
         "slug": "concierto-de-piano-especial-navidad-50486146",
         "title": "Concierto de piano. Especial Navidad",
         "startAt": "2026-12-12T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -231,7 +231,7 @@
         "slug": "concierto-grupo-arima-50158002",
         "title": "Concierto grupo 'ARIMA'",
         "startAt": "2026-12-12T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -276,24 +276,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50148940",
-        "slug": "curso-de-huerto-especializado-50148940",
-        "title": "Curso de huerto especializado",
-        "startAt": "2026-10-16T16:30:00+02:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -305,24 +287,6 @@
         "startAt": "2026-12-31T12:30:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50462356",
-        "slug": "el-canto-de-la-sibila-50462356",
-        "title": "El canto de la Sibila",
-        "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -575,24 +539,6 @@
         "startAt": "2027-01-02T18:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6835,
-          40.4155
-        ]
-      },
-      "properties": {
-        "id": "evt-50174257",
-        "slug": "iniciacion-a-la-fotografia-de-naturaleza-50174257",
-        "title": "Iniciación a la Fotografía de naturaleza",
-        "startAt": "2026-12-11T10:30:00+01:00",
-        "status": "expired",
-        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -1095,7 +1041,7 @@
         "slug": "taller-los-arboles-de-la-cabana-y-taller-herbario-50202477",
         "title": "Taller 'Los árboles de La Cabaña y taller herbario'",
         "startAt": "2026-12-12T16:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1348,42 +1294,6 @@
         "title": "'Claves y enigmas de la arquitectura egipcia: análisis constructivo, simbología y misterios del antiguo Egipto' con Lorenzo de la Plaza.",
         "startAt": "2026-12-14T18:30:00+01:00",
         "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50510469",
-        "slug": "el-pais-invisible-de-vladimir-cruz-50510469",
-        "title": "'El país invisible' de Vladimir Cruz",
-        "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50498145",
-        "slug": "historias-de-navidad-50498145",
-        "title": "'Historias de Navidad'",
-        "startAt": "2026-12-11T19:00:00+01:00",
-        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }
