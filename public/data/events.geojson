@@ -42,24 +42,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50221891",
-        "slug": "aqui-nunca-pasa-nada-50221891",
-        "title": "Aquí nunca pasa nada",
-        "startAt": "2026-12-12T12:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -204,42 +186,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50486146",
-        "slug": "concierto-de-piano-especial-navidad-50486146",
-        "title": "Concierto de piano. Especial Navidad",
-        "startAt": "2026-12-12T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50158002",
-        "slug": "concierto-grupo-arima-50158002",
-        "title": "Concierto grupo 'ARIMA'",
-        "startAt": "2026-12-12T12:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6789381,
           40.4167401
         ]
@@ -249,7 +195,7 @@
         "slug": "concierto-luces-de-vispera-50498207",
         "title": "Concierto 'Luces de víspera'",
         "startAt": "2026-12-13T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -303,7 +249,7 @@
         "slug": "el-circo-de-las-marionetas-50430430",
         "title": "El circo de las marionetas",
         "startAt": "2026-12-12T12:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Teatro de Títeres de El Retiro"
       }
     },
@@ -555,7 +501,7 @@
         "slug": "la-casa-de-bernarda-alba-50265824",
         "title": "La casa de Bernarda Alba",
         "startAt": "2026-12-13T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -933,7 +879,7 @@
         "slug": "senda-guiada-las-aves-del-retiro-iniciacion-a-la-ornitologia-50148218",
         "title": "Senda guiada 'Las aves del Retiro: iniciación a la Ornitología'",
         "startAt": "2026-12-12T00:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -969,7 +915,7 @@
         "slug": "taller-de-comederos-para-aves-11771354",
         "title": "Taller de comederos para aves",
         "startAt": "2026-12-13T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro de Educación Ambiental El Retiro"
       }
     },
@@ -1025,24 +971,6 @@
         "startAt": "2026-10-14T12:00:00+02:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
-        "id": "evt-50202477",
-        "slug": "taller-los-arboles-de-la-cabana-y-taller-herbario-50202477",
-        "title": "Taller 'Los árboles de La Cabaña y taller herbario'",
-        "startAt": "2026-12-12T16:30:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
     {
@@ -1257,7 +1185,7 @@
         "slug": "yincana-todos-los-animales-estan-conectados-50149587",
         "title": "Yincana 'Todos los animales están conectados'.",
         "startAt": "2026-12-13T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -1293,6 +1221,96 @@
         "slug": "claves-y-enigmas-de-la-arquitectura-egipcia-analisis-constructivo-simbo",
         "title": "'Claves y enigmas de la arquitectura egipcia: análisis constructivo, simbología y misterios del antiguo Egipto' con Lorenzo de la Plaza.",
         "startAt": "2026-12-14T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50514198",
+        "slug": "china-2050-evolucion-y-desarrollo-en-el-siglo-xxi-por-pedro-lavado-y-alb",
+        "title": "China 2050. Evolución y desarrollo en el siglo XXI, por Pedro Lavado y Alberto Carbajo",
+        "startAt": "2026-12-16T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50514583",
+        "slug": "ciclo-reflexapiens-caricias-y-refuerzos-el-reconocimiento-de-la-tribu-co",
+        "title": "Ciclo Reflexapiens: 'Caricias y refuerzos: el reconocimiento de la tribu', con José Luis Martorrell",
+        "startAt": "2026-12-18T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50445680",
+        "slug": "estrias-cineforum-inside-llewin-lewis-50445680",
+        "title": "Estrías Cineforum: 'Inside Llewin Lewis'",
+        "startAt": "2026-12-17T18:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50095029",
+        "slug": "swing-en-la-biblioteca-50095029",
+        "title": "Swing en la biblioteca",
+        "startAt": "2026-12-19T12:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50514543",
+        "slug": "teatro-el-ano-se-despide-hay-que-huir-de-los-anos-cuando-pasan-50514543",
+        "title": "Teatro 'El año se despide: ¿hay que huir de los años, cuando pasan?'",
+        "startAt": "2026-12-17T19:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
