@@ -78,6 +78,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50514198",
+        "slug": "china-2050-evolucion-y-desarrollo-en-el-siglo-xxi-por-pedro-lavado-y-alb",
+        "title": "China 2050. Evolución y desarrollo en el siglo XXI, por Pedro Lavado y Alberto Carbajo",
+        "startAt": "2026-12-16T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -89,6 +107,24 @@
         "startAt": "2027-01-05T12:30:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50514583",
+        "slug": "ciclo-reflexapiens-caricias-y-refuerzos-el-reconocimiento-de-la-tribu-co",
+        "title": "Ciclo Reflexapiens: 'Caricias y refuerzos: el reconocimiento de la tribu', con José Luis Martorrell",
+        "startAt": "2026-12-18T18:30:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -191,30 +227,12 @@
         ]
       },
       "properties": {
-        "id": "evt-50498207",
-        "slug": "concierto-luces-de-vispera-50498207",
-        "title": "Concierto 'Luces de víspera'",
-        "startAt": "2026-12-13T12:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50266151",
-        "slug": "coro-tirso-50266151",
-        "title": "Coro Tirso",
-        "startAt": "2026-12-14T19:30:00+01:00",
+        "id": "evt-50076696",
+        "slug": "dialogos-sonoros-de-viena-a-buenos-aires-50076696",
+        "title": "Diálogos sonoros: de Viena a Buenos Aires",
+        "startAt": "2026-12-20T12:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -232,24 +250,6 @@
         "title": "El Bistró de Julieta",
         "startAt": "2026-12-31T12:30:00+01:00",
         "status": "published",
-        "venue": "Teatro de Títeres de El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6866962,
-          40.4187197
-        ]
-      },
-      "properties": {
-        "id": "evt-50430430",
-        "slug": "el-circo-de-las-marionetas-50430430",
-        "title": "El circo de las marionetas",
-        "startAt": "2026-12-12T12:30:00+01:00",
-        "status": "expired",
         "venue": "Teatro de Títeres de El Retiro"
       }
     },
@@ -438,6 +438,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50445680",
+        "slug": "estrias-cineforum-inside-llewin-lewis-50445680",
+        "title": "Estrías Cineforum: 'Inside Llewin Lewis'",
+        "startAt": "2026-12-17T18:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -484,24 +502,6 @@
         "title": "Imaginando las cuatro estaciones",
         "startAt": "2027-01-02T18:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50265824",
-        "slug": "la-casa-de-bernarda-alba-50265824",
-        "title": "La casa de Bernarda Alba",
-        "startAt": "2026-12-13T19:00:00+01:00",
-        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -582,24 +582,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50500326",
-        "slug": "leete-china-vagabundos-de-hao-jingfang-50500326",
-        "title": "Léete China: 'Vagabundos', de Hao Jingfang",
-        "startAt": "2026-12-14T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -618,17 +600,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.68618,
-          40.409435
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-50431987",
-        "slug": "los-mas-pequenos-tambien-plantamos-50431987",
-        "title": "Los más pequeños también plantamos",
-        "startAt": "2026-12-14T11:00:00+01:00",
+        "id": "evt-50455493",
+        "slug": "los-grandes-embaucadores-de-los-mitos-a-las-operas-parte-2-con-manuel-ol",
+        "title": "Los grandes embaucadores: de los mitos a las óperas, parte 2, con Manuel Oliveira Calvet",
+        "startAt": "2026-12-21T19:00:00+01:00",
         "status": "published",
-        "venue": "Centro de Educación Ambiental El Retiro"
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -717,7 +699,7 @@
         "slug": "nuevos-horizontes-conceptuales-en-el-arte-50322662",
         "title": "Nuevos horizontes conceptuales en el arte",
         "startAt": "2026-12-15T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -875,24 +857,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50148218",
-        "slug": "senda-guiada-las-aves-del-retiro-iniciacion-a-la-ornitologia-50148218",
-        "title": "Senda guiada 'Las aves del Retiro: iniciación a la Ornitología'",
-        "startAt": "2026-12-12T00:00:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50202480",
         "slug": "senda-guiada-los-caprichos-romanticos-de-fernando-vii-50202480",
         "title": "Senda guiada 'Los Caprichos Románticos de Fernando VII'",
@@ -906,17 +870,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.68618,
-          40.409435
+          -3.6789381,
+          40.4167401
         ]
       },
       "properties": {
-        "id": "evt-11771354",
-        "slug": "taller-de-comederos-para-aves-11771354",
-        "title": "Taller de comederos para aves",
-        "startAt": "2026-12-13T11:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro de Educación Ambiental El Retiro"
+        "id": "evt-50095029",
+        "slug": "swing-en-la-biblioteca-50095029",
+        "title": "Swing en la biblioteca",
+        "startAt": "2026-12-19T12:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -1001,11 +965,29 @@
         ]
       },
       "properties": {
+        "id": "evt-50514543",
+        "slug": "teatro-el-ano-se-despide-hay-que-huir-de-los-anos-cuando-pasan-50514543",
+        "title": "Teatro 'El año se despide: ¿hay que huir de los años, cuando pasan?'",
+        "startAt": "2026-12-17T19:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
         "id": "evt-50217974",
         "slug": "tertulia-literaria-hispanoamericana-rafael-montesinos-50217974",
         "title": "Tertulia Literaria Hispanoamericana 'Rafael Montesinos'",
         "startAt": "2026-12-15T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1181,138 +1163,12 @@
         ]
       },
       "properties": {
-        "id": "evt-50149587",
-        "slug": "yincana-todos-los-animales-estan-conectados-50149587",
-        "title": "Yincana 'Todos los animales están conectados'.",
-        "startAt": "2026-12-13T11:00:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50288425",
         "slug": "yincana-clic-clac-a-reciclar-50288425",
         "title": "Yincana 'Clic, clac a reciclar'",
         "startAt": "2026-12-19T16:30:00+01:00",
         "status": "published",
         "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50426300",
-        "slug": "claves-y-enigmas-de-la-arquitectura-egipcia-analisis-constructivo-simbo",
-        "title": "'Claves y enigmas de la arquitectura egipcia: análisis constructivo, simbología y misterios del antiguo Egipto' con Lorenzo de la Plaza.",
-        "startAt": "2026-12-14T18:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514198",
-        "slug": "china-2050-evolucion-y-desarrollo-en-el-siglo-xxi-por-pedro-lavado-y-alb",
-        "title": "China 2050. Evolución y desarrollo en el siglo XXI, por Pedro Lavado y Alberto Carbajo",
-        "startAt": "2026-12-16T18:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514583",
-        "slug": "ciclo-reflexapiens-caricias-y-refuerzos-el-reconocimiento-de-la-tribu-co",
-        "title": "Ciclo Reflexapiens: 'Caricias y refuerzos: el reconocimiento de la tribu', con José Luis Martorrell",
-        "startAt": "2026-12-18T18:30:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50445680",
-        "slug": "estrias-cineforum-inside-llewin-lewis-50445680",
-        "title": "Estrías Cineforum: 'Inside Llewin Lewis'",
-        "startAt": "2026-12-17T18:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50095029",
-        "slug": "swing-en-la-biblioteca-50095029",
-        "title": "Swing en la biblioteca",
-        "startAt": "2026-12-19T12:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514543",
-        "slug": "teatro-el-ano-se-despide-hay-que-huir-de-los-anos-cuando-pasan-50514543",
-        "title": "Teatro 'El año se despide: ¿hay que huir de los años, cuando pasan?'",
-        "startAt": "2026-12-17T19:00:00+01:00",
-        "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }
   ]
