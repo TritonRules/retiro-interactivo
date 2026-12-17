@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T15:26:05.666Z",
+  "ranAt": "2026-12-17T10:59:24.072Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,7 +8,10 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [],
+  "added": [
+    "evt-50516932",
+    "evt-50517387"
+  ],
   "changed": [
     "evt-50478643",
     "evt-50477257",
@@ -48,7 +51,6 @@
     "evt-50080228",
     "evt-50477207",
     "evt-50487541",
-    "evt-50322662",
     "evt-50500569",
     "evt-50477232",
     "evt-50477248",
@@ -64,7 +66,6 @@
     "evt-50408098",
     "evt-50174252",
     "evt-50514543",
-    "evt-50217974",
     "evt-50500562",
     "evt-50140512",
     "evt-50509336",
@@ -76,8 +77,11 @@
     "evt-50149656",
     "evt-50288425"
   ],
-  "removed": [],
-  "discarded": 2637,
+  "removed": [
+    "evt-50322662",
+    "evt-50217974"
+  ],
+  "discarded": 2723,
   "duplicates": 65,
   "errors": [],
   "published": true,
@@ -88,19 +92,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-16T15:26:05.666Z",
-      "lastSuccessfulFetchAt": "2026-12-16T15:26:05.666Z",
+      "fetchedAt": "2026-12-17T10:59:24.072Z",
+      "lastSuccessfulFetchAt": "2026-12-17T10:59:24.072Z",
       "fetchError": null,
-      "graphCount": 1524
+      "graphCount": 1562
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-16T15:26:05.666Z",
-      "lastSuccessfulFetchAt": "2026-12-16T15:26:05.666Z",
+      "fetchedAt": "2026-12-17T10:59:24.072Z",
+      "lastSuccessfulFetchAt": "2026-12-17T10:59:24.072Z",
       "fetchError": null,
-      "graphCount": 1243
+      "graphCount": 1291
     }
   ],
   "discardSamples": [
@@ -157,15 +161,6 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50388166",
       "title": "41ª Muestra del Libro Infantil y Juvenil - Biblioteca María Zambrano"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50506022",
-      "title": "41ª Muestra del Libro Infantil y Juvenil. Cuentacuentos 'Caminos con patas' por Juan Villén"
     },
     {
       "discarded": true,
@@ -239,6 +234,15 @@
       ],
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50410916",
+      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50411175",
       "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
@@ -352,25 +356,25 @@
   "publishedCount": 65,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-16T15:26:05.666Z",
-    "datasetHash": "14f0d7fcab5b0f395a17d1926f1bba62462d20ebc4d703fd6e621c3edcb4e619",
+    "publishedAt": "2026-12-17T10:59:24.072Z",
+    "datasetHash": "d3895a554aa1e308e93fc5a04c817be84eabbad1b0f5ace9ef8c07604e53edac",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-16T15:26:05.666Z",
-        "lastAttemptAt": "2026-12-16T15:26:05.666Z",
+        "lastSuccessfulFetchAt": "2026-12-17T10:59:24.072Z",
+        "lastAttemptAt": "2026-12-17T10:59:24.072Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-16T15:26:05.666Z",
-        "lastAttemptAt": "2026-12-16T15:26:05.666Z",
+        "lastSuccessfulFetchAt": "2026-12-17T10:59:24.072Z",
+        "lastAttemptAt": "2026-12-17T10:59:24.072Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 63
+  "publishedUpcoming": 61
 }
