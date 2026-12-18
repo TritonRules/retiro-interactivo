@@ -465,7 +465,7 @@
         "slug": "estrias-cineforum-inside-llewin-lewis-50445680",
         "title": "Estrías Cineforum: 'Inside Llewin Lewis'",
         "startAt": "2026-12-17T18:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -537,7 +537,7 @@
         "slug": "la-memoria-es-un-caracol-50146307",
         "title": "La memoria es un caracol",
         "startAt": "2026-12-17T18:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -987,7 +987,7 @@
         "slug": "teatro-el-ano-se-despide-hay-que-huir-de-los-anos-cuando-pasan-50514543",
         "title": "Teatro 'El año se despide: ¿hay que huir de los años, cuando pasan?'",
         "startAt": "2026-12-17T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1169,6 +1169,24 @@
         "startAt": "2026-12-19T16:30:00+01:00",
         "status": "published",
         "venue": "Aula ambiental La Cabaña del Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50519281",
+        "slug": "ciclo-prometeo-en-el-jardin-la-cuestion-judia-un-espejo-de-nuestro-tiemp",
+        "title": "Ciclo 'Prometeo en el jardín': La cuestión judía: un espejo de nuestro tiempo",
+        "startAt": "2027-01-14T19:00:00+01:00",
+        "status": "published",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     }
   ]
