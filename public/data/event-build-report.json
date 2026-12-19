@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T10:35:56.759Z",
+  "ranAt": "2026-12-19T10:05:20.331Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -9,16 +9,24 @@
     "publish": "ok"
   },
   "added": [
-    "evt-50519281"
+    "evt-12048589",
+    "evt-50431989",
+    "evt-11769616",
+    "evt-50432000",
+    "evt-50432003",
+    "evt-11769588",
+    "evt-50343435",
+    "evt-12048875",
+    "evt-50520329"
   ],
   "changed": [
     "evt-50478643",
     "evt-50477257",
     "evt-50509339",
     "evt-50488525",
-    "evt-50514198",
     "evt-50477204",
     "evt-50514583",
+    "evt-50519281",
     "evt-50477223",
     "evt-50477254",
     "evt-50477251",
@@ -37,11 +45,9 @@
     "evt-50516932",
     "evt-50499715",
     "evt-50500570",
-    "evt-50445680",
     "evt-50500559",
     "evt-50487543",
     "evt-50478500",
-    "evt-50146307",
     "evt-50147284",
     "evt-50477260",
     "evt-50499646",
@@ -63,24 +69,28 @@
     "evt-50095029",
     "evt-11771349",
     "evt-11771303",
-    "evt-50408098",
     "evt-50174252",
     "evt-50517387",
-    "evt-50514543",
     "evt-50500562",
     "evt-50140512",
     "evt-50509336",
     "evt-50477210",
     "evt-50500561",
     "evt-50202482",
-    "evt-50148204",
-    "evt-50265465",
     "evt-50149656",
     "evt-50288425"
   ],
-  "removed": [],
-  "discarded": 2712,
-  "duplicates": 61,
+  "removed": [
+    "evt-50514198",
+    "evt-50445680",
+    "evt-50146307",
+    "evt-50408098",
+    "evt-50514543",
+    "evt-50148204",
+    "evt-50265465"
+  ],
+  "discarded": 2591,
+  "duplicates": 68,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -90,19 +100,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-18T10:35:56.759Z",
-      "lastSuccessfulFetchAt": "2026-12-18T10:35:56.759Z",
+      "fetchedAt": "2026-12-19T10:05:20.331Z",
+      "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
       "fetchError": null,
-      "graphCount": 1562
+      "graphCount": 1482
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-18T10:35:56.759Z",
-      "lastSuccessfulFetchAt": "2026-12-18T10:35:56.759Z",
+      "fetchedAt": "2026-12-19T10:05:20.331Z",
+      "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
       "fetchError": null,
-      "graphCount": 1277
+      "graphCount": 1245
     }
   ],
   "discardSamples": [
@@ -157,8 +167,26 @@
         "fuera-ambito"
       ],
       "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50513242",
+      "title": "41ª Muestra del Libro Infantil y Juvenil - Biblioteca Ángel González"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
       "sourceEventId": "50388166",
       "title": "41ª Muestra del Libro Infantil y Juvenil - Biblioteca María Zambrano"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50506022",
+      "title": "41ª Muestra del Libro Infantil y Juvenil. Cuentacuentos 'Me lo contó un pajarito' por Alejandra Venturini"
     },
     {
       "discarded": true,
@@ -224,24 +252,6 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50498696",
       "title": "Actividad infantil: 'El Pozo Mágico'."
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50410916",
-      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50411175",
-      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
   "duplicateSamples": [
@@ -257,6 +267,20 @@
       "keptId": "evt-50477257",
       "droppedId": "evt-50477257",
       "sourceEventId": "50477257",
+      "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-12048589",
+      "droppedId": "evt-12048589",
+      "sourceEventId": "12048589",
+      "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-50431989",
+      "droppedId": "evt-50431989",
+      "sourceEventId": "50431989",
       "merged": true
     },
     {
@@ -285,6 +309,13 @@
       "keptId": "evt-50514583",
       "droppedId": "evt-50514583",
       "sourceEventId": "50514583",
+      "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-50519281",
+      "droppedId": "evt-50519281",
+      "sourceEventId": "50519281",
       "merged": true
     },
     {
@@ -328,51 +359,30 @@
       "droppedId": "evt-50076696",
       "sourceEventId": "50076696",
       "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50477226",
-      "droppedId": "evt-50477226",
-      "sourceEventId": "50477226",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50477245",
-      "droppedId": "evt-50477245",
-      "sourceEventId": "50477245",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50509331",
-      "droppedId": "evt-50509331",
-      "sourceEventId": "50509331",
-      "merged": true
     }
   ],
-  "publishedCount": 66,
+  "publishedCount": 68,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-18T10:35:56.759Z",
-    "datasetHash": "a9ea3794306e47aa3b3fd204b9338ba3605619e349e8247eb8605e17e8bb899f",
+    "publishedAt": "2026-12-19T10:05:20.331Z",
+    "datasetHash": "5d94b9d15a329ee1f6e263e7077e9d27899470b30030aa4d1bfff83a5494b244",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-18T10:35:56.759Z",
-        "lastAttemptAt": "2026-12-18T10:35:56.759Z",
+        "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
+        "lastAttemptAt": "2026-12-19T10:05:20.331Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-18T10:35:56.759Z",
-        "lastAttemptAt": "2026-12-18T10:35:56.759Z",
+        "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
+        "lastAttemptAt": "2026-12-19T10:05:20.331Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 59
+  "publishedUpcoming": 65
 }

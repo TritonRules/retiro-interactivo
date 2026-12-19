@@ -42,6 +42,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-12048589",
+        "slug": "arboles-de-el-retiro-12048589",
+        "title": "Árboles de El Retiro",
+        "startAt": "2027-01-14T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-50431989",
+        "slug": "artes-en-el-retiro-50431989",
+        "title": "Artes en el Retiro",
+        "startAt": "2027-01-09T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -78,24 +114,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514198",
-        "slug": "china-2050-evolucion-y-desarrollo-en-el-siglo-xxi-por-pedro-lavado-y-alb",
-        "title": "China 2050. Evolución y desarrollo en el siglo XXI, por Pedro Lavado y Alberto Carbajo",
-        "startAt": "2026-12-16T18:30:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -123,6 +141,24 @@
         "slug": "ciclo-reflexapiens-caricias-y-refuerzos-el-reconocimiento-de-la-tribu-co",
         "title": "Ciclo Reflexapiens: 'Caricias y refuerzos: el reconocimiento de la tribu', con José Luis Martorrell",
         "startAt": "2026-12-18T18:30:00+01:00",
+        "status": "expired",
+        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6789381,
+          40.4167401
+        ]
+      },
+      "properties": {
+        "id": "evt-50519281",
+        "slug": "ciclo-prometeo-en-el-jardin-la-cuestion-judia-un-espejo-de-nuestro-tiemp",
+        "title": "Ciclo 'Prometeo en el jardín': La cuestión judía: un espejo de nuestro tiempo",
+        "startAt": "2027-01-14T19:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
@@ -233,6 +269,60 @@
         "startAt": "2026-12-20T12:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-11769616",
+        "slug": "el-agua-en-los-jardines-de-el-retiro-11769616",
+        "title": "El agua en los jardines de El Retiro",
+        "startAt": "2027-03-11T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-50432000",
+        "slug": "el-agua-en-los-jardines-de-el-retiro-50432000",
+        "title": "El agua en los jardines de El Retiro",
+        "startAt": "2027-02-20T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-50432003",
+        "slug": "el-agua-en-los-jardines-de-el-retiro-50432003",
+        "title": "El agua en los jardines de El Retiro",
+        "startAt": "2026-12-19T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
       }
     },
     {
@@ -438,6 +528,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-11769588",
+        "slug": "esculturas-desconocidas-de-el-retiro-i-11769588",
+        "title": "Esculturas desconocidas de El Retiro I",
+        "startAt": "2027-02-04T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-50343435",
+        "slug": "esculturas-desconocidas-de-el-retiro-ii-50343435",
+        "title": "Esculturas desconocidas de El Retiro II",
+        "startAt": "2027-02-25T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6840988,
           40.4192106
         ]
@@ -449,24 +575,6 @@
         "startAt": "2027-01-05T12:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50445680",
-        "slug": "estrias-cineforum-inside-llewin-lewis-50445680",
-        "title": "Estrías Cineforum: 'Inside Llewin Lewis'",
-        "startAt": "2026-12-17T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -533,29 +641,11 @@
         ]
       },
       "properties": {
-        "id": "evt-50146307",
-        "slug": "la-memoria-es-un-caracol-50146307",
-        "title": "La memoria es un caracol",
-        "startAt": "2026-12-17T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
         "id": "evt-50147284",
         "slug": "la-musica-de-las-palabras-50147284",
         "title": "La música de las palabras",
         "startAt": "2026-12-18T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -726,6 +816,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-12048875",
+        "slug": "paseo-historico-prado-recoletos-i-12048875",
+        "title": "Paseo histórico Prado Recoletos I",
+        "startAt": "2027-03-04T11:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6866962,
           40.4187197
         ]
@@ -843,7 +951,7 @@
         "slug": "senda-guiada-especies-exoticas-en-el-parque-del-retiro-50173953",
         "title": "Senda guiada 'Especies exóticas en el Parque del Retiro'",
         "startAt": "2026-12-18T16:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },
@@ -924,24 +1032,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50408098",
-        "slug": "taller-para-dejar-de-fumar-50408098",
-        "title": "Taller para dejar de fumar",
-        "startAt": "2026-10-14T12:00:00+02:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.679318,
           40.409123
         ]
@@ -970,24 +1060,6 @@
         "title": "Teatro para el año nuevo",
         "startAt": "2027-01-14T19:00:00+01:00",
         "status": "published",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514543",
-        "slug": "teatro-el-ano-se-despide-hay-que-huir-de-los-anos-cuando-pasan-50514543",
-        "title": "Teatro 'El año se despide: ¿hay que huir de los años, cuando pasan?'",
-        "startAt": "2026-12-17T19:00:00+01:00",
-        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1109,42 +1181,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50148204",
-        "slug": "visita-guiada-al-campo-del-moro-50148204",
-        "title": "Visita guiada al Campo del Moro",
-        "startAt": "2026-12-16T11:00:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50265465",
-        "slug": "x-concurso-fotografico-50265465",
-        "title": "X Concurso fotográfico",
-        "startAt": "2026-12-16T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50149656",
         "slug": "yincana-navidena-50149656",
         "title": "Yincana Navideña",
@@ -1181,10 +1217,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50519281",
-        "slug": "ciclo-prometeo-en-el-jardin-la-cuestion-judia-un-espejo-de-nuestro-tiemp",
-        "title": "Ciclo 'Prometeo en el jardín': La cuestión judía: un espejo de nuestro tiempo",
-        "startAt": "2027-01-14T19:00:00+01:00",
+        "id": "evt-50520329",
+        "slug": "egipto-eterno-imagenes-del-pasado-y-legado-en-el-presente-50520329",
+        "title": "'Egipto eterno. Imágenes del pasado y legado en el presente'",
+        "startAt": "2027-01-11T18:30:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
