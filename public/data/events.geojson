@@ -105,7 +105,7 @@
         "slug": "canta-navidad-2026-50488525",
         "title": "Canta Navidad 2026",
         "startAt": "2026-12-19T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -125,24 +125,6 @@
         "startAt": "2027-01-05T12:30:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50514583",
-        "slug": "ciclo-reflexapiens-caricias-y-refuerzos-el-reconocimiento-de-la-tribu-co",
-        "title": "Ciclo Reflexapiens: 'Caricias y refuerzos: el reconocimiento de la tribu', con José Luis Martorrell",
-        "startAt": "2026-12-18T18:30:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -321,7 +303,7 @@
         "slug": "el-agua-en-los-jardines-de-el-retiro-50432003",
         "title": "El agua en los jardines de El Retiro",
         "startAt": "2026-12-19T11:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro de Información y Educación Ambiental El Retiro"
       }
     },
@@ -591,7 +573,7 @@
         "slug": "fundacion-piu-mosso-especial-navidad-50500559",
         "title": "Fundación Piu Mosso. Especial Navidad.",
         "startAt": "2026-12-19T19:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -628,24 +610,6 @@
         "title": "Imaginando las cuatro estaciones",
         "startAt": "2027-01-02T18:00:00+01:00",
         "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50147284",
-        "slug": "la-musica-de-las-palabras-50147284",
-        "title": "La música de las palabras",
-        "startAt": "2026-12-18T19:00:00+01:00",
-        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -947,24 +911,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50173953",
-        "slug": "senda-guiada-especies-exoticas-en-el-parque-del-retiro-50173953",
-        "title": "Senda guiada 'Especies exóticas en el Parque del Retiro'",
-        "startAt": "2026-12-18T16:30:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50202480",
         "slug": "senda-guiada-los-caprichos-romanticos-de-fernando-vii-50202480",
         "title": "Senda guiada 'Los Caprichos Románticos de Fernando VII'",
@@ -987,7 +933,7 @@
         "slug": "swing-en-la-biblioteca-50095029",
         "title": "Swing en la biblioteca",
         "startAt": "2026-12-19T12:00:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
@@ -1203,7 +1149,7 @@
         "slug": "yincana-clic-clac-a-reciclar-50288425",
         "title": "Yincana 'Clic, clac a reciclar'",
         "startAt": "2026-12-19T16:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Aula ambiental La Cabaña del Retiro"
       }
     },

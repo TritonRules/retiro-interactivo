@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-19T10:05:20.331Z",
+  "ranAt": "2026-12-20T10:11:01.648Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,24 +8,15 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [
-    "evt-12048589",
-    "evt-50431989",
-    "evt-11769616",
-    "evt-50432000",
-    "evt-50432003",
-    "evt-11769588",
-    "evt-50343435",
-    "evt-12048875",
-    "evt-50520329"
-  ],
+  "added": [],
   "changed": [
     "evt-50478643",
     "evt-50477257",
+    "evt-12048589",
+    "evt-50431989",
     "evt-50509339",
     "evt-50488525",
     "evt-50477204",
-    "evt-50514583",
     "evt-50519281",
     "evt-50477223",
     "evt-50477254",
@@ -33,6 +24,9 @@
     "evt-50415948",
     "evt-50499632",
     "evt-50076696",
+    "evt-11769616",
+    "evt-50432000",
+    "evt-50432003",
     "evt-50477226",
     "evt-50477245",
     "evt-50509331",
@@ -44,11 +38,12 @@
     "evt-50478655",
     "evt-50516932",
     "evt-50499715",
+    "evt-11769588",
+    "evt-50343435",
     "evt-50500570",
     "evt-50500559",
     "evt-50487543",
     "evt-50478500",
-    "evt-50147284",
     "evt-50477260",
     "evt-50499646",
     "evt-50500560",
@@ -58,13 +53,13 @@
     "evt-50477207",
     "evt-50487541",
     "evt-50500569",
+    "evt-12048875",
     "evt-50477232",
     "evt-50477248",
     "evt-50499666",
     "evt-50487544",
     "evt-50477220",
     "evt-50149638",
-    "evt-50173953",
     "evt-50202480",
     "evt-50095029",
     "evt-11771349",
@@ -78,19 +73,16 @@
     "evt-50500561",
     "evt-50202482",
     "evt-50149656",
-    "evt-50288425"
+    "evt-50288425",
+    "evt-50520329"
   ],
   "removed": [
-    "evt-50514198",
-    "evt-50445680",
-    "evt-50146307",
-    "evt-50408098",
-    "evt-50514543",
-    "evt-50148204",
-    "evt-50265465"
+    "evt-50514583",
+    "evt-50147284",
+    "evt-50173953"
   ],
-  "discarded": 2591,
-  "duplicates": 68,
+  "discarded": 2389,
+  "duplicates": 65,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -100,19 +92,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-19T10:05:20.331Z",
-      "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
+      "fetchedAt": "2026-12-20T10:11:01.648Z",
+      "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
       "fetchError": null,
-      "graphCount": 1482
+      "graphCount": 1366
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-19T10:05:20.331Z",
-      "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
+      "fetchedAt": "2026-12-20T10:11:01.648Z",
+      "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
       "fetchError": null,
-      "graphCount": 1245
+      "graphCount": 1153
     }
   ],
   "discardSamples": [
@@ -306,13 +298,6 @@
     },
     {
       "reason": "sourceEventId",
-      "keptId": "evt-50514583",
-      "droppedId": "evt-50514583",
-      "sourceEventId": "50514583",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
       "keptId": "evt-50519281",
       "droppedId": "evt-50519281",
       "sourceEventId": "50519281",
@@ -359,30 +344,37 @@
       "droppedId": "evt-50076696",
       "sourceEventId": "50076696",
       "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-11769616",
+      "droppedId": "evt-11769616",
+      "sourceEventId": "11769616",
+      "merged": true
     }
   ],
-  "publishedCount": 68,
+  "publishedCount": 65,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-19T10:05:20.331Z",
-    "datasetHash": "5d94b9d15a329ee1f6e263e7077e9d27899470b30030aa4d1bfff83a5494b244",
+    "publishedAt": "2026-12-20T10:11:01.648Z",
+    "datasetHash": "92aa4d7f4042c57af1f5b9eacc3a3522f35b70f6f06af8db55051993bea77f4d",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
-        "lastAttemptAt": "2026-12-19T10:05:20.331Z",
+        "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
+        "lastAttemptAt": "2026-12-20T10:11:01.648Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-19T10:05:20.331Z",
-        "lastAttemptAt": "2026-12-19T10:05:20.331Z",
+        "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
+        "lastAttemptAt": "2026-12-20T10:11:01.648Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 65
+  "publishedUpcoming": 60
 }
