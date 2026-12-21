@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-20T10:11:01.648Z",
+  "ranAt": "2026-12-21T11:53:02.880Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -76,13 +76,9 @@
     "evt-50288425",
     "evt-50520329"
   ],
-  "removed": [
-    "evt-50514583",
-    "evt-50147284",
-    "evt-50173953"
-  ],
-  "discarded": 2389,
-  "duplicates": 65,
+  "removed": [],
+  "discarded": 2271,
+  "duplicates": 60,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -92,8 +88,8 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-20T10:11:01.648Z",
-      "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
+      "fetchedAt": "2026-12-21T11:53:02.880Z",
+      "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
       "fetchError": null,
       "graphCount": 1366
     },
@@ -101,10 +97,10 @@
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-20T10:11:01.648Z",
-      "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
+      "fetchedAt": "2026-12-21T11:53:02.880Z",
+      "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
       "fetchError": null,
-      "graphCount": 1153
+      "graphCount": 1030
     }
   ],
   "discardSamples": [
@@ -284,13 +280,6 @@
     },
     {
       "reason": "sourceEventId",
-      "keptId": "evt-50488525",
-      "droppedId": "evt-50488525",
-      "sourceEventId": "50488525",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
       "keptId": "evt-50477204",
       "droppedId": "evt-50477204",
       "sourceEventId": "50477204",
@@ -351,30 +340,37 @@
       "droppedId": "evt-11769616",
       "sourceEventId": "11769616",
       "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-50432000",
+      "droppedId": "evt-50432000",
+      "sourceEventId": "50432000",
+      "merged": true
     }
   ],
   "publishedCount": 65,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-20T10:11:01.648Z",
-    "datasetHash": "92aa4d7f4042c57af1f5b9eacc3a3522f35b70f6f06af8db55051993bea77f4d",
+    "publishedAt": "2026-12-21T11:53:02.880Z",
+    "datasetHash": "1a9f34cf2d3991425c5e3cfb6838b2b554c976b70761b1c80aea93c88cef7fce",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
-        "lastAttemptAt": "2026-12-20T10:11:01.648Z",
+        "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
+        "lastAttemptAt": "2026-12-21T11:53:02.880Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-20T10:11:01.648Z",
-        "lastAttemptAt": "2026-12-20T10:11:01.648Z",
+        "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
+        "lastAttemptAt": "2026-12-21T11:53:02.880Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 60
+  "publishedUpcoming": 55
 }
