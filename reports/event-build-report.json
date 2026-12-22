@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-21T11:53:02.880Z",
+  "ranAt": "2026-12-22T11:40:24.203Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,14 +8,16 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [],
+  "added": [
+    "evt-50522544",
+    "evt-50501332"
+  ],
   "changed": [
     "evt-50478643",
     "evt-50477257",
     "evt-12048589",
     "evt-50431989",
     "evt-50509339",
-    "evt-50488525",
     "evt-50477204",
     "evt-50519281",
     "evt-50477223",
@@ -23,10 +25,8 @@
     "evt-50477251",
     "evt-50415948",
     "evt-50499632",
-    "evt-50076696",
     "evt-11769616",
     "evt-50432000",
-    "evt-50432003",
     "evt-50477226",
     "evt-50477245",
     "evt-50509331",
@@ -34,14 +34,12 @@
     "evt-50509342",
     "evt-50477201",
     "evt-50478653",
-    "evt-50430426",
     "evt-50478655",
     "evt-50516932",
     "evt-50499715",
     "evt-11769588",
     "evt-50343435",
     "evt-50500570",
-    "evt-50500559",
     "evt-50487543",
     "evt-50478500",
     "evt-50477260",
@@ -60,11 +58,7 @@
     "evt-50487544",
     "evt-50477220",
     "evt-50149638",
-    "evt-50202480",
-    "evt-50095029",
     "evt-11771349",
-    "evt-11771303",
-    "evt-50174252",
     "evt-50517387",
     "evt-50500562",
     "evt-50140512",
@@ -73,12 +67,22 @@
     "evt-50500561",
     "evt-50202482",
     "evt-50149656",
-    "evt-50288425",
     "evt-50520329"
   ],
-  "removed": [],
-  "discarded": 2271,
-  "duplicates": 60,
+  "removed": [
+    "evt-50488525",
+    "evt-50076696",
+    "evt-50432003",
+    "evt-50430426",
+    "evt-50500559",
+    "evt-50202480",
+    "evt-50095029",
+    "evt-11771303",
+    "evt-50174252",
+    "evt-50288425"
+  ],
+  "discarded": 2212,
+  "duplicates": 57,
   "errors": [],
   "published": true,
   "keptPrevious": false,
@@ -88,19 +92,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-21T11:53:02.880Z",
-      "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
+      "fetchedAt": "2026-12-22T11:40:24.203Z",
+      "lastSuccessfulFetchAt": "2026-12-22T11:40:24.203Z",
       "fetchError": null,
-      "graphCount": 1366
+      "graphCount": 1271
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-21T11:53:02.880Z",
-      "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
+      "fetchedAt": "2026-12-22T11:40:24.203Z",
+      "lastSuccessfulFetchAt": "2026-12-22T11:40:24.203Z",
       "fetchError": null,
-      "graphCount": 1030
+      "graphCount": 1055
     }
   ],
   "discardSamples": [
@@ -182,15 +186,6 @@
         "fuera-ambito"
       ],
       "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50495747",
-      "title": "A dos lenguas. Paco Arrojo"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
-        "fuera-ambito"
-      ],
-      "sourceId": "madrid-agenda-general",
       "sourceEventId": "12233192",
       "title": "A la fresca, con el ganchillo"
     },
@@ -221,6 +216,15 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50511596",
       "title": "Acercándonos a la Inteligencia Artificial"
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50455290",
+      "title": "Activando tu memoria"
     },
     {
       "discarded": true,
@@ -329,13 +333,6 @@
     },
     {
       "reason": "sourceEventId",
-      "keptId": "evt-50076696",
-      "droppedId": "evt-50076696",
-      "sourceEventId": "50076696",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
       "keptId": "evt-11769616",
       "droppedId": "evt-11769616",
       "sourceEventId": "11769616",
@@ -347,26 +344,33 @@
       "droppedId": "evt-50432000",
       "sourceEventId": "50432000",
       "merged": true
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-50477226",
+      "droppedId": "evt-50477226",
+      "sourceEventId": "50477226",
+      "merged": true
     }
   ],
-  "publishedCount": 65,
+  "publishedCount": 57,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-21T11:53:02.880Z",
-    "datasetHash": "1a9f34cf2d3991425c5e3cfb6838b2b554c976b70761b1c80aea93c88cef7fce",
+    "publishedAt": "2026-12-22T11:40:24.203Z",
+    "datasetHash": "93c59efea9f9418dddf576776513c81903423cd198e8d28862a2cbf9e478661a",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
-        "lastAttemptAt": "2026-12-21T11:53:02.880Z",
+        "lastSuccessfulFetchAt": "2026-12-22T11:40:24.203Z",
+        "lastAttemptAt": "2026-12-22T11:40:24.203Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-21T11:53:02.880Z",
-        "lastAttemptAt": "2026-12-21T11:53:02.880Z",
+        "lastSuccessfulFetchAt": "2026-12-22T11:40:24.203Z",
+        "lastAttemptAt": "2026-12-22T11:40:24.203Z",
         "fromCache": false,
         "fetchError": null
       }
