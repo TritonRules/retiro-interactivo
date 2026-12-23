@@ -204,24 +204,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50499632",
-        "slug": "concierto-de-navidad-50499632",
-        "title": "Concierto de Navidad",
-        "startAt": "2026-12-20T00:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6861797800993257,
           40.40943503279114
         ]
@@ -377,6 +359,42 @@
         "startAt": "2026-12-29T17:30:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-12756707",
+        "slug": "el-truco-de-las-etiquetas-12756707",
+        "title": "El truco de las etiquetas",
+        "startAt": "2027-03-04T16:00:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-50068928",
+        "slug": "el-truco-de-las-etiquetas-50068928",
+        "title": "El truco de las etiquetas",
+        "startAt": "2027-01-21T16:00:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
@@ -555,7 +573,7 @@
         "slug": "las-1001-diosas-del-mundo-50499646",
         "title": "Las 1001 Diosas del Mundo",
         "startAt": "2026-12-22T18:30:00+01:00",
-        "status": "published",
+        "status": "expired",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -575,24 +593,6 @@
         "startAt": "2026-12-26T12:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6789381,
-          40.4167401
-        ]
-      },
-      "properties": {
-        "id": "evt-50455493",
-        "slug": "los-grandes-embaucadores-de-los-mitos-a-las-operas-parte-2-con-manuel-ol",
-        "title": "Los grandes embaucadores: de los mitos a las óperas, parte 2, con Manuel Oliveira Calvet",
-        "startAt": "2026-12-21T19:00:00+01:00",
-        "status": "expired",
-        "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
       }
     },
     {
@@ -665,6 +665,42 @@
         "startAt": "2026-12-28T19:00:00+01:00",
         "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-50174253",
+        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174253",
+        "title": "Objetivo Biodiversidad: iniciación a la fotografía",
+        "startAt": "2027-02-04T16:00:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6835,
+          40.4155
+        ]
+      },
+      "properties": {
+        "id": "evt-50174257",
+        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174257",
+        "title": "Objetivo Biodiversidad: iniciación a la fotografía",
+        "startAt": "2027-03-19T16:00:00+01:00",
+        "status": "published",
+        "venue": "Jardines de El Buen Retiro"
       }
     },
     {
