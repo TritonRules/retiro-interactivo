@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test, type BrowserContext, type Page } from '@playwright/test';
+import { zoomTimes } from './map-helpers';
 
 // Chromium headless no expone WebGL2 por defecto: SwiftShader por software basta.
 test.use({
@@ -41,10 +42,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function zoomIn(page: Page, times: number) {
-  for (let i = 0; i < times; i += 1) {
-    await page.getByRole('button', { name: 'Acercar mapa' }).click();
-    await page.waitForTimeout(350);
-  }
+  await zoomTimes(page, 'Acercar mapa', times);
 }
 
 function marker(page: Page, name: string) {
