@@ -20,9 +20,11 @@ describe('render del mapa', () => {
   });
 
   it('espera al estilo antes de añadir capas de rutas y ubicación', () => {
-    const content = read('src/components/map/MapExplorer.tsx');
-    const guards = content.match(/whenStyleReady\(/g) ?? [];
-    // definición + rutas + ubicación (los eventos son marcadores DOM, no una capa)
+    const explorer = read('src/components/map/MapExplorer.tsx');
+    const runtime = read('src/components/map/mapExplorerRuntime.ts');
+    expect(runtime).toContain('export function whenStyleReady');
+    const guards = explorer.match(/whenStyleReady\(/g) ?? [];
+    // rutas + basemap + ubicación (los eventos son marcadores DOM, no una capa)
     expect(guards.length).toBeGreaterThanOrEqual(3);
   });
 

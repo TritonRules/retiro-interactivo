@@ -1,9 +1,11 @@
 import { normalizeSearchText } from './categoryLabels';
 import type { ParkEvent } from '../types/event';
+import { parseAgendaDateFilter, type AgendaDateFilter } from './agendaDateFilter';
 
 export interface AgendaFilters {
   categoria: string;
   publico: string;
+  fecha: AgendaDateFilter;
 }
 
 export function parseAgendaFilters(search: string | URLSearchParams): AgendaFilters {
@@ -11,6 +13,7 @@ export function parseAgendaFilters(search: string | URLSearchParams): AgendaFilt
   return {
     categoria: (params.get('categoria') ?? '').trim(),
     publico: (params.get('publico') ?? '').trim(),
+    fecha: parseAgendaDateFilter(params.get('fecha')),
   };
 }
 

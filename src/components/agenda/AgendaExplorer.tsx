@@ -18,6 +18,7 @@ import {
 import { eventTimePrecision, nextValidSession, todaysSessions } from '../../utils/eventSchedule';
 import { eventWhenLabel, sessionBadge } from '../../utils/eventPresentation';
 import { useParkClock } from '../../utils/useParkClock';
+import { filterEventsByDate, type AgendaDateFilter } from '../../utils/agendaDateFilter';
 import HoyTimeline from './HoyTimeline';
 import './agenda.css';
 
@@ -36,6 +37,7 @@ function filtersToSearch(filters: AgendaFilters): string {
   const params = new URLSearchParams();
   if (filters.categoria) params.set('categoria', filters.categoria);
   if (filters.publico) params.set('publico', filters.publico);
+  if (filters.fecha !== 'todas') params.set('fecha', filters.fecha);
   const text = params.toString();
   return text ? `?${text}` : '';
 }
@@ -43,7 +45,11 @@ function filtersToSearch(filters: AgendaFilters): string {
 export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) {
   const now = useParkClock();
   const liveId = useId();
-  const [filters, setFilters] = useState<AgendaFilters>({ categoria: '', publico: '' });
+  const [filters, setFilters] = useState<AgendaFilters>({
+    categoria: '',
+    publico: '',
+    fecha: 'todas',
+  });
   const [filtersReady, setFiltersReady] = useState(false);
 
   useEffect(() => {
@@ -63,10 +69,14 @@ export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) 
     window.history.pushState(null, '', next);
   }, [filters, filtersReady]);
 
-  const current = useMemo(() => selectCurrentPlans(events, now), [events, now]);
-  const today = useMemo(() => selectTodayEvents(events, now), [events, now]);
-  const stale = useMemo(() => selectStaleButDated(events, now), [events, now]);
-  const filteredAll = useMemo(() => filterEventsByQuery(events, filters), [events, filters]);
+  const dated = useMemo(
+    () => (now ? filterEventsByDate(events, filters.fecha, now) : events),
+    [events, filters.fecha, now],
+  );
+  const current = useMemo(() => selectCurrentPlans(dated, now), [dated, now]);
+  const today = useMemo(() => selectTodayEvents(dated, now), [dated, now]);
+  const stale = useMemo(() => selectStaleButDated(dated, now), [dated, now]);
+  const filteredAll = useMemo(() => filterEventsByQuery(dated, filters), [dated, filters]);
   const categories = useMemo(() => uniqueCategories(events), [events]);
   const filteredToday = useMemo(() => filterEventsByQuery(today, filters), [today, filters]);
   const todayIds = useMemo(() => new Set(filteredToday.map((event) => event.id)), [filteredToday]);
@@ -76,7 +86,7 @@ export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) 
   );
   const filteredStale = useMemo(() => filterEventsByQuery(stale, filters), [stale, filters]);
   const band = eventFreshness(current[0] ?? events[0] ?? ({} as ParkEvent), now);
-  const hasFilters = Boolean(filters.categoria || filters.publico);
+  const hasFilters = Boolean(filters.categoria || filters.publico || filters.fecha !== 'todas');
   // Sin ningún evento vigente y sin filtros: la agenda está pendiente de actualización.
   const pendingUpdate =
     current.length === 0 && today.length === 0 && (band === 'stale' || band === 'unknown');
@@ -85,7 +95,8 @@ export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) 
     ? `Ahora mismo no hay eventos con información actualizada. La última consulta a la fuente oficial fue el ${lastChecked}; la agenda se actualiza automáticamente cada día. Mientras tanto, consulta la agenda oficial del Ayuntamiento de Madrid.`
     : 'Ahora mismo no hay eventos con información actualizada. Consulta la agenda oficial del Ayuntamiento de Madrid.';
 
-  const reset = () => setFilters({ categoria: '', publico: '' });
+  const reset = () => setFilters({ categoria: '', publico: '', fecha: 'todas' });
+  const setFecha = (fecha: AgendaDateFilter) => setFilters((prev) => ({ ...prev, fecha }));
 
   if (!now) {
     return (
@@ -100,6 +111,26 @@ export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) 
       <p className="agenda-freshness" data-freshness={band}>
         {freshnessCopy(band, current[0]?.lastCheckedAt ?? events[0]?.lastCheckedAt)}
       </p>
+
+      <div className="agenda-date-filters" role="group" aria-label="Filtrar por fecha">
+        {(
+          [
+            ['hoy', 'Hoy'],
+            ['semana', 'Esta semana'],
+            ['todas', 'Todas las fechas'],
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            className="filtro-chip"
+            aria-pressed={filters.fecha === id}
+            onClick={() => setFecha(id)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
 
       <HoyTimeline events={filteredAll} baseUrl={baseUrl} now={now} />
 
@@ -265,7 +296,7 @@ function AgendaCard({
       <h3>
         <a href={withBase(baseUrl, eventDetailPath(event.slug))}>{event.title}</a>
       </h3>
-      <p>{event.shortDescription}</p>
+      <p className="content-card__desc">{event.shortDescription}</p>
       {section === 'today'
         ? todayItems.map(({ session, state }) => (
             <p key={session.startMs} className="meta">

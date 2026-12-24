@@ -9,6 +9,11 @@ import {
   requestCurrentPosition,
 } from '../../utils/geolocation';
 import type { VisitPreset } from '../../utils/visitPresets';
+import type { ParkEvent } from '../../types/event';
+import { selectTodayEvents } from '../../utils/eventFreshness';
+import { useParkClock } from '../../utils/useParkClock';
+import { eventWhenLabel } from '../../utils/eventPresentation';
+import { nextValidSession } from '../../utils/eventSchedule';
 
 export interface VisitCatalogItem {
   kind: 'place' | 'service' | 'event';
@@ -23,6 +28,7 @@ export interface VisitCatalogItem {
 interface Props {
   catalog: VisitCatalogItem[];
   presets: VisitPreset[];
+  events: ParkEvent[];
   baseUrl: string;
 }
 
@@ -36,10 +42,15 @@ const LOC_MESSAGE: Record<LocState, string> = {
   error: 'No se pudo obtener tu ubicación: la ruta empieza en la puerta más conveniente.',
 };
 
-export default function MiVisita({ catalog, presets, baseUrl }: Props) {
+export default function MiVisita({ catalog, presets, events, baseUrl }: Props) {
   const favorites = useFavorites();
+  const now = useParkClock();
   const [userLocation, setUserLocation] = useState<[number, number] | null>(null);
   const [locState, setLocState] = useState<LocState>('idle');
+  const todayEvents = useMemo(
+    () => (now ? selectTodayEvents(events, now) : []),
+    [events, now],
+  );
 
   const byKey = useMemo(
     () => new Map(catalog.map((item) => [`${item.kind}:${item.id}`, item])),
@@ -58,9 +69,8 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
   }, [favorites.items, catalog, byKey]);
 
   const plan = useMemo(() => {
-    const routeStops = saved.filter((item) => item.kind !== 'event');
-    if (routeStops.length < 2) return null;
-    const points: RoutePoint[] = routeStops.map((item) => ({
+    if (saved.length < 2) return null;
+    const points: RoutePoint[] = saved.map((item) => ({
       key: `${item.kind}:${item.id}`,
       name: item.name,
       coordinates: item.coordinates,
@@ -107,7 +117,7 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
         </h2>
         {saved.length === 0 ? (
           <p className="mi-visita__empty">
-            Aún no has guardado nada. Abre un lugar, estatua o servicio en el{' '}
+            Aún no has guardado nada. Abre un lugar, estatua, servicio o evento en el{' '}
             <a href={mapBase}>mapa</a> y pulsa «Guardar», o empieza con un atajo por intereses.
           </p>
         ) : (
@@ -140,7 +150,7 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
       <section aria-labelledby="mv-ruta" className="mi-visita__route">
         <h2 id="mv-ruta">Tu ruta</h2>
         {!plan ? (
-          <p>Guarda al menos 2 sitios para crear una ruta propia.</p>
+          <p>Guarda al menos 2 sitios o eventos para crear una ruta propia.</p>
         ) : (
           <>
             <p className="mi-visita__summary" data-testid="mi-visita-resumen">
@@ -152,8 +162,13 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
               posible; distancia aproximada (sin contar el tiempo en cada parada).
             </p>
             <ol className="mi-visita__stops">
-              {plan.stops.map((stop) => (
-                <li key={stop.key}>{stop.name}</li>
+              {plan.stops.map((stop, index) => (
+                <li key={stop.key}>
+                  <span className="mi-visita__num" aria-hidden="true">
+                    {index + 1}
+                  </span>{' '}
+                  {stop.name}
+                </li>
               ))}
             </ol>
             <div className="mi-visita__actions">
@@ -173,6 +188,39 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
               </button>
             </div>
           </>
+        )}
+      </section>
+
+      <section aria-labelledby="mv-hoy">
+        <h2 id="mv-hoy">Agenda de hoy</h2>
+        {todayEvents.length === 0 ? (
+          <p className="mi-visita__note">Hoy no hay eventos vigentes en la agenda del parque.</p>
+        ) : (
+          <ul className="mi-visita__list">
+            {todayEvents.map((event) => {
+              const savedEvent = favorites.isFavorite('event', event.id);
+              return (
+                <li key={event.id} className="mi-visita__item">
+                  <div>
+                    <span className="badge">Evento</span>
+                    <strong className="mi-visita__name">{event.title}</strong>
+                    <p className="mi-visita__note">
+                      {eventWhenLabel(event, nextValidSession(event, now ?? 0))} · {event.venue}
+                    </p>
+                  </div>
+                  <div className="mi-visita__item-actions">
+                    <button
+                      type="button"
+                      className="btn btn--secondary"
+                      onClick={() => favorites.toggle('event', event.id)}
+                    >
+                      {savedEvent ? 'Quitar de Mi visita' : 'Añadir a Mi visita'}
+                    </button>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
         )}
       </section>
 

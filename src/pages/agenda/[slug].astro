@@ -7,6 +7,8 @@ import { eventsWithDetailPage, getEventBySlug } from '../../utils/events';
 import { eventDetailPath } from '../../utils/eventLinks';
 import { formatMadridDateTime } from '../../utils/datetime';
 import { getEventCategoryLabel } from '../../utils/categoryLabels';
+import { walkingDirectionsUrl } from '../../utils/directions';
+import { formatDuration } from '../../utils/routes';
 
 export function getStaticPaths() {
   return eventsWithDetailPage().map((event) => ({ params: { slug: event.slug } }));
@@ -64,6 +66,16 @@ const description =
       </noscript>
       <p class="meta">Lugar: {event.venue}</p>
       <p class="meta">Categoría: {getEventCategoryLabel(event.category)}</p>
+      {
+        event.endAt && event.startAt && !event.startAt.includes('T00:00:00') ? (
+          <p class="meta">
+            Duración:{' '}
+            {formatDuration(
+              Math.max(1, Math.round((Date.parse(event.endAt) - Date.parse(event.startAt)) / 60000)),
+            )}
+          </p>
+        ) : null
+      }
       {event.priceNote ? <p class="meta">{event.priceNote}</p> : null}
       <p class="actions">
         <SaveTargetButton client:load kind="event" id={event.id} name={event.title} />
@@ -77,9 +89,19 @@ const description =
         }
         {
           event.coordinates ? (
-            <a class="btn btn--secondary" href={`${base}?evento=${event.slug}`}>
-              Ver en el mapa
-            </a>
+            <>
+              <a class="btn btn--secondary" href={`${base}?evento=${event.slug}`}>
+                Ver en el mapa
+              </a>
+              <a
+                class="btn btn--secondary"
+                href={walkingDirectionsUrl(event.coordinates)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Cómo llegar
+              </a>
+            </>
           ) : null
         }
       </p>
