@@ -4,6 +4,15 @@
 import { createHash } from 'node:crypto';
 import { instantFromWallClock, scheduleFromSource } from '../lib/schedule-from-source.mjs';
 
+function clipAtWord(text, max = 280) {
+  const normalized = String(text).replace(/\s+/g, ' ').trim();
+  if (normalized.length <= max) return normalized;
+  const sliced = normalized.slice(0, max - 1);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const base = (lastSpace >= 40 ? sliced.slice(0, lastSpace) : sliced).trim();
+  return `${base}…`;
+}
+
 const PARK_VENUE_PATTERNS = [
   /parque del retiro/i,
   /jardines del buen retiro/i,
@@ -240,10 +249,7 @@ export function normalizeRawEvent(raw, sourceId, sourceMeta, checkContext = {}) 
   const lastCheckedAt = checkContext.lastSuccessfulFetchAt || undefined;
 
   const venue = gate.venue || 'Parque del Retiro';
-  let shortDescription = String(raw.description || title)
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 280);
+  let shortDescription = clipAtWord(String(raw.description || title), 280);
   if (shortDescription.length < 5) shortDescription = title;
   // El esquema exige ≥ 5 caracteres; títulos reales como «Rojo» no bastan solos.
   if (shortDescription.length < 5) {

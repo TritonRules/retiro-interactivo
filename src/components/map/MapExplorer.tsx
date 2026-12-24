@@ -1,9 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import type { GeoJSONSource, Map, Marker } from 'maplibre-gl';
 import '../../styles/map.css';
 import {
   DEFAULT_ZOOM,
-  MAP_ATTRIBUTION,
   MAP_MAX_BOUNDS,
   MAX_ZOOM,
   MIN_ZOOM,
@@ -66,8 +65,10 @@ import { NearbyList } from './NearbyList';
 import { EventSheet } from '../places/EventSheet';
 import { EventGroupSheet } from '../places/EventGroupSheet';
 import { PlaceSheet } from '../places/PlaceSheet';
-import { VideoBlock } from '../media/VideoBlock';
 import { ServiceSheet } from '../places/ServiceSheet';
+import { ShareButton } from '../share/ShareButton';
+import { loadMapDataset, toMapEvents } from '../../utils/mapDataset';
+import { selectTodayEvents } from '../../utils/eventFreshness';
 import { isUsableAsCurrentPlan } from '../../utils/eventFreshness';
 import { compareByNextSession } from '../../utils/eventSchedule';
 import { useParkClock } from '../../utils/useParkClock';
@@ -82,6 +83,8 @@ import {
   findEntrance,
 } from '../../utils/customRoute';
 
+const VideoBlock = lazy(() => import('../media/VideoBlock'));
+
 /** Parada resoluble: id simple (rutas del parque) o clave `place:`/`service:` (Mi visita). */
 interface StopRef {
   key: string;
@@ -92,11 +95,11 @@ interface StopRef {
 }
 
 interface Props {
-  places: Place[];
-  services: ParkService[];
+  places?: Place[];
+  services?: ParkService[];
   /** Contorno del parque (OSM): oculta dentro los POI de servicio del mapa base. */
   parkBoundary?: [number, number][][];
-  routes: ParkRoute[];
+  routes?: ParkRoute[];
   events?: MapEventPoint[];
   baseUrl: string;
   initialCategory?: string;
@@ -234,17 +237,24 @@ function asParkEvent(event: MapEventPoint): ParkEvent {
 }
 
 export default function MapExplorer({
-  places,
-  services,
-  parkBoundary,
-  routes,
-  events = [],
+  places: placesProp,
+  services: servicesProp,
+  parkBoundary: parkBoundaryProp,
+  routes: routesProp,
+  events: eventsProp,
   baseUrl,
   initialCategory,
   focusSlug,
   initialRouteSlug,
   initialEventSlug,
 }: Props) {
+  const [places, setPlaces] = useState<Place[]>(placesProp ?? []);
+  const [services, setServices] = useState<ParkService[]>(servicesProp ?? []);
+  const [parkBoundary, setParkBoundary] = useState<[number, number][][] | undefined>(parkBoundaryProp);
+  const [routes, setRoutes] = useState<ParkRoute[]>(routesProp ?? []);
+  const [events, setEvents] = useState<MapEventPoint[]>(eventsProp ?? []);
+  const [dataReady, setDataReady] = useState(Boolean(placesProp && servicesProp && routesProp));
+  const [dataError, setDataError] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<Map | null>(null);
   const markersRef = useRef<Marker[]>([]);
@@ -277,6 +287,29 @@ export default function MapExplorer({
   const [serviceFocusId, setServiceFocusId] = useState<string | undefined>(undefined);
   const [highlightFavorites, setHighlightFavorites] = useState(false);
   const favorites = useFavorites();
+
+  useEffect(() => {
+    if (placesProp && servicesProp && routesProp) return;
+    let cancelled = false;
+    void loadMapDataset(baseUrl)
+      .then((dataset) => {
+        if (cancelled) return;
+        setPlaces(dataset.places);
+        setServices(dataset.services);
+        setParkBoundary(dataset.parkBoundary);
+        setRoutes(dataset.routes);
+        setEvents(toMapEvents(dataset.events));
+        setDataReady(true);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setDataError('No se han podido cargar los datos del parque. Recarga la página.');
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [baseUrl, placesProp, servicesProp, routesProp]);
 
   useEffect(() => {
     const q = readClientMapQuery();
@@ -372,6 +405,10 @@ export default function MapExplorer({
         .sort((a, b) => compareByNextSession(asParkEvent(a), asParkEvent(b), now)),
     [events, now],
   );
+  const todayEventCount = useMemo(() => {
+    if (!now) return 0;
+    return selectTodayEvents(events.map(asParkEvent), now).length;
+  }, [events, now]);
   // Eventos en la misma sede comparten marcador con insignia de número.
   const eventGroups = useMemo(
     () => (showEvents && !activeRoute ? groupEventsByLocation(visibleEvents) : []),
@@ -440,10 +477,49 @@ export default function MapExplorer({
       params.delete('ruta');
       params.delete('escenario');
     }
+    if (!dataReady) {
+      const query = params.toString();
+      const next = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
+      window.history.replaceState({}, '', next);
+      return;
+    }
+    if (selection?.kind === 'place') {
+      const place = places.find((item) => item.id === selection.id);
+      if (place) params.set('lugar', place.slug);
+      params.delete('evento');
+      params.delete('servicio');
+    } else if (selection?.kind === 'event') {
+      const event = events.find((item) => item.id === selection.id);
+      if (event) params.set('evento', event.slug);
+      params.delete('lugar');
+      params.delete('servicio');
+    } else if (selection?.kind === 'service') {
+      params.set('servicio', selection.id);
+      params.delete('lugar');
+      params.delete('evento');
+    } else if (!focusSlugState && !eventSlugState && !serviceFocusId) {
+      params.delete('lugar');
+      params.delete('evento');
+      params.delete('servicio');
+    }
     const query = params.toString();
     const next = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
     window.history.replaceState({}, '', next);
-  }, [category, serviceGroup, activeRouteSlug, queryReady, visitKeys, visitFrom]);
+  }, [
+    category,
+    serviceGroup,
+    activeRouteSlug,
+    queryReady,
+    visitKeys,
+    visitFrom,
+    selection,
+    places,
+    events,
+    serviceFocusId,
+    dataReady,
+    focusSlugState,
+    eventSlugState,
+  ]);
 
   useEffect(() => {
     let cancelled = false;
@@ -453,6 +529,23 @@ export default function MapExplorer({
       if (!supportsWebGL2()) {
         setMapError(MAP_UNAVAILABLE_MESSAGE);
         return;
+      }
+      const container = containerRef.current;
+      if (container.clientWidth < 2 || container.clientHeight < 2) {
+        await new Promise<void>((resolve) => {
+          const observer = new ResizeObserver(() => {
+            if (container.clientWidth >= 2 && container.clientHeight >= 2) {
+              observer.disconnect();
+              resolve();
+            }
+          });
+          observer.observe(container);
+          window.setTimeout(() => {
+            observer.disconnect();
+            resolve();
+          }, 1500);
+        });
+        if (cancelled || !containerRef.current || mapRef.current) return;
       }
       let map: Map | null = null;
       try {
@@ -474,7 +567,7 @@ export default function MapExplorer({
         map.addControl(
           new maplibre.AttributionControl({
             compact: true,
-            customAttribution: MAP_ATTRIBUTION,
+            customAttribution: 'OpenFreeMap · MapLibre',
           }),
           'bottom-right',
         );
@@ -494,10 +587,15 @@ export default function MapExplorer({
         map.once('load', () => {
           styleLoadedMaps.add(createdMap);
           createdMap.off('error', onInitError);
+          createdMap.resize();
         });
 
         mapRef.current = map;
         if (!cancelled) setReady(true);
+        if (map.loaded()) {
+          styleLoadedMaps.add(map);
+          map.resize();
+        }
       } catch {
         safeRemoveMap(map);
         if (!cancelled) setMapError(MAP_UNAVAILABLE_MESSAGE);
@@ -518,6 +616,18 @@ export default function MapExplorer({
       mapRef.current = null;
     };
   }, []);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    const node = containerRef.current;
+    if (!map || !node) return;
+    const observer = new ResizeObserver(() => {
+      map.resize();
+      scheduleMarkerLayoutRef.current();
+    });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [ready]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -809,7 +919,11 @@ export default function MapExplorer({
           [-Infinity, -Infinity],
         ] as [[number, number], [number, number]],
       );
-      currentMap.fitBounds(bounds, { padding: 56, duration: 700, maxZoom: 16.5 });
+      // En modo paseo el seguimiento centra al usuario; fitBounds lo pisaría y
+      // dejaría el punto fuera del centro (flake de e2e y mapa «desviado»).
+      if (!walkingRef.current) {
+        currentMap.fitBounds(bounds, { padding: 56, duration: 700, maxZoom: 16.5 });
+      }
     }
 
     void syncRoute();
@@ -819,7 +933,7 @@ export default function MapExplorer({
   }, [activeRoute, resolveStop, ready]);
 
   useEffect(() => {
-    if ((!ready && !mapError) || !focusSlugState) return;
+    if (!dataReady || !focusSlugState) return;
     const place = places.find((item) => item.slug === focusSlugState);
     if (!place) return;
     setSelection({ kind: 'place', id: place.id });
@@ -829,10 +943,10 @@ export default function MapExplorer({
       duration: 600,
       essential: true,
     });
-  }, [ready, mapError, focusSlugState, places]);
+  }, [dataReady, ready, focusSlugState, places]);
 
   useEffect(() => {
-    if ((!ready && !mapError) || !serviceFocusId) return;
+    if (!dataReady || !serviceFocusId) return;
     const service = services.find((item) => item.id === serviceFocusId);
     if (!service) return;
     setSelection({ kind: 'service', id: service.id });
@@ -842,10 +956,10 @@ export default function MapExplorer({
       duration: 600,
       essential: true,
     });
-  }, [ready, mapError, serviceFocusId, services]);
+  }, [dataReady, ready, serviceFocusId, services]);
 
   useEffect(() => {
-    if ((!ready && !mapError) || !eventSlugState) return;
+    if (!dataReady || !eventSlugState) return;
     const event = events.find((item) => item.slug === eventSlugState);
     if (!event) return;
     setShowEvents(true);
@@ -856,7 +970,7 @@ export default function MapExplorer({
       duration: 600,
       essential: true,
     });
-  }, [ready, mapError, eventSlugState, events]);
+  }, [dataReady, ready, eventSlugState, events]);
 
   const clearUserLocation = () => {
     setUserLocation(null);
@@ -944,14 +1058,14 @@ export default function MapExplorer({
   };
 
   // «Empezar ruta» desde la ficha de la ruta (`?ruta=…&paseo=1`).
+  // Espera a que el dataset esté cargado: si no, `activeRoute` aún es null y el paseo no arranca.
   useEffect(() => {
-    if (!pendingWalk || !queryReady) return;
+    if (!pendingWalk || !queryReady || !dataReady) return;
+    if (!activeRoute) return;
     setPendingWalk(false);
-    if (activeRoute) {
-      setFollowUser(true);
-      walk.start();
-    }
-  }, [pendingWalk, queryReady, activeRoute, walk.start]);
+    setFollowUser(true);
+    walk.start();
+  }, [pendingWalk, queryReady, dataReady, activeRoute, walk.start]);
 
   // Paradas visitadas / siguiente en los marcadores numerados.
   useEffect(() => {
@@ -1095,23 +1209,19 @@ export default function MapExplorer({
     else setSelection({ kind: 'service', id: item.id });
   };
 
-  const shareActiveRoute = async () => {
-    if (!activeRoute) return;
+  const closeSheet = () => {
+    setSelection(null);
+    setFocusSlugState(undefined);
+    setEventSlugState(undefined);
+    setServiceFocusId(undefined);
+  };
+
+  const shareUrlFor = (params: Record<string, string>) => {
+    if (typeof window === 'undefined') return undefined;
     const url = new URL(window.location.href);
-    if (activeRoute.slug !== CUSTOM_ROUTE_SLUG) url.searchParams.set('ruta', activeRoute.slug);
-    try {
-      if (navigator.share) {
-        await navigator.share({ title: activeRoute.name, url: url.toString() });
-        return;
-      }
-    } catch {
-      /* cancel */
-    }
-    try {
-      await navigator.clipboard.writeText(url.toString());
-    } catch {
-      /* ignore */
-    }
+    url.search = '';
+    for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
+    return url.toString();
   };
 
   const visibleServices = servicesVisibleAtZoom(filteredServices, mapZoom, servicesZoomGated);
@@ -1166,6 +1276,18 @@ export default function MapExplorer({
               Eventos
             </label>
           ) : null}
+          {!activeRoute ? (
+            <button
+              type="button"
+              className="mapa-hoy-chip"
+              onClick={() => {
+                setShowEvents(true);
+                setCategory('todos');
+              }}
+            >
+              Hoy: {todayEventCount} {todayEventCount === 1 ? 'evento' : 'eventos'}
+            </button>
+          ) : null}
           {!activeRoute && favorites.items.length > 0 ? (
             <button
               type="button"
@@ -1173,7 +1295,9 @@ export default function MapExplorer({
               aria-pressed={highlightFavorites}
               onClick={() => setHighlightFavorites((v) => !v)}
             >
-              <span aria-hidden="true">♥</span> Favoritos ({favorites.items.length})
+              <span aria-hidden="true">♥</span>
+              <span className="mapa-fav-chip__label">Favoritos</span>
+              <span className="mapa-fav-chip__count">({favorites.items.length})</span>
             </button>
           ) : null}
         </div>
@@ -1235,13 +1359,7 @@ export default function MapExplorer({
             <button type="button" className="btn btn--secondary" onClick={() => void locateMe()}>
               Usar mi ubicación
             </button>
-            <button
-              type="button"
-              className="btn btn--secondary"
-              onClick={() => void shareActiveRoute()}
-            >
-              Compartir
-            </button>
+            <ShareButton title={activeRoute.name} />
             <button type="button" className="btn btn--secondary" onClick={clearRoute}>
               Cerrar ruta
             </button>
@@ -1270,17 +1388,25 @@ export default function MapExplorer({
               );
             })}
           </ol>
-          <VideoBlock
-            key={activeRoute.id}
-            videos={activeRoute.videos}
-            collapsible
-            readScenarioFromUrl
-          />
+          <Suspense fallback={null}>
+            <VideoBlock
+              key={activeRoute.id}
+              videos={activeRoute.videos}
+              collapsible
+              readScenarioFromUrl
+            />
+          </Suspense>
         </div>
       ) : null}
 
       <div className="mapa-canvas-wrap">
-        {!ready && !mapError ? (
+        {!dataReady && !dataError ? (
+          <div className="mapa-loading" role="status" aria-live="polite">
+            <div className="mapa-loading__pulse" aria-hidden="true" />
+            <span>Cargando mapa del Retiro…</span>
+          </div>
+        ) : null}
+        {dataReady && !ready && !mapError ? (
           <div className="mapa-loading" role="status" aria-live="polite">
             <div className="mapa-loading__pulse" aria-hidden="true" />
             <span>Cargando mapa del Retiro…</span>
@@ -1289,6 +1415,11 @@ export default function MapExplorer({
         {mapError ? (
           <div className="mapa-loading mapa-unavailable" role="alert">
             <span>{mapError}</span>
+          </div>
+        ) : null}
+        {dataError ? (
+          <div className="mapa-loading mapa-unavailable" role="alert">
+            <span>{dataError}</span>
           </div>
         ) : null}
 
@@ -1385,7 +1516,8 @@ export default function MapExplorer({
             placeHref={withBase(baseUrl, `lugares/${selectedPlace.slug}/`)}
             saved={favorites.isFavorite('place', selectedPlace.id)}
             onToggleSave={() => favorites.toggle('place', selectedPlace.id)}
-            onClose={() => setSelection(null)}
+            shareUrl={shareUrlFor({ lugar: selectedPlace.slug })}
+            onClose={closeSheet}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1394,7 +1526,8 @@ export default function MapExplorer({
             service={selectedService}
             saved={favorites.isFavorite('service', selectedService.id)}
             onToggleSave={() => favorites.toggle('service', selectedService.id)}
-            onClose={() => setSelection(null)}
+            shareUrl={shareUrlFor({ servicio: selectedService.id })}
+            onClose={closeSheet}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1403,7 +1536,7 @@ export default function MapExplorer({
             events={selectedEventGroup.events}
             venue={selectedEventGroup.events[0].venue}
             onSelect={(id) => setSelection({ kind: 'event', id })}
-            onClose={() => setSelection(null)}
+            onClose={closeSheet}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1411,7 +1544,10 @@ export default function MapExplorer({
           <EventSheet
             event={selectedEvent}
             eventHref={withBase(baseUrl, eventDetailPath(selectedEvent.slug))}
-            onClose={() => setSelection(null)}
+            saved={favorites.isFavorite('event', selectedEvent.id)}
+            onToggleSave={() => favorites.toggle('event', selectedEvent.id)}
+            shareUrl={shareUrlFor({ evento: selectedEvent.slug })}
+            onClose={closeSheet}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}

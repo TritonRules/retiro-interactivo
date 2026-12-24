@@ -198,13 +198,6 @@ export async function buildEvents({ offline = false, rootDir, now = new Date() }
   ).length;
 
   writeAttemptReport(report);
-  if (publishResult.published) {
-    mkdirSync(join(root, 'public/data'), { recursive: true });
-    writeFileSync(
-      join(root, 'public/data/event-build-report.json'),
-      `${JSON.stringify(report, null, 2)}\n`,
-    );
-  }
 
   if (!publishResult.published) {
     console.error(`ERROR: publicación no aplicada (${publishResult.reason}).`);

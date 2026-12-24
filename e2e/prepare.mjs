@@ -1,7 +1,5 @@
 #!/usr/bin/env node
 import { spawnSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
 
 const root = process.cwd();
 
@@ -21,12 +19,12 @@ run({
   SITE: 'https://e2e.retiro.test',
 });
 
-if (!existsSync(join(root, 'dist', 'index.html'))) {
-  run({
-    ASTRO_OUT_DIR: 'dist',
-    BASE: '/retiro-interactivo',
-    SITE: 'https://tritonrules.github.io',
-  });
-}
+// El build de fixtures escribe en public/data. Hay que resincronizar la fuente
+// real antes del candidato; si no, el mapa de producción publicaría datos e2e.
+run({
+  ASTRO_OUT_DIR: 'dist',
+  BASE: '/retiro-interactivo',
+  SITE: 'https://tritonrules.github.io',
+});
 
 console.log('E2E builds listos: dist-e2e (fixtures) y dist (candidato).');
