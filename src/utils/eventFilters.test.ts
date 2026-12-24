@@ -41,30 +41,42 @@ const events: ParkEvent[] = [
 
 describe('filtros de agenda en cliente', () => {
   it('filtra por categoría, público y combinación', () => {
-    expect(filterEventsByQuery(events, { categoria: 'Exposiciones', publico: '' })).toHaveLength(
-      1,
-    );
-    expect(filterEventsByQuery(events, { categoria: '', publico: 'familias' })[0].id).toBe('a');
+    expect(
+      filterEventsByQuery(events, { categoria: 'Exposiciones', publico: '', fecha: 'todas' }),
+    ).toHaveLength(1);
+    expect(
+      filterEventsByQuery(events, { categoria: '', publico: 'familias', fecha: 'todas' })[0].id,
+    ).toBe('a');
     expect(
       filterEventsByQuery(events, {
         categoria: 'CuentacuentosTiteresMarionetas',
         publico: 'FAMILIAS',
+        fecha: 'todas',
       }),
     ).toHaveLength(1);
     expect(
-      filterEventsByQuery(events, { categoria: 'Exposiciones', publico: 'familias' }),
+      filterEventsByQuery(events, {
+        categoria: 'Exposiciones',
+        publico: 'familias',
+        fecha: 'todas',
+      }),
     ).toHaveLength(0);
   });
 
   it('normaliza acentos y una categoría desconocida deja el conjunto vacío', () => {
-    expect(filterEventsByQuery(events, { categoria: '', publico: 'famílias' })).toHaveLength(1);
-    expect(filterEventsByQuery(events, { categoria: 'NoExiste', publico: '' })).toHaveLength(0);
+    expect(
+      filterEventsByQuery(events, { categoria: '', publico: 'famílias', fecha: 'todas' }),
+    ).toHaveLength(1);
+    expect(
+      filterEventsByQuery(events, { categoria: 'NoExiste', publico: '', fecha: 'todas' }),
+    ).toHaveLength(0);
   });
 
   it('lee categoria y publico de la URL', () => {
     expect(parseAgendaFilters('?categoria=Exposiciones&publico=Familias')).toEqual({
       categoria: 'Exposiciones',
       publico: 'Familias',
+      fecha: 'todas',
     });
   });
 });

@@ -90,6 +90,7 @@ writeJson(join(publicDir, 'events.geojson'), eventsToGeoJSON(events));
 copyFileSync(join(srcDir, 'services.json'), join(publicDir, 'services.json'));
 copyFileSync(join(srcDir, 'services-osm.json'), join(publicDir, 'services-osm.json'));
 copyFileSync(join(srcDir, 'services-info.json'), join(publicDir, 'services-info.json'));
+copyFileSync(join(srcDir, 'walk-graph.json'), join(publicDir, 'walk-graph.json'));
 
 const publicationSrc = join(srcDir, 'events-publication.json');
 if (existsSync(publicationSrc) && !e2e) {

@@ -8,6 +8,8 @@ import { places, getPlaceBySlug } from '../../utils/places';
 import { getCategoryLabel } from '../../utils/categories';
 import { formatArtworkCredit } from '../../utils/artwork';
 import { formatCoordinates, formatPublicDate, publicSourceName } from '../../utils/publicText';
+import { walkingDirectionsUrl } from '../../utils/directions';
+import { formatDuration } from '../../utils/routes';
 
 export function getStaticPaths() {
   return places.map((place) => ({
@@ -45,6 +47,13 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
         }
       </div>
       <h1>{place.name}</h1>
+      {
+        place.recommendedDurationMinutes ? (
+          <p class="place-layout__fact">
+            <strong>Duración:</strong> {formatDuration(place.recommendedDurationMinutes)}
+          </p>
+        ) : null
+      }
       <div class="prose">
         <p>{place.description}</p>
       </div>
@@ -129,6 +138,14 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
         <SaveTargetButton client:load kind="place" id={place.id} name={place.name} />
         <ShareButton client:load title={place.name} />
         <a class="btn btn--primary" href={mapHref}>Ver en el mapa</a>
+        <a
+          class="btn btn--secondary"
+          href={walkingDirectionsUrl(place.coordinates)}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Cómo llegar
+        </a>
         <a class="btn btn--secondary" href={import.meta.env.BASE_URL}>Volver al mapa</a>
       </div>
     </div>

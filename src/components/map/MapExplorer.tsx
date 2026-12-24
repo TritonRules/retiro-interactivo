@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import type { GeoJSONSource, Map, Marker } from 'maplibre-gl';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { Map, Marker } from 'maplibre-gl';
 import '../../styles/map.css';
 import {
   DEFAULT_ZOOM,
@@ -10,7 +10,6 @@ import {
   RETIRO_CENTER,
 } from '../../config/map';
 import type { MapEventPoint } from '../../types/event';
-import type { ParkEvent } from '../../types/event';
 import type { Place } from '../../types/place';
 import type { ParkService } from '../../types/service';
 import type { ParkRoute } from '../../types/route';
@@ -55,7 +54,6 @@ import {
   type UserLocation,
 } from '../../utils/geolocation';
 import { nearestItems, type NearbyItem } from '../../utils/nearby';
-import { formatDistance, formatDuration } from '../../utils/routes';
 import { CategoryFilters } from './CategoryFilters';
 import { ServiceGroupFilters } from './ServiceGroupFilters';
 import { createMarkerElement } from './markerFactory';
@@ -66,29 +64,47 @@ import { EventSheet } from '../places/EventSheet';
 import { EventGroupSheet } from '../places/EventGroupSheet';
 import { PlaceSheet } from '../places/PlaceSheet';
 import { ServiceSheet } from '../places/ServiceSheet';
-import { ShareButton } from '../share/ShareButton';
 import { loadMapDataset, toMapEvents } from '../../utils/mapDataset';
 import { selectTodayEvents } from '../../utils/eventFreshness';
 import { isUsableAsCurrentPlan } from '../../utils/eventFreshness';
 import { compareByNextSession } from '../../utils/eventSchedule';
 import { useParkClock } from '../../utils/useParkClock';
-import { circlePolygon } from '../../utils/guidedWalk';
 import { GuidedWalkPanel } from './GuidedWalkPanel';
 import { useGuidedWalk } from './useGuidedWalk';
 import { useFavorites } from '../../utils/useFavorites';
+import { CUSTOM_ROUTE_SLUG, buildCustomRoute, findEntrance } from '../../utils/customRoute';
 import {
-  CUSTOM_ROUTE_SLUG,
-  buildCustomRoute,
-  decodeVisitParam,
-  findEntrance,
-} from '../../utils/customRoute';
+  eventSearchDoc,
+  filterBySearch,
+  placeSearchDoc,
+  serviceSearchDoc,
+} from '../../utils/searchPlaces';
+import type { WalkGraph } from '../../utils/walkGraph';
+import { getEventCategoryLabel } from '../../utils/categoryLabels';
+import { MapSearchList, type MapListItem } from './MapSearchList';
+import { MapControls } from './MapControls';
+import { ActiveRouteCard } from './ActiveRouteCard';
+import { readClientMapQuery } from './mapExplorerQuery';
+import {
+  ACCURACY_SOURCE,
+  MAP_UNAVAILABLE_MESSAGE,
+  ROUTE_LINE,
+  ROUTE_SOURCE,
+  applyStopMarkerState,
+  asParkEvent,
+  boundsFromCoordinates,
+  drawAccuracyCircle,
+  markStyleLoaded,
+  readMapOverlayPadding,
+  removeAccuracyCircle,
+  whenStyleReady,
+  withBase,
+} from './mapExplorerRuntime';
 
-const VideoBlock = lazy(() => import('../media/VideoBlock'));
-
-/** Parada resoluble: id simple (rutas del parque) o clave `place:`/`service:` (Mi visita). */
+/** Parada resoluble: id simple (rutas del parque) o clave `place:`/`service:`/`event:` (Mi visita). */
 interface StopRef {
   key: string;
-  kind: 'place' | 'service';
+  kind: 'place' | 'service' | 'event';
   id: string;
   name: string;
   coordinates: [number, number];
@@ -116,126 +132,6 @@ type Selection =
   | { kind: 'eventGroup'; id: string }
   | null;
 
-const ROUTE_SOURCE = 'active-route';
-const ROUTE_LINE = 'active-route-line';
-const ACCURACY_SOURCE = 'user-accuracy';
-
-function applyStopMarkerState(
-  el: HTMLElement,
-  index: number,
-  state: { phase: string; index: number; visited: boolean[] },
-) {
-  const walking = state.phase !== 'idle';
-  el.classList.toggle('is-visited', walking && Boolean(state.visited[index]));
-  el.classList.toggle('is-next', state.phase === 'active' && state.index === index);
-}
-
-const MAP_UNAVAILABLE_MESSAGE =
-  'No se puede mostrar el mapa en este navegador. Puedes seguir consultando lugares, rutas y agenda.';
-
-function withBase(baseUrl: string, path: string): string {
-  const base = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
-  return `${base}${path.replace(/^\//, '')}`;
-}
-
-/** Dibuja (o actualiza) el círculo de precisión de la ubicación del usuario. */
-function drawAccuracyCircle(map: Map, location: UserLocation) {
-  const radius = Math.min(Math.max(location.accuracy, 15), 120);
-  const data = {
-    type: 'Feature' as const,
-    geometry: {
-      type: 'Polygon' as const,
-      coordinates: [circlePolygon(location.coordinates, radius, 64)],
-    },
-    properties: {},
-  };
-  const source = map.getSource(ACCURACY_SOURCE) as GeoJSONSource | undefined;
-  if (source) {
-    source.setData(data);
-    return;
-  }
-  map.addSource(ACCURACY_SOURCE, { type: 'geojson', data });
-  map.addLayer({
-    id: `${ACCURACY_SOURCE}-fill`,
-    type: 'fill',
-    source: ACCURACY_SOURCE,
-    paint: { 'fill-color': '#2F6F8F', 'fill-opacity': 0.12 },
-  });
-  map.addLayer({
-    id: `${ACCURACY_SOURCE}-line`,
-    type: 'line',
-    source: ACCURACY_SOURCE,
-    paint: { 'line-color': '#2F6F8F', 'line-width': 1.5, 'line-opacity': 0.45 },
-  });
-}
-
-function removeAccuracyCircle(map: Map | null) {
-  if (!map?.getSource(ACCURACY_SOURCE)) return;
-  if (map.getLayer(`${ACCURACY_SOURCE}-fill`)) map.removeLayer(`${ACCURACY_SOURCE}-fill`);
-  if (map.getLayer(`${ACCURACY_SOURCE}-line`)) map.removeLayer(`${ACCURACY_SOURCE}-line`);
-  map.removeSource(ACCURACY_SOURCE);
-}
-
-/** Mapas cuyo estilo ya emitió `load`; no se cambia de estilo después. */
-const styleLoadedMaps = new WeakSet<Map>();
-
-/**
- * `addSource` y `addLayer` lanzan si el estilo aún no terminó de cargar.
- * Tras el primer `load` basta con eso: `isStyleLoaded()` vuelve a ser falso mientras cargan
- * teselas o se actualiza una fuente GeoJSON (el círculo de precisión del modo paseo) y
- * `load` ya no se emite de nuevo, así que esperar a él dejaría la promesa colgada.
- */
-function whenStyleReady(map: Map): Promise<void> {
-  if (styleLoadedMaps.has(map) || map.isStyleLoaded()) return Promise.resolve();
-  return new Promise((resolve) => {
-    map.once('load', () => resolve());
-  });
-}
-
-/** En build estático Astro no ve `?ruta=`/`?lugar=`; leer en el cliente. */
-function readClientMapQuery() {
-  if (typeof window === 'undefined') {
-    return {
-      category: undefined as string | undefined,
-      focusSlug: undefined as string | undefined,
-      routeSlug: undefined as string | undefined,
-      eventSlug: undefined as string | undefined,
-      serviceGroup: undefined as string | undefined,
-      serviceId: undefined as string | undefined,
-      visit: [] as string[],
-      from: undefined as string | undefined,
-      walk: false,
-    };
-  }
-  const params = new URLSearchParams(window.location.search);
-  return {
-    category: params.get('categoria') ?? undefined,
-    focusSlug: params.get('lugar') ?? undefined,
-    routeSlug: params.get('ruta') ?? undefined,
-    eventSlug: params.get('evento') ?? undefined,
-    /** `?servicios=aseos`: chip de servicios (solo con `categoria=servicio`). */
-    serviceGroup: params.get('servicios') ?? undefined,
-    /** `?paseo=1`: viene del botón «Empezar ruta» de la ficha de la ruta. */
-    walk: params.get('paseo') === '1',
-    /** `?servicio=id`: abre la ficha de un servicio (desde «Mi visita»). */
-    serviceId: params.get('servicio') ?? undefined,
-    /** `?visita=place:a,service:b`: ruta propia de «Mi visita», en ese orden. */
-    visit: decodeVisitParam(params.get('visita')),
-    /** `?desde=puerta-…`: puerta de salida elegida en «Mi visita». */
-    from: params.get('desde') ?? undefined,
-  };
-}
-
-function asParkEvent(event: MapEventPoint): ParkEvent {
-  return {
-    shortDescription: event.title,
-    sourceName: 'Agenda',
-    sourceTier: 'A',
-    confidence: 1,
-    ...event,
-  };
-}
-
 export default function MapExplorer({
   places: placesProp,
   services: servicesProp,
@@ -253,6 +149,9 @@ export default function MapExplorer({
   const [parkBoundary, setParkBoundary] = useState<[number, number][][] | undefined>(parkBoundaryProp);
   const [routes, setRoutes] = useState<ParkRoute[]>(routesProp ?? []);
   const [events, setEvents] = useState<MapEventPoint[]>(eventsProp ?? []);
+  const [walkGraph, setWalkGraph] = useState<WalkGraph | null>(null);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [listOpen, setListOpen] = useState(false);
   const [dataReady, setDataReady] = useState(Boolean(placesProp && servicesProp && routesProp));
   const [dataError, setDataError] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -299,6 +198,7 @@ export default function MapExplorer({
         setParkBoundary(dataset.parkBoundary);
         setRoutes(dataset.routes);
         setEvents(toMapEvents(dataset.events));
+        setWalkGraph(dataset.walkGraph);
         setDataReady(true);
       })
       .catch(() => {
@@ -324,12 +224,17 @@ export default function MapExplorer({
     setFocusSlugState(q.focusSlug ?? focusSlug);
     setEventSlugState(q.eventSlug ?? initialEventSlug);
     setPendingWalk(q.walk);
+    if (q.query) {
+      setSearchQuery(q.query);
+      setListOpen(true);
+    }
     setQueryReady(true);
   }, [initialCategory, initialRouteSlug, focusSlug, initialEventSlug]);
 
   const resolveStop = useMemo(() => {
     const placeById = new globalThis.Map(places.map((p) => [p.id, p]));
     const serviceById = new globalThis.Map(services.map((s) => [s.id, s]));
+    const eventById = new globalThis.Map(events.map((e) => [e.id, e]));
     return (key: string): StopRef | null => {
       const [prefix, ...rest] = key.split(':');
       const id = rest.join(':');
@@ -337,16 +242,22 @@ export default function MapExplorer({
         const s = serviceById.get(id);
         return s ? { key, kind: 'service', id, name: s.name, coordinates: s.coordinates } : null;
       }
+      if (prefix === 'event' && id) {
+        const event = eventById.get(id);
+        return event
+          ? { key, kind: 'event', id, name: event.title, coordinates: event.coordinates }
+          : null;
+      }
       const p = placeById.get(prefix === 'place' && id ? id : key);
       return p ? { key, kind: 'place', id: p.id, name: p.name, coordinates: p.coordinates } : null;
     };
-  }, [places, services]);
+  }, [places, services, events]);
 
   const customRoute = useMemo(() => {
     const stops = visitKeys.map((key) => resolveStop(key)).filter((s): s is StopRef => Boolean(s));
     if (stops.length < 2) return null;
-    return buildCustomRoute(stops, findEntrance(visitFrom)?.coordinates ?? null);
-  }, [visitKeys, visitFrom, resolveStop]);
+    return buildCustomRoute(stops, findEntrance(visitFrom)?.coordinates ?? null, walkGraph);
+  }, [visitKeys, visitFrom, resolveStop, walkGraph]);
 
   const activeRoute = useMemo(
     () =>
@@ -367,7 +278,20 @@ export default function MapExplorer({
 
   const selectStop = (key: string) => {
     const stop = resolveStop(key);
-    if (stop) setSelection({ kind: stop.kind, id: stop.id });
+    if (!stop) return;
+    setSelection({ kind: stop.kind, id: stop.id });
+  };
+
+  const focusCoordinates = (coordinates: [number, number], zoom = 16) => {
+    const map = mapRef.current;
+    if (!map) return;
+    map.easeTo({
+      center: coordinates,
+      zoom: Math.max(map.getZoom(), zoom),
+      padding: readMapOverlayPadding(map),
+      duration: 450,
+      essential: true,
+    });
   };
 
   const walk = useGuidedWalk({
@@ -383,16 +307,20 @@ export default function MapExplorer({
   selectionRef.current = selectedPlaceId;
 
   const filteredPlaces = useMemo(
-    () => filterPlacesByCategory(places, category),
-    [places, category],
+    () => filterBySearch(filterPlacesByCategory(places, category), searchQuery, placeSearchDoc),
+    [places, category, searchQuery],
   );
   const filteredServices = useMemo(
     () =>
-      filterServicesByGroup(
-        filterServicesByCategory(services, category, showServicesInTodos),
-        category === 'servicio' ? serviceGroup : 'todos',
+      filterBySearch(
+        filterServicesByGroup(
+          filterServicesByCategory(services, category, showServicesInTodos),
+          category === 'servicio' ? serviceGroup : 'todos',
+        ),
+        searchQuery,
+        serviceSearchDoc,
       ),
-    [services, category, showServicesInTodos, serviceGroup],
+    [services, category, showServicesInTodos, serviceGroup, searchQuery],
   );
   // En «Todos» los servicios aparecen progresivamente al acercar; con «Servicio», siempre.
   const servicesZoomGated = category === 'todos';
@@ -400,10 +328,14 @@ export default function MapExplorer({
   const now = useParkClock();
   const visibleEvents = useMemo(
     () =>
-      events
-        .filter((item) => isUsableAsCurrentPlan(asParkEvent(item), now))
-        .sort((a, b) => compareByNextSession(asParkEvent(a), asParkEvent(b), now)),
-    [events, now],
+      filterBySearch(
+        events
+          .filter((item) => isUsableAsCurrentPlan(asParkEvent(item), now))
+          .sort((a, b) => compareByNextSession(asParkEvent(a), asParkEvent(b), now)),
+        searchQuery,
+        eventSearchDoc,
+      ),
+    [events, now, searchQuery],
   );
   const todayEventCount = useMemo(() => {
     if (!now) return 0;
@@ -461,6 +393,8 @@ export default function MapExplorer({
     else params.set('categoria', category);
     if (category === 'servicio' && serviceGroup !== 'todos') params.set('servicios', serviceGroup);
     else params.delete('servicios');
+    if (searchQuery.trim()) params.set('q', searchQuery.trim());
+    else params.delete('q');
     // `paseo` solo arranca el modo paseo al llegar; no se conserva al compartir o recargar.
     params.delete('paseo');
     if (activeRouteSlug === CUSTOM_ROUTE_SLUG) {
@@ -508,6 +442,7 @@ export default function MapExplorer({
   }, [
     category,
     serviceGroup,
+    searchQuery,
     activeRouteSlug,
     queryReady,
     visitKeys,
@@ -585,7 +520,7 @@ export default function MapExplorer({
         };
         map.on('error', onInitError);
         map.once('load', () => {
-          styleLoadedMaps.add(createdMap);
+          markStyleLoaded(createdMap);
           createdMap.off('error', onInitError);
           createdMap.resize();
         });
@@ -593,7 +528,7 @@ export default function MapExplorer({
         mapRef.current = map;
         if (!cancelled) setReady(true);
         if (map.loaded()) {
-          styleLoadedMaps.add(map);
+          markStyleLoaded(map);
           map.resize();
         }
       } catch {
@@ -660,12 +595,7 @@ export default function MapExplorer({
           active,
           onClick: () => {
             setSelection({ kind: 'place', id: place.id });
-            currentMap.easeTo({
-              center: place.coordinates,
-              zoom: Math.max(currentMap.getZoom(), 16),
-              duration: 450,
-              essential: true,
-            });
+            focusCoordinates(place.coordinates);
           },
         });
         const marker = new maplibre.Marker({ element: el, anchor: 'center' })
@@ -693,12 +623,7 @@ export default function MapExplorer({
           active,
           onClick: () => {
             setSelection({ kind: 'service', id: service.id });
-            currentMap.easeTo({
-              center: service.coordinates,
-              zoom: Math.max(currentMap.getZoom(), 16),
-              duration: 450,
-              essential: true,
-            });
+            focusCoordinates(service.coordinates);
           },
         });
         const marker = new maplibre.Marker({ element: el, anchor: 'center' })
@@ -731,12 +656,7 @@ export default function MapExplorer({
                 ? { kind: 'event', id: group.events[0].id }
                 : { kind: 'eventGroup', id: group.id },
             );
-            currentMap.easeTo({
-              center: group.coordinates,
-              zoom: Math.max(currentMap.getZoom(), 16),
-              duration: 450,
-              essential: true,
-            });
+            focusCoordinates(group.coordinates);
           },
         });
         const marker = new maplibre.Marker({ element: el, anchor: 'center' })
@@ -892,12 +812,7 @@ export default function MapExplorer({
         el.addEventListener('click', (event) => {
           event.stopPropagation();
           setSelection({ kind: place.kind, id: place.id });
-          currentMap.easeTo({
-            center: place.coordinates,
-            zoom: Math.max(currentMap.getZoom(), 16),
-            duration: 400,
-            essential: true,
-          });
+          focusCoordinates(place.coordinates);
         });
         const marker = new maplibre.Marker({ element: el, anchor: 'center' })
           .setLngLat(place.coordinates)
@@ -906,23 +821,18 @@ export default function MapExplorer({
       });
       scheduleMarkerLayoutRef.current();
 
-      const bounds = activeRoute.geometry.coordinates.reduce(
-        (acc, coord) => {
-          acc[0][0] = Math.min(acc[0][0], coord[0]);
-          acc[0][1] = Math.min(acc[0][1], coord[1]);
-          acc[1][0] = Math.max(acc[1][0], coord[0]);
-          acc[1][1] = Math.max(acc[1][1], coord[1]);
-          return acc;
-        },
-        [
-          [Infinity, Infinity],
-          [-Infinity, -Infinity],
-        ] as [[number, number], [number, number]],
-      );
+      const stopCoords = activeRoute.stopIds
+        .map((stopId) => resolveStop(stopId)?.coordinates)
+        .filter((coord): coord is [number, number] => Boolean(coord));
+      const bounds = boundsFromCoordinates([...activeRoute.geometry.coordinates, ...stopCoords]);
       // En modo paseo el seguimiento centra al usuario; fitBounds lo pisaría y
       // dejaría el punto fuera del centro (flake de e2e y mapa «desviado»).
       if (!walkingRef.current) {
-        currentMap.fitBounds(bounds, { padding: 56, duration: 700, maxZoom: 16.5 });
+        currentMap.fitBounds(bounds, {
+          padding: readMapOverlayPadding(currentMap),
+          duration: 700,
+          maxZoom: 16.5,
+        });
       }
     }
 
@@ -937,12 +847,7 @@ export default function MapExplorer({
     const place = places.find((item) => item.slug === focusSlugState);
     if (!place) return;
     setSelection({ kind: 'place', id: place.id });
-    mapRef.current?.easeTo({
-      center: place.coordinates,
-      zoom: 16.5,
-      duration: 600,
-      essential: true,
-    });
+    focusCoordinates(place.coordinates, 16.5);
   }, [dataReady, ready, focusSlugState, places]);
 
   useEffect(() => {
@@ -950,12 +855,7 @@ export default function MapExplorer({
     const service = services.find((item) => item.id === serviceFocusId);
     if (!service) return;
     setSelection({ kind: 'service', id: service.id });
-    mapRef.current?.easeTo({
-      center: service.coordinates,
-      zoom: 17,
-      duration: 600,
-      essential: true,
-    });
+    focusCoordinates(service.coordinates, 17);
   }, [dataReady, ready, serviceFocusId, services]);
 
   useEffect(() => {
@@ -964,12 +864,7 @@ export default function MapExplorer({
     if (!event) return;
     setShowEvents(true);
     setSelection({ kind: 'event', id: event.id });
-    mapRef.current?.easeTo({
-      center: event.coordinates,
-      zoom: 16.5,
-      duration: 600,
-      essential: true,
-    });
+    focusCoordinates(event.coordinates, 16.5);
   }, [dataReady, ready, eventSlugState, events]);
 
   const clearUserLocation = () => {
@@ -1165,12 +1060,7 @@ export default function MapExplorer({
     if (!stop) return;
     selectStop(stop.id);
     setFollowUser(false);
-    mapRef.current?.easeTo({
-      center: stop.coordinates,
-      zoom: Math.max(mapRef.current.getZoom(), 16.5),
-      duration: 400,
-      essential: true,
-    });
+    focusCoordinates(stop.coordinates, 16.5);
   };
 
   const zoomBy = (delta: number) => {
@@ -1199,12 +1089,7 @@ export default function MapExplorer({
   };
 
   const focusNearby = (item: NearbyItem) => {
-    mapRef.current?.easeTo({
-      center: item.coordinates,
-      zoom: 16.5,
-      duration: 450,
-      essential: true,
-    });
+    focusCoordinates(item.coordinates, 16.5);
     if (item.kind === 'place') setSelection({ kind: 'place', id: item.id });
     else setSelection({ kind: 'service', id: item.id });
   };
@@ -1239,6 +1124,76 @@ export default function MapExplorer({
     showServicesInTodos &&
     !mapError &&
     mapZoom < SERVICE_ZOOM_TIER_A;
+
+  const listItems = useMemo<MapListItem[]>(() => {
+    const items: MapListItem[] = [
+      ...filteredPlaces.map((place) => ({
+        kind: 'place' as const,
+        id: place.id,
+        name: place.name,
+        label: getCategoryLabel(place.category),
+      })),
+      ...filteredServices.map((service) => ({
+        kind: 'service' as const,
+        id: service.id,
+        name: service.name,
+        label: getServiceLabel(service),
+      })),
+    ];
+    if (showEvents) {
+      items.push(
+        ...visibleEvents.map((event) => ({
+          kind: 'event' as const,
+          id: event.id,
+          name: event.title,
+          label: getEventCategoryLabel(event.category),
+        })),
+      );
+    }
+    return items;
+  }, [filteredPlaces, filteredServices, showEvents, visibleEvents]);
+
+  const selectedListId = selection ? `${selection.kind}:${selection.id}` : null;
+
+  const selectListItem = (item: MapListItem) => {
+    setSelection({ kind: item.kind, id: item.id });
+    if (item.kind === 'place') {
+      const place = places.find((entry) => entry.id === item.id);
+      if (place) focusCoordinates(place.coordinates);
+    } else if (item.kind === 'service') {
+      const service = services.find((entry) => entry.id === item.id);
+      if (service) focusCoordinates(service.coordinates);
+    } else {
+      const event = events.find((entry) => entry.id === item.id);
+      if (event) {
+        setShowEvents(true);
+        focusCoordinates(event.coordinates);
+      }
+    }
+  };
+
+  const routeStops = activeRoute
+    ? activeRoute.stopIds
+        .map((stopId) => resolveStop(stopId))
+        .filter((stop): stop is StopRef => Boolean(stop))
+    : [];
+
+  useEffect(() => {
+    if (!selection || !ready || walking) return;
+    const frame = window.requestAnimationFrame(() => {
+      if (selection.kind === 'place') {
+        const place = places.find((item) => item.id === selection.id);
+        if (place) focusCoordinates(place.coordinates);
+      } else if (selection.kind === 'service') {
+        const service = services.find((item) => item.id === selection.id);
+        if (service) focusCoordinates(service.coordinates);
+      } else if (selection.kind === 'event') {
+        const event = events.find((item) => item.id === selection.id);
+        if (event) focusCoordinates(event.coordinates);
+      }
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [selection, ready, walking, places, services, events, isDesktop]);
 
   return (
     <section className="mapa-explorer" aria-label="Mapa del Parque del Retiro">
@@ -1321,6 +1276,17 @@ export default function MapExplorer({
             }}
           />
         ) : null}
+        {!activeRoute ? (
+          <MapSearchList
+            query={searchQuery}
+            onQueryChange={setSearchQuery}
+            listOpen={listOpen}
+            onToggleList={() => setListOpen((open) => !open)}
+            items={listItems}
+            selectedId={selectedListId}
+            onSelect={selectListItem}
+          />
+        ) : null}
       </div>
 
       {activeRoute && walking ? (
@@ -1333,70 +1299,25 @@ export default function MapExplorer({
       ) : null}
 
       {activeRoute && !walking ? (
-        <div className="route-active-card" role="region" aria-label="Ruta activa">
-          <div>
-            <strong>{activeRoute.name}</strong>
-            <p>
-              {formatDuration(activeRoute.estimatedDurationMinutes)} ·{' '}
-              {formatDistance(activeRoute.approximateDistanceMeters)} · {activeRoute.stopIds.length}{' '}
-              paradas
-            </p>
-            {activeRoute.slug === CUSTOM_ROUTE_SLUG ? (
-              <p className="route-active-card__note">
-                Ruta propia de «Mi visita»: tramos en línea recta entre paradas; sigue los caminos
-                del parque. <a href={withBase(baseUrl, 'mi-visita/')}>Editar en Mi visita</a>
-              </p>
-            ) : null}
-            <p className="route-active-card__note">
-              Recorrido orientativo. Sin navegación giro a giro. Condiciones del parque pueden
-              variar.
-            </p>
-          </div>
-          <div className="route-active-card__actions">
-            <button type="button" className="btn btn--primary" onClick={startWalk}>
-              Empezar ruta
-            </button>
-            <button type="button" className="btn btn--secondary" onClick={() => void locateMe()}>
-              Usar mi ubicación
-            </button>
-            <ShareButton title={activeRoute.name} />
-            <button type="button" className="btn btn--secondary" onClick={clearRoute}>
-              Cerrar ruta
-            </button>
-          </div>
-          <ol className="route-active-card__stops">
-            {activeRoute.stopIds.map((stopId, index) => {
-              const place = resolveStop(stopId);
-              if (!place) return null;
-              return (
-                <li key={`${stopId}-${index}`}>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSelection({ kind: place.kind, id: place.id });
-                      mapRef.current?.easeTo({
-                        center: place.coordinates,
-                        zoom: 16.5,
-                        duration: 400,
-                        essential: true,
-                      });
-                    }}
-                  >
-                    {index + 1}. {place.name}
-                  </button>
-                </li>
-              );
-            })}
-          </ol>
-          <Suspense fallback={null}>
-            <VideoBlock
-              key={activeRoute.id}
-              videos={activeRoute.videos}
-              collapsible
-              readScenarioFromUrl
-            />
-          </Suspense>
-        </div>
+        <ActiveRouteCard
+          route={activeRoute}
+          stops={routeStops}
+          baseUrl={baseUrl}
+          pathNote={
+            activeRoute.slug === CUSTOM_ROUTE_SLUG
+              ? walkGraph
+                ? 'Ruta propia de «Mi visita» siguiendo los caminos peatonales del parque.'
+                : 'Ruta propia de «Mi visita». Si un tramo no conecta con la red, se muestra en línea recta.'
+              : null
+          }
+          onStartWalk={startWalk}
+          onLocate={() => void locateMe()}
+          onClear={clearRoute}
+          onSelectStop={(stop) => {
+            setSelection({ kind: stop.kind, id: stop.id });
+            focusCoordinates(stop.coordinates, 16.5);
+          }}
+        />
       ) : null}
 
       <div className="mapa-canvas-wrap">
@@ -1430,67 +1351,19 @@ export default function MapExplorer({
           aria-label="Mapa interactivo del Parque del Retiro"
         />
 
-        <div className="mapa-controls" role="group" aria-label="Controles del mapa">
-          <button
-            type="button"
-            className="mapa-control-btn"
-            onClick={() => zoomBy(1)}
-            aria-label="Acercar mapa"
-          >
-            +
-          </button>
-          <button
-            type="button"
-            className="mapa-control-btn"
-            onClick={() => zoomBy(-1)}
-            aria-label="Alejar mapa"
-          >
-            −
-          </button>
-          <button
-            type="button"
-            className="mapa-control-btn"
-            onClick={resetView}
-            aria-label="Restablecer vista del Retiro"
-            title="Restablecer vista"
-          >
-            ⌂
-          </button>
-          {walking ? (
-            walkPositionVisible && !followUser ? (
-              <button
-                type="button"
-                className="mapa-control-btn mapa-control-btn--wide mapa-control-btn--accent"
-                onClick={() => setFollowUser(true)}
-                aria-label="Centrar en mi posición y seguirla"
-                title="Centrar en mi posición"
-              >
-                ⌖
-              </button>
-            ) : null
-          ) : (
-            <button
-              type="button"
-              className="mapa-control-btn mapa-control-btn--wide"
-              onClick={() => void locateMe()}
-              aria-label="Mi ubicación"
-              aria-describedby="geo-status"
-              disabled={geoState === 'prompting'}
-            >
-              ◎
-            </button>
-          )}
-          {userLocation && !walking ? (
-            <button
-              type="button"
-              className="mapa-control-btn mapa-control-btn--wide"
-              onClick={clearUserLocation}
-              aria-label="Quitar mi ubicación y volver a la vista inicial"
-            >
-              ✕
-            </button>
-          ) : null}
-        </div>
+        <MapControls
+          walking={walking}
+          followUser={followUser}
+          walkPositionVisible={walkPositionVisible}
+          geoState={geoState}
+          hasUserLocation={Boolean(userLocation)}
+          onZoomIn={() => zoomBy(1)}
+          onZoomOut={() => zoomBy(-1)}
+          onReset={resetView}
+          onFollow={() => setFollowUser(true)}
+          onLocate={() => void locateMe()}
+          onClearLocation={clearUserLocation}
+        />
 
         {!walking ? (
           <p id="geo-status" className="geo-status" role="status" aria-live="polite">

@@ -15,6 +15,8 @@ import { FavoriteButton } from '../visit/FavoriteButton';
 import { ShareButton } from '../share/ShareButton';
 import { getServiceLabel, serviceColor } from '../../utils/serviceTypes';
 import { useSheetDialog } from '../../utils/useSheetDialog';
+import { SheetHandle } from './SheetHandle';
+import { useSheetSnap } from '../../utils/useSheetSnap';
 import { formatPublicDate, publicSourceName } from '../../utils/publicText';
 
 interface Props {
@@ -130,6 +132,7 @@ export function ServiceSheet({
   onToggleSave,
 }: Props) {
   const dialogRef = useSheetDialog(onClose);
+  const sheet = useSheetSnap('medium');
   const fromOsm = service.origin === 'osm';
   const info = service.info;
   const hours = formatOpeningHours(service.openingHours);
@@ -145,12 +148,16 @@ export function ServiceSheet({
     <aside
       ref={dialogRef}
       className={`ficha ficha--${variant}${info?.prices ? ' ficha--servicio-info' : ''}`}
+      data-snap={variant === 'mobile' ? sheet.snap : undefined}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-servicio-titulo"
       data-service-id={service.id}
       tabIndex={-1}
     >
+      {variant === 'mobile' ? (
+        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+      ) : null}
       <div className="ficha__header">
         <div>
           <span className="badge badge--servicio" style={{ background: serviceColor(service) }}>

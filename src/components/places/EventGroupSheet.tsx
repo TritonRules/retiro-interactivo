@@ -3,6 +3,8 @@ import { nextValidSession } from '../../utils/eventSchedule';
 import { eventWhenLabel } from '../../utils/eventPresentation';
 import { useParkClock } from '../../utils/useParkClock';
 import { useSheetDialog } from '../../utils/useSheetDialog';
+import { SheetHandle } from './SheetHandle';
+import { useSheetSnap } from '../../utils/useSheetSnap';
 
 interface Props {
   events: MapEventPoint[];
@@ -26,15 +28,20 @@ function asEvent(event: MapEventPoint): ParkEvent {
 export function EventGroupSheet({ events, venue, onSelect, onClose, variant }: Props) {
   const now = useParkClock();
   const dialogRef = useSheetDialog(onClose);
+  const sheet = useSheetSnap('medium');
   return (
     <aside
       ref={dialogRef}
       className={`ficha ficha--${variant}`}
+      data-snap={variant === 'mobile' ? sheet.snap : undefined}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-grupo-eventos-titulo"
       tabIndex={-1}
     >
+      {variant === 'mobile' ? (
+        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+      ) : null}
       <div className="ficha__header">
         <div>
           <h2 id="ficha-grupo-eventos-titulo" className="ficha__title">

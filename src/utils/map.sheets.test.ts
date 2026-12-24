@@ -181,7 +181,8 @@ describe('fichas sobre el mapa', () => {
 
   it('sigue seleccionando el evento indicado en `?evento=`', () => {
     const content = read('src/components/map/MapExplorer.tsx');
-    expect(content).toContain("params.get('evento')");
+    const query = read('src/components/map/mapExplorerQuery.ts');
+    expect(query).toContain("params.get('evento')");
     expect(content).toContain('events.find((item) => item.slug === eventSlugState)');
     expect(content).toContain("setSelection({ kind: 'event', id: event.id })");
     expect(content).toContain('<EventSheet');

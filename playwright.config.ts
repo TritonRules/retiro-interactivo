@@ -40,7 +40,8 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      testMatch: /agenda\.spec\.ts|hoy-retiro\.spec\.ts|sw\.spec\.ts|map-fallback\.spec\.ts|map-markers\.spec\.ts|estatuas\.spec\.ts|servicios\.spec\.ts|videos\.spec\.ts|paseo(-mapa)?\.spec\.ts|mi-visita\.spec\.ts/,
+      testMatch:
+        /agenda\.spec\.ts|hoy-retiro\.spec\.ts|sw\.spec\.ts|map-fallback\.spec\.ts|map-markers\.spec\.ts|estatuas\.spec\.ts|servicios\.spec\.ts|videos\.spec\.ts|paseo(-mapa)?\.spec\.ts|mi-visita\.spec\.ts|busqueda-lista\.spec\.ts|oleada2\.spec\.ts/,
       use: { ...devices['Desktop Chrome'], baseURL: fixtureBase, serviceWorkers: 'allow' },
     },
     {

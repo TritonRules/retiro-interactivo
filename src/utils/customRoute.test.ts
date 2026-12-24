@@ -61,9 +61,10 @@ describe('ordenación de Mi visita', () => {
   });
 
   it('decodifica ?visita= ignorando basura y duplicados', () => {
-    expect(decodeVisitParam('place:a, service:b,place:a,foo,../x')).toEqual([
+    expect(decodeVisitParam('place:a, service:b,event:evt-1,place:a,foo,../x')).toEqual([
       'place:a',
       'service:b',
+      'event:evt-1',
     ]);
     expect(decodeVisitParam(null)).toEqual([]);
   });

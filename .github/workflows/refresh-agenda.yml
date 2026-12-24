@@ -38,12 +38,12 @@ jobs:
         reports/event-build-report.json
     steps:
       - name: Checkout beta
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: beta
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: npm
@@ -120,7 +120,7 @@ jobs:
 
       - name: Subir informe
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: agenda-report
           path: reports/event-build-report.json

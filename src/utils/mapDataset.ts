@@ -9,6 +9,7 @@ import { validateEvents } from './validateEvents';
 import { validatePlaces } from './validatePlaces';
 import { validateRoutes } from './validateRoutes';
 import { validateServices } from './validateServices';
+import { buildWalkGraph, isWalkGraphData, type WalkGraph } from './walkGraph';
 
 export interface MapDataset {
   places: Place[];
@@ -16,6 +17,7 @@ export interface MapDataset {
   routes: ParkRoute[];
   events: ParkEvent[];
   parkBoundary: [number, number][][];
+  walkGraph: WalkGraph | null;
 }
 
 function dataUrl(baseUrl: string, file: string): string {
@@ -31,13 +33,14 @@ async function fetchJson(url: string): Promise<unknown> {
 
 /** Carga el dataset del mapa desde `/data/*.json` (sin incrustarlo en el HTML). */
 export async function loadMapDataset(baseUrl: string): Promise<MapDataset> {
-  const [placesRaw, servicesRaw, osmRaw, infoRaw, routesRaw, eventsRaw] = await Promise.all([
+  const [placesRaw, servicesRaw, osmRaw, infoRaw, routesRaw, eventsRaw, graphRaw] = await Promise.all([
     fetchJson(dataUrl(baseUrl, 'places.json')),
     fetchJson(dataUrl(baseUrl, 'services.json')),
     fetchJson(dataUrl(baseUrl, 'services-osm.json')),
     fetchJson(dataUrl(baseUrl, 'services-info.json')),
     fetchJson(dataUrl(baseUrl, 'routes.json')),
     fetchJson(dataUrl(baseUrl, 'events.json')),
+    fetchJson(dataUrl(baseUrl, 'walk-graph.json')).catch(() => null),
   ]);
 
   const placesResult = validatePlaces(placesRaw);
@@ -67,6 +70,7 @@ export async function loadMapDataset(baseUrl: string): Promise<MapDataset> {
     routes: routesResult.routes,
     events: eventsResult.events,
     parkBoundary: osmParsed.data.boundary,
+    walkGraph: isWalkGraphData(graphRaw) ? buildWalkGraph(graphRaw) : null,
   };
 }
 

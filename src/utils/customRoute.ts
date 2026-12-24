@@ -5,6 +5,7 @@
  */
 import { haversineMeters } from './geo';
 import { walkingMinutes } from './guidedWalk';
+import { routeAlong, type WalkGraph } from './walkGraph';
 import type { ParkRoute } from '../types/route';
 
 type LngLat = [number, number];
@@ -143,15 +144,28 @@ export function planVisit(
 
 export const CUSTOM_ROUTE_SLUG = 'mi-visita';
 
-/** Ruta sintética compatible con el modo paseo (geometría en línea recta entre paradas). */
-export function buildCustomRoute(stops: RoutePoint[], start: LngLat | null = null): ParkRoute {
-  const coords = [...(start ? [start] : []), ...stops.map((s) => s.coordinates)];
-  const distance = Math.round(pathLength(start, stops) * DETOUR_FACTOR);
+/**
+ * Ruta sintética compatible con el modo paseo.
+ * Con grafo OSM sigue los caminos del parque; sin grafo, línea recta de respaldo.
+ */
+export function buildCustomRoute(
+  stops: RoutePoint[],
+  start: LngLat | null = null,
+  graph: WalkGraph | null = null,
+): ParkRoute {
+  const points = [...(start ? [start] : []), ...stops.map((s) => s.coordinates)];
+  const routed = graph ? routeAlong(graph, points) : null;
+  const coords = routed?.coordinates.length ? routed.coordinates : points;
+  const distance = Math.round(
+    routed && !routed.fallback
+      ? routed.distanceMeters
+      : pathLength(start, stops) * DETOUR_FACTOR,
+  );
   return {
     id: CUSTOM_ROUTE_SLUG,
     slug: CUSTOM_ROUTE_SLUG,
     name: 'Mi visita',
-    shortDescription: 'Ruta propia con tus lugares guardados.',
+    shortDescription: 'Ruta propia con tus lugares y eventos guardados.',
     description: 'Ruta propia creada en este dispositivo a partir de tus favoritos.',
     audience: [],
     estimatedDurationMinutes: walkingMinutes(distance),
@@ -177,7 +191,7 @@ export function decodeVisitParam(raw: string | null | undefined): string[] {
   return raw
     .split(',')
     .map((s) => s.trim())
-    .filter((s) => /^(place|service):[\w-]+$/.test(s))
+    .filter((s) => /^(place|service|event):[\w-]+$/.test(s))
     .filter((s, i, arr) => arr.indexOf(s) === i)
     .slice(0, 30);
 }
