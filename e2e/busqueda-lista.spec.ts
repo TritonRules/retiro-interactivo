@@ -43,7 +43,7 @@ test('buscador y lista sincronizada con el mapa', async ({ page }) => {
     expect(overlap).toBe(false);
   }
 
-  await page.getByPlaceholder('Buscar lugar, categoría o etiqueta').fill('cristal');
+  await page.getByPlaceholder('Buscar en el parque').fill('cristal');
   await page.getByRole('button', { name: 'Ver lista' }).click();
   const list = page.getByRole('listbox', { name: 'Lista de puntos del parque' });
   await expect(list.getByRole('option', { name: 'Palacio de Cristal Cultura' })).toBeVisible();

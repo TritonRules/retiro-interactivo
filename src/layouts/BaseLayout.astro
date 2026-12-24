@@ -127,7 +127,7 @@ const canonicalURL = new URL(
       });
 
       button?.addEventListener('click', () => {
-        updateSW(true);
+        void updateSW();
       });
     </script>
   </body>

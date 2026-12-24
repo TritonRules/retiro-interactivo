@@ -62,4 +62,4 @@ y las fichas de evento tienen ruta propia `NetworkFirst` (caché `retiro-eventos
 
 ## Dependencia
 
-`@vite-pwa/astro` declara peer Astro ≤5; el proyecto usa Astro 7. Instalado con `--legacy-peer-deps`. Si la integración se rompe en un upgrade, valorar SW manual o actualización oficial del paquete.
+`@vite-pwa/astro@2.0.5` admite Astro 7. CI sigue instalando con `--legacy-peer-deps` por inercia del despliegue. Si la integración se rompe en un upgrade, valorar SW manual o una versión posterior del paquete.

@@ -1,28 +1,29 @@
 # Dependencia `--legacy-peer-deps`
 
-## Problema
+## Estado actual (Oleada 3)
 
-`@vite-pwa/astro@1.2.0` declara peer `astro: ^1.6.0 || … || ^5.0.0`.  
-El proyecto usa **Astro 7.1.6**, por lo que `npm install` falla sin `--legacy-peer-deps`.
+`@vite-pwa/astro@2.0.5` declara peer `astro: ^5.0.0 || ^6.0.0 || ^7.0.0`.
+El proyecto usa **Astro 7.5.3**, así que el peer de la integración PWA ya es válido.
 
-```text
-invalid: astro@7.1.6 from node_modules/@vite-pwa/astro
-```
+Los workflows de CI y Pages siguen usando `npm ci --legacy-peer-deps` para no
+cambiar el despliegue en esta oleada. La instalación local también funciona con
+ese flag.
 
-`vite-plugin-pwa@1.3.0` sí admite Vite reciente; el cuello de botella es el peer de `@vite-pwa/astro`.
+## Historia
 
-## Decisión Fase 3
+`@vite-pwa/astro@1.2.0` declaraba peer `astro` solo hasta `^5.0.0`. Con Astro 7,
+`npm install` fallaba sin `--legacy-peer-deps`.
 
-- **Mantener** Astro 7 (ya estable en el MVP).
-- **Mantener** instalación con `npm install --legacy-peer-deps` / `npm ci --legacy-peer-deps`.
-- **No** forzar downgrade a Astro 5 (arriesgado para el resto del stack).
-- **No** cambiar a otra librería PWA en esta fase.
+## Auditoría
 
-## Seguimiento
+Las 10 vulnerabilidades previas venían de:
 
-- Vigilar releases de `@vite-pwa/astro` con peer Astro 6/7.
-- Cuando exista versión compatible, eliminar `--legacy-peer-deps` y regenerar lockfile en una PR dedicada.
+- `astro@7.5.3` → `svgo@4.1.0` → `css-select@6.0.0` → `css-what@7.0.0` y `domutils@3.2.2`
+- `vite-plugin-pwa@1.3.0` → `workbox-build@7.4.1` → `glob@11.1.0` → `minimatch@10.2.6`
 
-## Riesgo
+Resolución aplicada:
 
-Peer inválido puede ocultar incompatibilidades reales. Mitigación: `npm run build` + prueba PWA en cada release de beta.
+- Subir a `@vite-pwa/astro@2.0.5` (usa `@vite-pwa/workbox-build@8`, sin `glob` vulnerable).
+- `overrides` de npm: `css-what@8.1.0` y `domutils@4.1.2`, compatibles con `css-select@6` y `svgo@4`.
+
+`npm audit fix --force` no se usa: propone bajar a `astro@5.15.9`.

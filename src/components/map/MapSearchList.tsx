@@ -32,7 +32,7 @@ export function MapSearchList({
           type="search"
           className="mapa-search__input"
           value={query}
-          placeholder="Buscar lugar, categoría o etiqueta"
+          placeholder="Buscar en el parque"
           autoComplete="off"
           onChange={(event) => onQueryChange(event.target.value)}
         />

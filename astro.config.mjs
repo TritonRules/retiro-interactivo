@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
-import AstroPWA from '@vite-pwa/astro';
+import { AstroPWAIntegration } from '@vite-pwa/astro';
 import {
   eventPagePattern,
   placePagePattern,
@@ -26,17 +26,8 @@ export default defineConfig({
   output: 'static',
   integrations: [
     react(),
-    AstroPWA({
+    AstroPWAIntegration({
       registerType: 'prompt',
-      includeAssets: [
-        'favicon.svg',
-        'icons/icon.svg',
-        'icons/icon-192.png',
-        'icons/icon-512.png',
-        'icons/icon-maskable-512.png',
-        'data/places.geojson',
-        'data/services.geojson',
-      ],
       manifest: {
         name: 'Retiro Interactivo',
         short_name: 'Retiro',
@@ -68,7 +59,7 @@ export default defineConfig({
           },
         ],
       },
-      workbox: {
+      generateSW: {
         // Shell del mapa (index), no la página offline: las navegaciones con
         // ?ruta= / ?lugar= / ?evento= deben hidratar MapExplorer en preview/PWA.
         // La página /offline/ sigue precacheada y accesible directamente.
