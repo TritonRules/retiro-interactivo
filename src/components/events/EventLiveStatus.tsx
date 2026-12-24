@@ -18,6 +18,14 @@ export default function EventLiveStatus({ event }: Props) {
   const today = todaysSessions(event, now);
   const precision = eventTimePrecision(event);
 
+  if (!now) {
+    return (
+      <div className="event-live" role="status">
+        Consultando el horario…
+      </div>
+    );
+  }
+
   return (
     <div className="event-live" data-status={event.status} data-freshness={band}>
       {event.status === 'cancelled' ? (
@@ -34,14 +42,13 @@ export default function EventLiveStatus({ event }: Props) {
         {eventWhenLabel(event, next)}
         {precision === 'unknown' ? ' · No se ha confirmado la hora de visita' : ''}
       </p>
-      {today.length > 0 ? (
+      {today.length > 1 ? (
         <ul>
           {today.map(({ session, state }) => (
             <li key={session.startMs}>
               {sessionBadge(state, precision) ? `${sessionBadge(state, precision)} · ` : ''}
               {precision === 'exact'
                 ? formatMadridDateTime(new Date(session.startMs).toISOString(), {
-                    dateStyle: 'full',
                     timeStyle: 'short',
                   })
                 : formatMadridDateTime(new Date(session.startMs).toISOString(), {
@@ -50,6 +57,8 @@ export default function EventLiveStatus({ event }: Props) {
             </li>
           ))}
         </ul>
+      ) : today.length === 1 && sessionBadge(today[0]!.state, precision) ? (
+        <p className="meta">{sessionBadge(today[0]!.state, precision)}</p>
       ) : null}
     </div>
   );

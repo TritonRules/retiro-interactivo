@@ -2,6 +2,7 @@ import type { MapEventPoint, ParkEvent } from '../../types/event';
 import { nextValidSession } from '../../utils/eventSchedule';
 import { eventWhenLabel } from '../../utils/eventPresentation';
 import { useParkClock } from '../../utils/useParkClock';
+import { useSheetDialog } from '../../utils/useSheetDialog';
 
 interface Props {
   events: MapEventPoint[];
@@ -24,12 +25,15 @@ function asEvent(event: MapEventPoint): ParkEvent {
 /** Lista de los eventos agrupados en un mismo marcador (misma sede). */
 export function EventGroupSheet({ events, venue, onSelect, onClose, variant }: Props) {
   const now = useParkClock();
+  const dialogRef = useSheetDialog(onClose);
   return (
     <aside
+      ref={dialogRef}
       className={`ficha ficha--${variant}`}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-grupo-eventos-titulo"
+      tabIndex={-1}
     >
       <div className="ficha__header">
         <div>

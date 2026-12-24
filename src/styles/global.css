@@ -216,7 +216,7 @@ a:hover {
   .site-header__link {
     font-size: 0.78rem;
     padding: 0 var(--space-1);
-    min-height: 2.5rem;
+    min-height: var(--touch-min);
   }
 }
 
@@ -376,7 +376,7 @@ a:hover {
 }
 
 .pwa-update button {
-  min-height: 36px;
+  min-height: var(--touch-min);
   padding: 0 var(--space-3);
   border-radius: var(--radius-pill);
   border: none;
@@ -391,7 +391,28 @@ a:hover {
   flex: 1;
   display: flex;
   flex-direction: column;
-  min-height: calc(100dvh - var(--header-height));
+  min-height: 0;
+  height: 100%;
+}
+
+body.map-view {
+  overflow: hidden;
+  height: 100dvh;
+}
+
+body.map-view .app-shell {
+  height: 100dvh;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+
+body.map-view .site-footer {
+  display: none;
+}
+
+body.map-view .main-content {
+  min-height: 0;
+  overflow: hidden;
 }
 
 .place-layout {
@@ -712,8 +733,11 @@ a:hover {
   line-height: 1;
 }
 .mapa-fav-chip {
-  min-height: 2.25rem;
-  padding: 0 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: var(--touch-min);
+  padding: 0 0.7rem;
   border: 1px solid #c2414b;
   border-radius: 999px;
   background: #fff;
@@ -722,6 +746,8 @@ a:hover {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .mapa-fav-chip.is-on {
   background: #c2414b;

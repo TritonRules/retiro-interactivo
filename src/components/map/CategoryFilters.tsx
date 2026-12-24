@@ -9,6 +9,7 @@ interface Props {
 
 export function CategoryFilters({ active, counts, onChange }: Props) {
   return (
+    <div className="mapa-filters-wrap">
     <div
       className="mapa-filters"
       role="toolbar"
@@ -50,6 +51,10 @@ export function CategoryFilters({ active, counts, onChange }: Props) {
           </button>
         );
       })}
+    </div>
+    <span className="mapa-filters__hint" aria-hidden="true">
+      Desliza
+    </span>
     </div>
   );
 }

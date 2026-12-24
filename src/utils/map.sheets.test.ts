@@ -154,7 +154,9 @@ describe('fichas sobre el mapa', () => {
     expect(markup).toContain('Cómo llegar');
     expect(markup).toContain('destination=40.416346,-3.680698');
     expect(markup).toContain('© colaboradores de OpenStreetMap');
-    expect(markup).toContain('datos a 2026-09-28');
+    expect(markup).toContain('datos a 28 de septiembre de 2026');
+    expect(markup).toContain('© colaboradores de OpenStreetMap');
+    expect(markup).not.toMatch(/>[^<]*way\/243351606/);
     // Sin precios en la interfaz.
     expect(markup).not.toMatch(/€|precio/i);
   });

@@ -19,14 +19,19 @@
 .mapa-toolbar__row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
 }
 
 .mapa-toolbar__count {
   font-size: 0.9rem;
   color: var(--color-ink-muted);
   font-weight: 600;
+}
+
+.mapa-filters-wrap {
+  position: relative;
 }
 
 .mapa-filters {
@@ -36,6 +41,22 @@
   padding-bottom: var(--space-2);
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 2.4rem), transparent 100%);
+}
+
+.mapa-filters__hint {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-70%);
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--color-bg-elevated) 88%, transparent);
+  color: var(--color-ink-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  pointer-events: none;
 }
 
 .mapa-filters::-webkit-scrollbar {
@@ -702,8 +723,19 @@
   right: var(--space-3);
   bottom: var(--space-3);
   border-radius: var(--radius-lg) var(--radius-lg) var(--radius-md) var(--radius-md);
-  max-height: min(42vh, 320px);
+  max-height: min(52dvh, 420px);
   overflow: auto;
+  padding-bottom: 0;
+}
+
+.ficha--mobile .ficha__actions {
+  position: sticky;
+  bottom: 0;
+  margin: var(--space-1) calc(-1 * var(--space-4)) 0;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  z-index: 1;
 }
 
 .ficha--desktop {
@@ -817,6 +849,33 @@
   flex-wrap: wrap;
   gap: var(--space-2);
   margin-top: var(--space-1);
+}
+
+.mapa-hoy-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.share-btn__feedback {
+  font-size: 0.82rem;
+  color: var(--color-ink-muted);
 }
 
 /* Ficha de servicio: compacta (horario, accesibilidad, fuente). */

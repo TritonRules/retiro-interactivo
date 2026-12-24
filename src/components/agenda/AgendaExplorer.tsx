@@ -43,25 +43,25 @@ function filtersToSearch(filters: AgendaFilters): string {
 export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) {
   const now = useParkClock();
   const liveId = useId();
-  const [filters, setFilters] = useState<AgendaFilters>(() =>
-    typeof window === 'undefined'
-      ? { categoria: '', publico: '' }
-      : parseAgendaFilters(window.location.search),
-  );
+  const [filters, setFilters] = useState<AgendaFilters>({ categoria: '', publico: '' });
+  const [filtersReady, setFiltersReady] = useState(false);
 
   useEffect(() => {
+    setFilters(parseAgendaFilters(window.location.search));
+    setFiltersReady(true);
     const onPop = () => setFilters(parseAgendaFilters(window.location.search));
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
   }, []);
 
   useEffect(() => {
+    if (!filtersReady) return;
     const next = `${window.location.pathname}${filtersToSearch(filters)}${window.location.hash}`;
     if (`${window.location.pathname}${window.location.search}${window.location.hash}` === next) {
       return;
     }
     window.history.pushState(null, '', next);
-  }, [filters]);
+  }, [filters, filtersReady]);
 
   const current = useMemo(() => selectCurrentPlans(events, now), [events, now]);
   const today = useMemo(() => selectTodayEvents(events, now), [events, now]);
@@ -86,6 +86,14 @@ export default function AgendaExplorer({ events, baseUrl, generatedAt }: Props) 
     : 'Ahora mismo no hay eventos con información actualizada. Consulta la agenda oficial del Ayuntamiento de Madrid.';
 
   const reset = () => setFilters({ categoria: '', publico: '' });
+
+  if (!now) {
+    return (
+      <p className="agenda-freshness" role="status">
+        Cargando la agenda del día…
+      </p>
+    );
+  }
 
   return (
     <div>

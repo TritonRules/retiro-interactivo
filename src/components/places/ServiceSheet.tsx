@@ -12,10 +12,14 @@ import {
   type ServicePrices,
 } from '../../utils/serviceInfo.shared.mjs';
 import { FavoriteButton } from '../visit/FavoriteButton';
+import { ShareButton } from '../share/ShareButton';
 import { getServiceLabel, serviceColor } from '../../utils/serviceTypes';
+import { useSheetDialog } from '../../utils/useSheetDialog';
+import { formatPublicDate, publicSourceName } from '../../utils/publicText';
 
 interface Props {
   service: ParkService;
+  shareUrl?: string;
   onClose: () => void;
   variant: 'mobile' | 'desktop';
   /** «Mi visita»: si está guardado y cómo alternarlo (sin ellos no se muestra el botón). */
@@ -118,12 +122,14 @@ const WHEELCHAIR_LABEL: Record<Wheelchair, string> = {
 
 export function ServiceSheet({
   service,
+  shareUrl,
   onClose,
   variant,
   today = todayIso(),
   saved = false,
   onToggleSave,
 }: Props) {
+  const dialogRef = useSheetDialog(onClose);
   const fromOsm = service.origin === 'osm';
   const info = service.info;
   const hours = formatOpeningHours(service.openingHours);
@@ -137,11 +143,13 @@ export function ServiceSheet({
 
   return (
     <aside
+      ref={dialogRef}
       className={`ficha ficha--${variant}${info?.prices ? ' ficha--servicio-info' : ''}`}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-servicio-titulo"
       data-service-id={service.id}
+      tabIndex={-1}
     >
       <div className="ficha__header">
         <div>
@@ -252,6 +260,7 @@ export function ServiceSheet({
             Web
           </a>
         ) : null}
+        <ShareButton title={service.name} url={shareUrl} />
         <button type="button" className="btn btn--secondary" onClick={onClose}>
           Cerrar
         </button>
@@ -259,9 +268,9 @@ export function ServiceSheet({
       <p className="ficha__source">
         Fuente:{' '}
         <a href={service.sourceUrl} target="_blank" rel="noopener noreferrer">
-          {fromOsm ? '© colaboradores de OpenStreetMap' : service.sourceName}
+          {fromOsm ? '© colaboradores de OpenStreetMap' : publicSourceName(service.sourceName)}
         </a>
-        {fromOsm ? ` · datos a ${service.lastVerifiedAt}` : null}
+        {fromOsm ? ` · datos a ${formatPublicDate(service.lastVerifiedAt)}` : null}
       </p>
     </aside>
   );

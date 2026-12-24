@@ -4,6 +4,7 @@ import { routes, getRouteBySlug, formatDistance, formatDuration } from '../../ut
 import { places } from '../../utils/places';
 import { siteConfig } from '../../config/site';
 import VideoBlock from '../../components/media/VideoBlock';
+import { formatPublicDate } from '../../utils/publicText';
 
 export function getStaticPaths() {
   return routes.map((route) => ({ params: { slug: route.slug } }));
@@ -104,7 +105,7 @@ const walkHref = `${mapHref}&paseo=1`;
     </section>
 
     <p class="source">
-      Fuente: {route.sourceName}. Verificado: {route.lastVerifiedAt}. {siteConfig.name}.
+      Fuente: {route.sourceName}. Verificado: {formatPublicDate(route.lastVerifiedAt)}. {siteConfig.name}.
     </p>
   </div>
 

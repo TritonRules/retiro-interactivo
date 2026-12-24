@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../config/site';
+---
+
+<BaseLayout
+  title="Página no encontrada"
+  description="La página que buscas no existe o ha cambiado de sitio."
+  canonicalPath="/404/"
+>
+  <article class="page prose">
+    <p class="eyebrow">Error 404</p>
+    <h1>No encontramos esta página</h1>
+    <p>
+      El enlace puede estar anticuado o la dirección no corresponde a ningún lugar, ruta o
+      actividad de {siteConfig.name}.
+    </p>
+    <p>
+      Puedes volver al mapa del parque, consultar la agenda o revisar las rutas a pie.
+    </p>
+    <p class="not-found__actions">
+      <a class="btn btn--primary" href={import.meta.env.BASE_URL}>Ir al mapa</a>
+      <a class="btn btn--secondary" href={`${import.meta.env.BASE_URL}agenda/`}>Ver la agenda</a>
+      <a class="btn btn--secondary" href={`${import.meta.env.BASE_URL}rutas/`}>Ver rutas</a>
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .eyebrow {
+    margin: 0 0 var(--space-2);
+    color: var(--color-ink-muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .not-found__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+  }
+</style>

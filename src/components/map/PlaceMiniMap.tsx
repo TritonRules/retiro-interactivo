@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import '../../styles/map.css';
 import {
-  MAP_ATTRIBUTION,
   MAP_MAX_BOUNDS,
   MAX_ZOOM,
   MIN_ZOOM,
@@ -50,7 +49,7 @@ export default function PlaceMiniMap({ place }: Props) {
       map.addControl(
         new maplibre.AttributionControl({
           compact: true,
-          customAttribution: MAP_ATTRIBUTION,
+          customAttribution: 'OpenFreeMap · MapLibre',
         }),
         'bottom-right',
       );
