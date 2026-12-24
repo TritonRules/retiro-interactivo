@@ -84,7 +84,9 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webp,woff2,json,geojson}'],
         // La agenda cambia cada semana: sus fichas se sirven en tiempo de
         // ejecución en lugar de inflar el precaché con decenas de páginas.
-        globIgnores: ['**/agenda/*/index.html'],
+        // 404.html no es un directorio: el handler de barra final lo precachearía
+        // como `404/`, esa URL no existe y la instalación del SW quedaría en rojo.
+        globIgnores: ['**/agenda/*/index.html', '**/404.html', '**/404/'],
         runtimeCaching: [
           {
             // Fichas de evento: red primero y, sin conexión, la última visitada

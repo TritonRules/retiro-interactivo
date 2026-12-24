@@ -2,7 +2,7 @@
  * «Mi visita»: favoritos guardados solo en este dispositivo (localStorage).
  * Sin cuenta ni servidor. La clave lleva versión para poder migrar el formato.
  */
-export type FavoriteKind = 'place' | 'service';
+export type FavoriteKind = 'place' | 'service' | 'event';
 
 export interface FavoriteItem {
   kind: FavoriteKind;
@@ -28,7 +28,7 @@ function isFavoriteItem(value: unknown): value is FavoriteItem {
   if (!value || typeof value !== 'object') return false;
   const v = value as Record<string, unknown>;
   return (
-    (v.kind === 'place' || v.kind === 'service') &&
+    (v.kind === 'place' || v.kind === 'service' || v.kind === 'event') &&
     typeof v.id === 'string' &&
     v.id.length > 0 &&
     typeof v.savedAt === 'number'
@@ -66,11 +66,13 @@ export function serializeFavorites(items: FavoriteItem[]): string {
  */
 export function pruneFavorites(
   items: FavoriteItem[],
-  known: { places: Set<string>; services: Set<string> },
+  known: { places: Set<string>; services: Set<string>; events?: Set<string> },
 ): FavoriteItem[] {
-  return items.filter((item) =>
-    item.kind === 'place' ? known.places.has(item.id) : known.services.has(item.id),
-  );
+  return items.filter((item) => {
+    if (item.kind === 'place') return known.places.has(item.id);
+    if (item.kind === 'service') return known.services.has(item.id);
+    return known.events ? known.events.has(item.id) : true;
+  });
 }
 
 function storage(): Storage | null {

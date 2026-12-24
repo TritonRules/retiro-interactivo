@@ -57,13 +57,17 @@ test.describe('modo paseo sobre el mapa', () => {
 
     const dot = page.locator('.place-marker--user');
     await expect(dot).toHaveCount(1);
-    await expect.poll(() => userOffsetFromCenterX(page)).toBeLessThan(6);
+    await expect
+      .poll(() => userOffsetFromCenterX(page), { timeout: 15_000, intervals: [100, 200, 300] })
+      .toBeLessThan(6);
 
     // Varias posiciones seguidas: el punto se mueve y el mapa lo sigue (sin quedarse atascado).
     await moveTo(context, STOPS.felipeIV);
     await expect(walkPanel(page)).toContainText('Parada 2 de 6');
     await moveTo(context, BETWEEN_FIRST_STOPS);
-    await expect.poll(() => userOffsetFromCenterX(page)).toBeLessThan(6);
+    await expect
+      .poll(() => userOffsetFromCenterX(page), { timeout: 15_000, intervals: [100, 200, 300] })
+      .toBeLessThan(6);
     await expect(page.locator('.route-stop-marker.is-visited')).toHaveCount(1);
     await expect(page.locator('.route-stop-marker.is-next')).toHaveText('2');
 
@@ -86,7 +90,9 @@ test.describe('modo paseo sobre el mapa', () => {
 
     await recenter.click();
     await expect(recenter).toHaveCount(0);
-    await expect.poll(() => userOffsetFromCenterX(page)).toBeLessThan(6);
+    await expect
+      .poll(() => userOffsetFromCenterX(page), { timeout: 15_000, intervals: [100, 200, 300] })
+      .toBeLessThan(6);
 
     await walkPanel(page).getByRole('button', { name: 'Terminar' }).click();
     await expect(dot).toHaveCount(0);

@@ -1,15 +1,19 @@
+import { lazy, Suspense } from 'react';
 import type { Place } from '../../types/place';
 import { formatArtworkCredit } from '../../utils/artwork';
 import { FavoriteButton } from '../visit/FavoriteButton';
+import { ShareButton } from '../share/ShareButton';
 import { getCategoryLabel } from '../../utils/categories';
-import { VideoBlock } from '../media/VideoBlock';
+import { useSheetDialog } from '../../utils/useSheetDialog';
+
+const VideoBlock = lazy(() => import('../media/VideoBlock'));
 
 interface Props {
   place: Place;
   placeHref: string;
+  shareUrl?: string;
   onClose: () => void;
   variant: 'mobile' | 'desktop';
-  /** «Mi visita»: si está guardado y cómo alternarlo (sin ellos no se muestra el botón). */
   saved?: boolean;
   onToggleSave?: () => void;
 }
@@ -17,18 +21,22 @@ interface Props {
 export function PlaceSheet({
   place,
   placeHref,
+  shareUrl,
   onClose,
   variant,
   saved = false,
   onToggleSave,
 }: Props) {
   const credit = formatArtworkCredit(place);
+  const dialogRef = useSheetDialog(onClose);
   return (
     <aside
+      ref={dialogRef}
       className={`ficha ficha--${variant}`}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-titulo"
+      tabIndex={-1}
     >
       <div className="ficha__header">
         <div>
@@ -66,15 +74,20 @@ export function PlaceSheet({
           <li key={tag}>{tag}</li>
         ))}
       </ul>
+      {place.videos?.length ? (
+        <Suspense fallback={null}>
+          <VideoBlock videos={place.videos} />
+        </Suspense>
+      ) : null}
       <div className="ficha__actions">
         <a className="btn btn--primary" href={placeHref}>
           Ver lugar
         </a>
+        <ShareButton title={place.name} url={shareUrl} />
         <button type="button" className="btn btn--secondary" onClick={onClose}>
           Cerrar
         </button>
       </div>
-      <VideoBlock videos={place.videos} />
     </aside>
   );
 }

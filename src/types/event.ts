@@ -48,6 +48,7 @@ export interface MapEventPoint {
   sourceUrl: string;
   category: string;
   allDay?: boolean;
+  shortDescription?: string;
 }
 
 export interface ParkEvent {

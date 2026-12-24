@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { zoomTimes } from './map-helpers';
 
 // Chromium headless no expone WebGL2 por defecto: SwiftShader por software basta.
 test.use({
@@ -23,13 +24,6 @@ test.beforeEach(async ({ page }) => {
     }),
   );
 });
-
-async function zoomTimes(page: Page, name: 'Acercar mapa' | 'Alejar mapa', times: number) {
-  for (let i = 0; i < times; i += 1) {
-    await page.getByRole('button', { name }).click();
-    await page.waitForTimeout(350);
-  }
-}
 
 const shown = (page: Page, subtype: string) =>
   page.locator(`.place-marker--service[data-service-subtype="${subtype}"]:not(.is-hidden)`);

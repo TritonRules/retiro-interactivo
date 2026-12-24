@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import { madridDayKey, nextMadridMidnight } from './madridTime';
 
 export function useParkClock(nowMs?: number): number {
-  const [value, setValue] = useState(() => nowMs ?? Date.now());
+  // 0 en el primer render (SSR y hidratación): evita el desfase entre la fecha
+  // del build y la del navegador, que disparaba React #418.
+  const [value, setValue] = useState(() => nowMs ?? 0);
 
   useEffect(() => {
     if (nowMs != null) {
@@ -22,6 +24,7 @@ export function useParkClock(nowMs?: number): number {
     const onVisible = () => {
       if (document.visibilityState === 'visible') tick();
     };
+    tick();
     document.addEventListener('visibilitychange', onVisible);
     window.addEventListener('focus', tick);
     arm();

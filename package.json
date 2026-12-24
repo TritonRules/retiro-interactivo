@@ -9,7 +9,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run validate:data && astro build",
+    "build": "npm run validate:data && node scripts/sync-public-data.mjs && astro build",
+    "sync:data": "node scripts/sync-public-data.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check && tsc --noEmit && vitest run",
@@ -30,14 +31,14 @@
     "events:guard": "node scripts/events-refresh-guard.mjs"
   },
   "dependencies": {
-    "@astrojs/react": "^6.0.2",
+    "@astrojs/react": "^7.1.11",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
-    "astro": "^7.1.6",
-    "maplibre-gl": "^6.1.0",
+    "astro": "^7.5.3",
+    "maplibre-gl": "^6.23.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",

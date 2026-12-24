@@ -76,7 +76,11 @@ export function buildDayPlan(events: ParkEvent[], dayKey: string, nowMs: number)
     for (const session of sessionsOnMadridDay(event, dayKey)) {
       if (session.cancelled) continue;
       const span = session.endMs - session.startMs;
-      const isAllDay = precision !== 'exact' || (session.endKnown && span >= LONG_SESSION_MS);
+      // Una hora de inicio real (p. ej. 12:30–23:59) no es «todo el día», aunque dure más de 6 h.
+      const isAllDay =
+        precision === 'allDay' ||
+        precision !== 'exact' ||
+        (Boolean(event.allDay) && span >= LONG_SESSION_MS);
       const item: TimelineItem = {
         key: `${event.id}@${session.startMs}`,
         eventId: event.id,

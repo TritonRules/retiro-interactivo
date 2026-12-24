@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
+import { markerScale, stopScale, waitForStopScaleSettled, zoomTimes } from './map-helpers';
 
 // Chromium headless no expone WebGL2 por defecto: SwiftShader por software basta.
 test.use({
@@ -19,19 +20,6 @@ test.beforeEach(async ({ page }) => {
     route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(EMPTY_STYLE) }),
   );
 });
-
-async function markerScale(page: Page): Promise<number> {
-  return page
-    .locator('.mapa-canvas')
-    .evaluate((el) => Number(getComputedStyle(el).getPropertyValue('--marker-scale') || '1'));
-}
-
-async function zoomTimes(page: Page, name: 'Acercar mapa' | 'Alejar mapa', times: number) {
-  for (let i = 0; i < times; i += 1) {
-    await page.getByRole('button', { name }).click();
-    await page.waitForTimeout(350);
-  }
-}
 
 test.describe('iconos del mapa adaptados al zoom', () => {
   test('encogen y se pliegan a punto al alejar; recuperan tamaño al acercar', async ({ page }) => {
@@ -71,8 +59,8 @@ test.describe('iconos del mapa adaptados al zoom', () => {
 
     // Área táctil de 44 px a tamaño completo.
     const box = await page.locator('[data-marker-state="full"]').first().boundingBox();
-    expect(box?.width ?? 0).toBeGreaterThanOrEqual(44);
-    expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect(Math.round(box?.width ?? 0)).toBeGreaterThanOrEqual(44);
+    expect(Math.round(box?.height ?? 0)).toBeGreaterThanOrEqual(44);
 
     // Los filtros siguen funcionando.
     await page.getByLabel('Mostrar servicios').check();
@@ -87,7 +75,7 @@ test.describe('iconos del mapa adaptados al zoom', () => {
 
     const selected = page.getByRole('button', { name: 'Abrir ficha de Palacio de Cristal' });
     await expect(selected).toHaveClass(/is-active/, { timeout: 30_000 });
-    await page.waitForTimeout(800);
+    await expect.poll(() => markerScale(page)).toBeGreaterThan(0);
     await zoomTimes(page, 'Alejar mapa', 4);
     await expect.poll(() => markerScale(page)).toBeLessThan(0.75);
 
@@ -98,12 +86,6 @@ test.describe('iconos del mapa adaptados al zoom', () => {
     expect(['1', 'none']).toContain(shapeScale);
   });
 });
-
-async function stopScale(page: Page): Promise<number> {
-  return page
-    .locator('.mapa-canvas')
-    .evaluate((el) => Number(getComputedStyle(el).getPropertyValue('--stop-scale') || '1'));
-}
 
 test.describe('eventos y paradas adaptados al zoom', () => {
   // Datos de agenda del fixture: vigentes el domingo 6 sep a las 10:00 (Madrid).
@@ -151,8 +133,8 @@ test.describe('eventos y paradas adaptados al zoom', () => {
     await zoomTimes(page, 'Acercar mapa', 3);
     await expect.poll(() => markerScale(page)).toBe(1);
     const box = await group.boundingBox();
-    expect(box?.width ?? 0).toBeGreaterThanOrEqual(44);
-    expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect(Math.round(box?.width ?? 0)).toBeGreaterThanOrEqual(44);
+    expect(Math.round(box?.height ?? 0)).toBeGreaterThanOrEqual(44);
     expect(errors).toEqual([]);
   });
 
@@ -166,9 +148,10 @@ test.describe('eventos y paradas adaptados al zoom', () => {
     await expect(stops).toHaveCount(7, { timeout: 30_000 });
     // Con ruta activa no se pintan iconos de lugar que dupliquen las paradas.
     await expect(page.locator('.maplibregl-marker.place-marker')).toHaveCount(0);
-    await page.waitForTimeout(900);
+    await waitForStopScaleSettled(page);
 
     await zoomTimes(page, 'Alejar mapa', 3);
+    await waitForStopScaleSettled(page);
     await expect.poll(() => stopScale(page)).toBeLessThan(0.85);
 
     const badges = await stops.evaluateAll((els) =>

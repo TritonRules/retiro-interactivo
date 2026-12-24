@@ -3,6 +3,11 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "id": "retiro-imprescindible",
+        "slug": "retiro-imprescindible",
+        "name": "El Retiro imprescindible"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -223,17 +228,15 @@
             40.410886
           ]
         ]
-      },
-      "properties": {
-        "id": "retiro-imprescindible",
-        "slug": "retiro-imprescindible",
-        "name": "El Retiro imprescindible",
-        "estimatedDurationMinutes": 90,
-        "approximateDistanceMeters": 2070
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "id": "retiro-en-una-hora",
+        "slug": "retiro-en-una-hora",
+        "name": "El Retiro en una hora"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -382,17 +385,15 @@
             40.413621
           ]
         ]
-      },
-      "properties": {
-        "id": "retiro-en-una-hora",
-        "slug": "retiro-en-una-hora",
-        "name": "El Retiro en una hora",
-        "estimatedDurationMinutes": 60,
-        "approximateDistanceMeters": 1450
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "id": "retiro-con-ninos",
+        "slug": "retiro-con-ninos",
+        "name": "El Retiro con niños"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -625,17 +626,15 @@
             40.417281
           ]
         ]
-      },
-      "properties": {
-        "id": "retiro-con-ninos",
-        "slug": "retiro-con-ninos",
-        "name": "El Retiro con niños",
-        "estimatedDurationMinutes": 75,
-        "approximateDistanceMeters": 2570
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "id": "ruta-fotografica",
+        "slug": "ruta-fotografica",
+        "name": "Ruta fotográfica"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -872,17 +871,15 @@
             40.410701
           ]
         ]
-      },
-      "properties": {
-        "id": "ruta-fotografica",
-        "slug": "ruta-fotografica",
-        "name": "Ruta fotográfica",
-        "estimatedDurationMinutes": 100,
-        "approximateDistanceMeters": 2330
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "id": "caminar-o-correr",
+        "slug": "caminar-o-correr",
+        "name": "Caminar o correr por El Retiro"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -1183,17 +1180,15 @@
             40.416649
           ]
         ]
-      },
-      "properties": {
-        "id": "caminar-o-correr",
-        "slug": "caminar-o-correr",
-        "name": "Caminar o correr por El Retiro",
-        "estimatedDurationMinutes": 50,
-        "approximateDistanceMeters": 4170
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "id": "ruta-estatuas",
+        "slug": "ruta-estatuas",
+        "name": "Ruta de las estatuas"
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -1478,13 +1473,6 @@
             40.410886
           ]
         ]
-      },
-      "properties": {
-        "id": "ruta-estatuas",
-        "slug": "ruta-estatuas",
-        "name": "Ruta de las estatuas",
-        "estimatedDurationMinutes": 100,
-        "approximateDistanceMeters": 3080
       }
     }
   ]

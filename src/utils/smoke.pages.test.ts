@@ -16,6 +16,18 @@ describe('smoke source pages', () => {
     expect(existsSync(join(process.cwd(), 'src/pages/lugares/[slug].astro'))).toBe(true);
   });
 
+  it('incluye página 404, robots.txt y noindex en el layout', () => {
+    expect(existsSync(join(process.cwd(), 'src/pages/404.astro'))).toBe(true);
+    expect(existsSync(join(process.cwd(), 'public/robots.txt'))).toBe(true);
+    expect(readFileSync(join(process.cwd(), 'public/robots.txt'), 'utf8')).toBe(
+      'User-agent: *\nDisallow: /\n',
+    );
+    const layout = readFileSync(join(process.cwd(), 'src/layouts/BaseLayout.astro'), 'utf8');
+    expect(layout).toContain('<meta name="robots" content="noindex, nofollow" />');
+    expect(existsSync(join(process.cwd(), 'public/sitemap.xml'))).toBe(false);
+    expect(existsSync(join(process.cwd(), 'src/pages/sitemap.xml.ts'))).toBe(false);
+  });
+
   it('incluye rutas y agenda', () => {
     expect(existsSync(join(process.cwd(), 'src/pages/rutas/index.astro'))).toBe(true);
     expect(existsSync(join(process.cwd(), 'src/pages/rutas/[slug].astro'))).toBe(true);

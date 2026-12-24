@@ -84,6 +84,20 @@ describe('buildDayPlan', () => {
     expect(plan.timed.map((i) => i.groupLanes)).toEqual([2, 2, 1]);
   });
 
+  it('una sesión con hora de inicio real no pasa a todo el día aunque dure hasta las 23:59', () => {
+    const largo = ev({
+      id: 'tarde-larga',
+      startAt: '2026-09-06T12:30:00+02:00',
+      endAt: '2026-09-06T23:59:00+02:00',
+      schedule: { timePrecision: 'exact', sessionTimes: ['12:30'] },
+    });
+    const plan = buildDayPlan([largo], '2026-09-06', MIDDAY);
+    expect(plan.allDay).toEqual([]);
+    expect(plan.timed.map((item) => item.eventId)).toEqual(['tarde-larga']);
+    expect(plan.timed[0]!.allDay).toBe(false);
+    expect(plan.timed[0]!.startMs).toBe(Date.parse('2026-09-06T12:30:00+02:00'));
+  });
+
   it('no incluye cancelados ni eventos de otro día', () => {
     const plan = buildDayPlan(events, '2026-09-06', MIDDAY);
     const ids = [...plan.timed, ...plan.allDay].map((i) => i.eventId);

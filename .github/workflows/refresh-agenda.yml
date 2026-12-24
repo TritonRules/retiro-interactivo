@@ -27,6 +27,7 @@ jobs:
     permissions:
       contents: write # commit + push de los datos a beta
       actions: write # lanzar deploy-pages.yml por workflow_dispatch
+      issues: write # alerta si la actualización falla
     env:
       AGENDA_FILES: >-
         src/data/events.json
@@ -34,7 +35,6 @@ jobs:
         public/data/events.json
         public/data/events.geojson
         public/data/events-publication.json
-        public/data/event-build-report.json
         reports/event-build-report.json
     steps:
       - name: Checkout beta
@@ -125,3 +125,26 @@ jobs:
           name: agenda-report
           path: reports/event-build-report.json
           retention-days: 14
+
+      - name: Alertar si falla la actualización
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title='Agenda: falló la actualización automática'
+          body=$(cat <<EOF
+          El workflow **Refresh agenda** ha fallado.
+
+          - Ejecución: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
+          - Fecha: $(TZ=Europe/Madrid date '+%Y-%m-%d %H:%M %Z')
+
+          La agenda publicada no se ha sustituido. Revisa el registro del workflow y \`reports/event-build-report.json\`.
+          EOF
+          )
+          existing=$(gh issue list --label 'agenda-refresh-failed' --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh label create 'agenda-refresh-failed' --color B60205 --description 'Fallo en la actualización automática de la agenda' 2>/dev/null || true
+            gh issue create --title "$title" --label 'agenda-refresh-failed' --body "$body"
+          fi

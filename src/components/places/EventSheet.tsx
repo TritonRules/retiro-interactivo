@@ -5,17 +5,24 @@ import { eventWhenLabel } from '../../utils/eventPresentation';
 import { formatMadridDateTime } from '../../utils/datetime';
 import { useParkClock } from '../../utils/useParkClock';
 import type { ParkEvent } from '../../types/event';
+import { FavoriteButton } from '../visit/FavoriteButton';
+import { ShareButton } from '../share/ShareButton';
+import { useSheetDialog } from '../../utils/useSheetDialog';
+import { getEventCategoryLabel } from '../../utils/categoryLabels';
 
 interface Props {
   event: MapEventPoint;
   eventHref: string;
+  shareUrl?: string;
   onClose: () => void;
   variant: 'mobile' | 'desktop';
+  saved?: boolean;
+  onToggleSave?: () => void;
 }
 
 function asEvent(event: MapEventPoint): ParkEvent {
   return {
-    shortDescription: event.title,
+    shortDescription: event.shortDescription || event.title,
     sourceName: 'Agenda',
     sourceTier: 'A',
     confidence: 1,
@@ -23,8 +30,17 @@ function asEvent(event: MapEventPoint): ParkEvent {
   };
 }
 
-export function EventSheet({ event, eventHref, onClose, variant }: Props) {
+export function EventSheet({
+  event,
+  eventHref,
+  shareUrl,
+  onClose,
+  variant,
+  saved = false,
+  onToggleSave,
+}: Props) {
   const now = useParkClock();
+  const dialogRef = useSheetDialog(onClose);
   const full = asEvent(event);
   const expired = isExpiredAt(full, now) || event.status === 'expired';
   const cancelled = event.status === 'cancelled';
@@ -33,16 +49,23 @@ export function EventSheet({ event, eventHref, onClose, variant }: Props) {
   const precision = eventTimePrecision(full);
   const notPlan =
     cancelled || expired || band === 'stale' || band === 'unknown' || event.status !== 'published';
+  const description =
+    event.shortDescription && event.shortDescription.trim() !== event.title.trim()
+      ? event.shortDescription
+      : null;
 
   return (
     <aside
+      ref={dialogRef}
       className={`ficha ficha--${variant}`}
       role="dialog"
       aria-modal="false"
       aria-labelledby="ficha-evento-titulo"
+      tabIndex={-1}
     >
       <div className="ficha__header">
         <div>
+          <span className="badge">{getEventCategoryLabel(event.category)}</span>
           <h2 id="ficha-evento-titulo" className="ficha__title">
             {event.title}
           </h2>
@@ -56,6 +79,9 @@ export function EventSheet({ event, eventHref, onClose, variant }: Props) {
           ×
         </button>
       </div>
+      {onToggleSave ? (
+        <FavoriteButton saved={saved} onToggle={onToggleSave} name={event.title} />
+      ) : null}
       {cancelled ? <p className="ficha__desc">Esta actividad está cancelada.</p> : null}
       {expired ? (
         <p className="ficha__desc">Esta actividad ya no forma parte de la programación vigente.</p>
@@ -64,12 +90,13 @@ export function EventSheet({ event, eventHref, onClose, variant }: Props) {
         <p className="ficha__desc">{freshnessCopy(band, event.lastCheckedAt)}</p>
       ) : null}
       <p className="ficha__desc">
-        {notPlan && !next
+        {now === 0 || (notPlan && !next)
           ? precision === 'exact'
             ? formatMadridDateTime(event.startAt, { dateStyle: 'medium', timeStyle: 'short' })
             : formatMadridDateTime(event.startAt, { dateStyle: 'medium' })
           : eventWhenLabel(full, next)}
       </p>
+      {description ? <p className="ficha__desc">{description}</p> : null}
       <p className="ficha__desc">{event.venue}</p>
       <p className="ficha__desc">
         <a href={event.sourceUrl} rel="noopener noreferrer" target="_blank">
@@ -80,6 +107,7 @@ export function EventSheet({ event, eventHref, onClose, variant }: Props) {
         <a className="btn btn--primary" href={eventHref}>
           Ver ficha
         </a>
+        <ShareButton title={event.title} url={shareUrl} />
         <button type="button" className="btn btn--secondary" onClick={onClose}>
           Cerrar
         </button>

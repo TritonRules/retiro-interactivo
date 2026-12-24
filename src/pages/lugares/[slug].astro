@@ -2,9 +2,12 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PlaceMiniMap from '../../components/map/PlaceMiniMap';
 import VideoBlock from '../../components/media/VideoBlock';
+import SaveTargetButton from '../../components/visit/SaveTargetButton';
+import ShareButton from '../../components/share/ShareButton';
 import { places, getPlaceBySlug } from '../../utils/places';
 import { getCategoryLabel } from '../../utils/categories';
 import { formatArtworkCredit } from '../../utils/artwork';
+import { formatCoordinates, formatPublicDate, publicSourceName } from '../../utils/publicText';
 
 export function getStaticPaths() {
   return places.map((place) => ({
@@ -93,7 +96,7 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
 
       <div class="place-layout__source">
         <p>
-          Fuente de verificación: <strong>{place.sourceName}</strong>
+          Fuente de verificación: <strong>{publicSourceName(place.sourceName)}</strong>
           {' · '}
           <a href={place.sourceUrl} target="_blank" rel="noopener noreferrer">
             Abrir fuente
@@ -115,7 +118,7 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
             </>
           ) : null
         }
-        <p>Última verificación: {place.lastVerifiedAt}</p>
+        <p>Última verificación: {formatPublicDate(place.lastVerifiedAt)}</p>
         <p>
           La información puede cambiar. Contrasta siempre con la fuente enlazada antes de
           planificar tu visita.
@@ -123,6 +126,8 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
       </div>
 
       <div class="place-layout__actions">
+        <SaveTargetButton client:load kind="place" id={place.id} name={place.name} />
+        <ShareButton client:load title={place.name} />
         <a class="btn btn--primary" href={mapHref}>Ver en el mapa</a>
         <a class="btn btn--secondary" href={import.meta.env.BASE_URL}>Volver al mapa</a>
       </div>
@@ -132,8 +137,7 @@ const hasArtwork = place.category === 'escultura' || formatArtworkCredit(place) 
       <h2 style="margin-top:0">Ubicación</h2>
       <PlaceMiniMap client:only="react" place={place} />
       <p style="margin-top:1rem;color:var(--color-ink-muted);font-size:0.9rem">
-        Coordenadas: {place.coordinates[1].toFixed(6)}, {place.coordinates[0].toFixed(6)}
-        (lat, lon)
+        Coordenadas: {formatCoordinates(place.coordinates)}
       </p>
     </aside>
   </article>

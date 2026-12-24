@@ -26,6 +26,7 @@ function resolvePath(urlPath) {
   let pathname = decodeURIComponent(urlPath.split('?')[0]);
   if (pathname === base || pathname === `${base}/`) pathname = '/';
   else if (pathname.startsWith(`${base}/`)) pathname = pathname.slice(base.length);
+  if (pathname === '/404' || pathname === '/404/') pathname = '/404.html';
   if (pathname.includes('\0') || pathname.includes('..')) return null;
   let file = join(root, pathname.replace(/^\//, ''));
   file = normalize(file);
@@ -37,6 +38,12 @@ function resolvePath(urlPath) {
 const server = createServer((req, res) => {
   const file = resolvePath(req.url || '/');
   if (!file || !existsSync(file) || statSync(file).isDirectory()) {
+    const notFound = join(root, '404.html');
+    if (existsSync(notFound)) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+      res.end(readFileSync(notFound));
+      return;
+    }
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('404');
     return;
