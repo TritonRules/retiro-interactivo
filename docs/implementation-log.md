@@ -96,3 +96,11 @@
 - Agenda sin datos vigentes: mensaje claro «Agenda pendiente de actualización…» con la fecha de la última consulta, en lugar de «Ningún resultado con estos filtros» sin filtros aplicados.
 - Rendimiento: con datos frescos (59 eventos vigentes, varios recurrentes) el mapa bloqueaba el hilo principal ~7 s al cargar (Chromium) porque `madridTime.shared.mjs` creaba un `Intl.DateTimeFormat` nuevo en cada llamada y la expansión de sesiones las hace miles de veces (el smoke E2E de Firefox superaba el límite de 60 s). Ahora los formateadores se reutilizan: ~0,5 s. Con los datos caducados del 6 sep no se notaba porque no había eventos vigentes que ordenar.
 - Documentación en `docs/event-pipeline.md` («Actualización automática») y README.
+
+## 2026-12-24 — Fase 2 · Oleada 3
+
+- Rama `cursor/fase-2-oleada-3-5b35` desde `beta`.
+- Bottom sheet móvil: «♡ Guardar» y la fila de acciones quedan en un pie fijo, sin solape a media altura en `390×844`. El pin seleccionado sigue visible encima del drawer.
+- PWA: `@vite-pwa/astro@2.0.5` (export nombrado `AstroPWAIntegration`, opción `generateSW`). Precaché inicial: 73 entradas / ~3,4 MB, sin `/lugares/*`.
+- `npm audit --legacy-peer-deps`: 10 avisos → 0, con overrides de `css-what` y `domutils`.
+- Buscador: placeholder más corto para que quepa en 390 px. Contraste de «Guardar» subido a tinta.

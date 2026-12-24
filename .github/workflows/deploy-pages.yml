@@ -30,7 +30,7 @@ jobs:
           cache: npm
 
       - name: Install
-        # @vite-pwa/astro peers Astro ≤5; project uses Astro 7 — see docs/legacy-peer-deps.md
+        # CI conserva --legacy-peer-deps; ver docs/legacy-peer-deps.md
         run: npm ci --legacy-peer-deps
 
       - name: Validate data

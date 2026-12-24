@@ -26,7 +26,7 @@ MapLibre se importaba de forma estática desde `MapExplorer` y `PlaceMiniMap`.
 - `import('maplibre-gl')` + CSS solo al montar el mapa.
 - Tipos de MapLibre importados con `import type` (no entran en el bundle).
 - GeoJSON de lugares/servicios también en `public/data/` para consumo externo / caché PWA.
-- No se eliminó el aviso Vite >500 KB: el propio MapLibre supera ese umbral; el objetivo era **aislamiento**, no milagros de tamaño.
+- No se eliminó el aviso Vite >500 KB: el propio MapLibre (`maplibre-gl.*.js`, ~1 MB) supera ese umbral; el objetivo era **aislamiento**, no milagros de tamaño. En Astro 7 / Rolldown el aviso sugiere `build.rolldownOptions.output.codeSplitting`; partir MapLibre no es un cambio limpio ni seguro.
 - No se sustituyen MapLibre ni OpenFreeMap.
 - Teselas: `NetworkOnly` en el service worker (sin precaché masiva).
 

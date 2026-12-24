@@ -68,52 +68,59 @@ export function PlaceSheet({
           ×
         </button>
       </div>
-      {onToggleSave ? (
+      {variant === 'desktop' && onToggleSave ? (
         <FavoriteButton saved={saved} onToggle={onToggleSave} name={place.name} />
       ) : null}
-      <p className="ficha__desc">{place.shortDescription}</p>
-      {place.recommendedDurationMinutes ? (
-        <p className="ficha__fact">
-          <strong>Duración:</strong> {formatDuration(place.recommendedDurationMinutes)}
-        </p>
-      ) : null}
-      {place.accessibility?.length ? (
-        <p className="ficha__fact">
-          <strong>Accesibilidad:</strong> {place.accessibility.join(' · ')}
-        </p>
-      ) : null}
-      {credit ? (
-        <p className="ficha__credit">
-          <span className="sr-only">Autoría y fecha: </span>
-          {credit}
-        </p>
-      ) : null}
-      <ul className="ficha__tags" aria-label="Etiquetas">
-        {place.tags.map((tag) => (
-          <li key={tag}>{tag}</li>
-        ))}
-      </ul>
-      {place.videos?.length ? (
-        <Suspense fallback={null}>
-          <VideoBlock videos={place.videos} />
-        </Suspense>
-      ) : null}
-      <div className="ficha__actions">
-        <a className="btn btn--primary" href={placeHref}>
-          Ver lugar
-        </a>
-        <a
-          className="btn btn--secondary"
-          href={walkingDirectionsUrl(place.coordinates)}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Cómo llegar
-        </a>
-        <ShareButton title={place.name} url={shareUrl} />
-        <button type="button" className="btn btn--secondary" onClick={onClose}>
-          Cerrar
-        </button>
+      <div className="ficha__body">
+        <p className="ficha__desc">{place.shortDescription}</p>
+        {place.recommendedDurationMinutes ? (
+          <p className="ficha__fact">
+            <strong>Duración:</strong> {formatDuration(place.recommendedDurationMinutes)}
+          </p>
+        ) : null}
+        {place.accessibility?.length ? (
+          <p className="ficha__fact">
+            <strong>Accesibilidad:</strong> {place.accessibility.join(' · ')}
+          </p>
+        ) : null}
+        {credit ? (
+          <p className="ficha__credit">
+            <span className="sr-only">Autoría y fecha: </span>
+            {credit}
+          </p>
+        ) : null}
+        <ul className="ficha__tags" aria-label="Etiquetas">
+          {place.tags.map((tag) => (
+            <li key={tag}>{tag}</li>
+          ))}
+        </ul>
+        {place.videos?.length ? (
+          <Suspense fallback={null}>
+            <VideoBlock videos={place.videos} />
+          </Suspense>
+        ) : null}
+      </div>
+      <div className="ficha__footer">
+        {variant === 'mobile' && onToggleSave ? (
+          <FavoriteButton saved={saved} onToggle={onToggleSave} name={place.name} />
+        ) : null}
+        <div className="ficha__actions">
+          <a className="btn btn--primary" href={placeHref}>
+            Ver lugar
+          </a>
+          <a
+            className="btn btn--secondary"
+            href={walkingDirectionsUrl(place.coordinates)}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Cómo llegar
+          </a>
+          <ShareButton title={place.name} url={shareUrl} />
+          <button type="button" className="btn btn--secondary" onClick={onClose}>
+            Cerrar
+          </button>
+        </div>
       </div>
     </aside>
   );

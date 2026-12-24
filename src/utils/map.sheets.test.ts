@@ -123,8 +123,19 @@ describe('fichas sobre el mapa', () => {
 
     expect(placeMarkup).toContain('class="ficha ficha--desktop"');
     expect(serviceMarkup).toContain('class="ficha ficha--mobile"');
+    expect(placeMarkup).toContain('class="ficha__body"');
+    expect(placeMarkup).toContain('class="ficha__footer"');
+    expect(serviceMarkup).toContain('class="ficha__body"');
+    expect(serviceMarkup).toContain('class="ficha__footer"');
     expect(unstyledClasses(placeMarkup)).toEqual([]);
     expect(unstyledClasses(serviceMarkup)).toEqual([]);
+  });
+
+  it('reserva un pie móvil para Guardar y las acciones, sin sticky que las tape', () => {
+    const css = read('src/styles/map.css');
+    expect(css).toMatch(/\.ficha--mobile\[data-snap='medium'\]\s*\{[^}]*height:\s*min\(58%/);
+    expect(css).toMatch(/\.ficha--mobile \.ficha__footer\s*\{/);
+    expect(css).not.toMatch(/\.ficha--mobile \.ficha__actions\s*\{[^}]*position:\s*sticky/);
   });
 
   it('ficha compacta de servicio OSM: horario, accesibilidad, «Cómo llegar» y atribución', () => {

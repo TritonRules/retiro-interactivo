@@ -719,7 +719,7 @@ body.map-view .main-content {
   border: 1px solid var(--color-border);
   border-radius: 999px;
   background: var(--color-surface);
-  color: var(--color-ink-muted);
+  color: var(--color-ink);
   font: inherit;
   font-weight: 600;
   cursor: pointer;

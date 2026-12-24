@@ -43,7 +43,7 @@ test('buscador y lista sincronizada con el mapa', async ({ page }) => {
     expect(overlap).toBe(false);
   }
 
-  await page.getByPlaceholder('Buscar por nombre, categoría o etiqueta').fill('cristal');
+  await page.getByPlaceholder('Buscar en el parque').fill('cristal');
   await page.getByRole('button', { name: 'Ver lista' }).click();
   const list = page.getByRole('listbox', { name: 'Lista de puntos del parque' });
   await expect(list.getByRole('option', { name: 'Palacio de Cristal Cultura' })).toBeVisible();
@@ -85,4 +85,97 @@ test('bottom sheet de 3 alturas y pin visible', async ({ page }) => {
   if (markerBox && sheetBox) {
     expect(markerBox.y + markerBox.height).toBeLessThanOrEqual(sheetBox.y + 8);
   }
+});
+
+function boxesOverlap(
+  a: { x: number; y: number; width: number; height: number },
+  b: { x: number; y: number; width: number; height: number },
+) {
+  return a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
+}
+
+test('Guardar y acciones no se solapan en altura media 390×844', async ({ page }) => {
+  await page.goto('?lugar=palacio-de-cristal', { waitUntil: 'domcontentloaded' });
+  const sheet = page.getByRole('dialog');
+  await expect(sheet).toBeVisible({ timeout: 30_000 });
+  await expect(sheet).toHaveAttribute('data-snap', 'medium');
+
+  const save = sheet.getByRole('button', { name: /^Guardar .* en Mi visita$/ });
+  const actions = sheet.locator('.ficha__actions');
+  await expect(save).toBeVisible();
+  await expect(actions.getByRole('link', { name: 'Ver lugar' })).toBeVisible();
+  await expect(actions.getByRole('link', { name: 'Cómo llegar' })).toBeVisible();
+  await expect(actions.getByRole('button', { name: 'Compartir' })).toBeVisible();
+  await expect(actions.getByRole('button', { name: 'Cerrar' })).toBeVisible();
+
+  const geometry = await page.evaluate(() => {
+    const sheetEl = document.querySelector<HTMLElement>('.ficha--mobile');
+    const saveEl = document.querySelector<HTMLElement>('.fav-btn');
+    const actionEls = [
+      ...document.querySelectorAll<HTMLElement>('.ficha__actions a, .ficha__actions button'),
+    ];
+    if (!sheetEl || !saveEl || actionEls.length === 0) return null;
+    const box = (el: HTMLElement) => {
+      const rect = el.getBoundingClientRect();
+      return { x: rect.x, y: rect.y, width: rect.width, height: rect.height };
+    };
+    return {
+      viewport: { width: window.innerWidth, height: window.innerHeight },
+      sheet: box(sheetEl),
+      save: box(saveEl),
+      actions: actionEls.map((el) => ({ name: el.textContent?.trim() ?? '', ...box(el) })),
+    };
+  });
+
+  expect(geometry).toBeTruthy();
+  if (!geometry) return;
+
+  const inside = (
+    inner: { x: number; y: number; width: number; height: number },
+    outer: { x: number; y: number; width: number; height: number },
+  ) =>
+    inner.x >= outer.x - 0.5 &&
+    inner.y >= outer.y - 0.5 &&
+    inner.x + inner.width <= outer.x + outer.width + 0.5 &&
+    inner.y + inner.height <= outer.y + outer.height + 0.5;
+
+  const viewportBox = {
+    x: 0,
+    y: 0,
+    width: geometry.viewport.width,
+    height: geometry.viewport.height,
+  };
+
+  expect(geometry.save.height).toBeGreaterThanOrEqual(44);
+  expect(geometry.save.width).toBeGreaterThanOrEqual(44);
+  expect(inside(geometry.save, geometry.sheet)).toBe(true);
+  expect(inside(geometry.save, viewportBox)).toBe(true);
+
+  for (const action of geometry.actions) {
+    expect(action.height, action.name).toBeGreaterThanOrEqual(44);
+    expect(action.width, action.name).toBeGreaterThanOrEqual(44);
+    expect(inside(action, geometry.sheet), action.name).toBe(true);
+    expect(inside(action, viewportBox), action.name).toBe(true);
+    expect(boxesOverlap(geometry.save, action), `Guardar solapa con ${action.name}`).toBe(false);
+  }
+
+  const saveBox = await save.boundingBox();
+  expect(saveBox).toBeTruthy();
+  if (saveBox) {
+    for (const action of geometry.actions) {
+      expect(boxesOverlap(saveBox, action), `Guardar solapa con ${action.name}`).toBe(false);
+    }
+  }
+
+  const marker = page.getByRole('button', { name: /Palacio de Cristal/ }).first();
+  await expect(marker).toBeVisible();
+  const markerBox = await marker.boundingBox();
+  const sheetBox = await sheet.boundingBox();
+  expect(markerBox && sheetBox).toBeTruthy();
+  if (markerBox && sheetBox) {
+    expect(markerBox.y + markerBox.height).toBeLessThanOrEqual(sheetBox.y + 8);
+  }
+
+  await save.click();
+  await expect(sheet.getByRole('button', { name: /^Quitar .* de Mi visita$/ })).toBeVisible();
 });
