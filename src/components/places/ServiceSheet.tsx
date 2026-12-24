@@ -181,104 +181,111 @@ export function ServiceSheet({
           ×
         </button>
       </div>
-      {onToggleSave ? (
+      {variant === 'desktop' && onToggleSave ? (
         <FavoriteButton saved={saved} onToggle={onToggleSave} name={service.name} />
       ) : null}
-      {status ? (
-        <p className="ficha__alert" role="status">
-          <strong>Cerrado temporalmente</strong> ({STATUS_SOURCE[status.sourceType]},{' '}
-          {formatDateEs(status.checkedAt)})
-          {status.note ? <span className="ficha__block">{status.note}</span> : null}
-        </p>
-      ) : null}
-      {fromOsm ? (
-        service.near ? (
-          <p className="ficha__desc">Cerca de {service.near}.</p>
-        ) : null
-      ) : (
-        <p className="ficha__desc">{service.shortDescription}</p>
-      )}
-      <dl className="ficha__facts">
-        <div>
-          <dt>Horario</dt>
-          <dd>
-            {info?.hours ? (
-              <HoursValue hours={info.hours} />
-            ) : hours ? (
-              <>
-                {hours}
-                {fromOsm || !service.availabilityNote ? (
-                  <span className="ficha__muted"> (según OpenStreetMap)</span>
-                ) : null}
-              </>
-            ) : (
-              (service.availabilityNote ?? 'Sin horario publicado; confirmar in situ.')
-            )}
-          </dd>
-        </div>
-        {info?.phone ? (
+      <div className="ficha__body">
+        {status ? (
+          <p className="ficha__alert" role="status">
+            <strong>Cerrado temporalmente</strong> ({STATUS_SOURCE[status.sourceType]},{' '}
+            {formatDateEs(status.checkedAt)})
+            {status.note ? <span className="ficha__block">{status.note}</span> : null}
+          </p>
+        ) : null}
+        {fromOsm ? (
+          service.near ? (
+            <p className="ficha__desc">Cerca de {service.near}.</p>
+          ) : null
+        ) : (
+          <p className="ficha__desc">{service.shortDescription}</p>
+        )}
+        <dl className="ficha__facts">
           <div>
-            <dt>Teléfono</dt>
+            <dt>Horario</dt>
             <dd>
-              <a href={`tel:${info.phone.tel}`} aria-label={`Llamar al ${info.phone.display}`}>
-                {info.phone.display}
-              </a>
-              {info.phone.sourceType === 'google' ? (
-                <span className="ficha__muted"> (según Google)</span>
-              ) : null}
+              {info?.hours ? (
+                <HoursValue hours={info.hours} />
+              ) : hours ? (
+                <>
+                  {hours}
+                  {fromOsm || !service.availabilityNote ? (
+                    <span className="ficha__muted"> (según OpenStreetMap)</span>
+                  ) : null}
+                </>
+              ) : (
+                (service.availabilityNote ?? 'Sin horario publicado; confirmar in situ.')
+              )}
             </dd>
           </div>
+          {info?.phone ? (
+            <div>
+              <dt>Teléfono</dt>
+              <dd>
+                <a href={`tel:${info.phone.tel}`} aria-label={`Llamar al ${info.phone.display}`}>
+                  {info.phone.display}
+                </a>
+                {info.phone.sourceType === 'google' ? (
+                  <span className="ficha__muted"> (según Google)</span>
+                ) : null}
+              </dd>
+            </div>
+          ) : null}
+        </dl>
+        {info?.prices ? <PriceBlock prices={info.prices} today={today} /> : null}
+        {facts.length ? (
+          <ul className="ficha__tags" aria-label="Accesibilidad y condiciones">
+            {facts.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         ) : null}
-      </dl>
-      {info?.prices ? <PriceBlock prices={info.prices} today={today} /> : null}
-      {facts.length ? (
-        <ul className="ficha__tags" aria-label="Accesibilidad y condiciones">
-          {facts.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      ) : null}
-      <div className="ficha__actions">
-        <a
-          className="btn btn--primary"
-          href={walkingDirectionsUrl(service.coordinates)}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Cómo llegar
-        </a>
-        {service.menuUrl ? (
-          <a
-            className="btn btn--secondary"
-            href={service.menuUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Carta
+        <p className="ficha__source">
+          Fuente:{' '}
+          <a href={service.sourceUrl} target="_blank" rel="noopener noreferrer">
+            {fromOsm ? '© colaboradores de OpenStreetMap' : publicSourceName(service.sourceName)}
           </a>
-        ) : null}
-        {service.website ? (
-          <a
-            className="btn btn--secondary"
-            href={service.website}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Web
-          </a>
-        ) : null}
-        <ShareButton title={service.name} url={shareUrl} />
-        <button type="button" className="btn btn--secondary" onClick={onClose}>
-          Cerrar
-        </button>
+          {fromOsm ? ` · datos a ${formatPublicDate(service.lastVerifiedAt)}` : null}
+        </p>
       </div>
-      <p className="ficha__source">
-        Fuente:{' '}
-        <a href={service.sourceUrl} target="_blank" rel="noopener noreferrer">
-          {fromOsm ? '© colaboradores de OpenStreetMap' : publicSourceName(service.sourceName)}
-        </a>
-        {fromOsm ? ` · datos a ${formatPublicDate(service.lastVerifiedAt)}` : null}
-      </p>
+      <div className="ficha__footer">
+        {variant === 'mobile' && onToggleSave ? (
+          <FavoriteButton saved={saved} onToggle={onToggleSave} name={service.name} />
+        ) : null}
+        <div className="ficha__actions">
+          <a
+            className="btn btn--primary"
+            href={walkingDirectionsUrl(service.coordinates)}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Cómo llegar
+          </a>
+          {service.menuUrl ? (
+            <a
+              className="btn btn--secondary"
+              href={service.menuUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Carta
+            </a>
+          ) : null}
+          {service.website ? (
+            <a
+              className="btn btn--secondary"
+              href={service.website}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Web
+            </a>
+          ) : null}
+          <ShareButton title={service.name} url={shareUrl} />
+          <button type="button" className="btn btn--secondary" onClick={onClose}>
+            Cerrar
+          </button>
+        </div>
+      </div>
     </aside>
   );
 }

@@ -58,25 +58,27 @@ export function EventGroupSheet({ events, venue, onSelect, onClose, variant }: P
           ×
         </button>
       </div>
-      <ul className="ficha__list">
-        {events.map((event) => {
-          const full = asEvent(event);
-          return (
-            <li key={event.id}>
-              <button
-                type="button"
-                className="ficha__list-item"
-                onClick={() => onSelect(event.id)}
-              >
-                <span className="ficha__list-title">{event.title}</span>
-                <span className="ficha__list-meta">
-                  {eventWhenLabel(full, nextValidSession(full, now))}
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
+      <div className="ficha__body">
+        <ul className="ficha__list">
+          {events.map((event) => {
+            const full = asEvent(event);
+            return (
+              <li key={event.id}>
+                <button
+                  type="button"
+                  className="ficha__list-item"
+                  onClick={() => onSelect(event.id)}
+                >
+                  <span className="ficha__list-title">{event.title}</span>
+                  <span className="ficha__list-meta">
+                    {eventWhenLabel(full, nextValidSession(full, now))}
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </aside>
   );
 }

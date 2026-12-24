@@ -92,51 +92,58 @@ export function EventSheet({
           ×
         </button>
       </div>
-      {onToggleSave ? (
+      {variant === 'desktop' && onToggleSave ? (
         <FavoriteButton saved={saved} onToggle={onToggleSave} name={event.title} />
       ) : null}
-      {cancelled ? <p className="ficha__desc">Esta actividad está cancelada.</p> : null}
-      {expired ? (
-        <p className="ficha__desc">Esta actividad ya no forma parte de la programación vigente.</p>
-      ) : null}
-      {band === 'stale' || band === 'unknown' ? (
-        <p className="ficha__desc">{freshnessCopy(band, event.lastCheckedAt)}</p>
-      ) : null}
-      <p className="ficha__desc">
-        {now === 0 || (notPlan && !next)
-          ? precision === 'exact'
-            ? formatMadridDateTime(event.startAt, { dateStyle: 'medium', timeStyle: 'short' })
-            : formatMadridDateTime(event.startAt, { dateStyle: 'medium' })
-          : eventWhenLabel(full, next)}
-      </p>
-      {description ? <p className="ficha__desc">{description}</p> : null}
-      {durationMinutes && durationMinutes < 24 * 60 ? (
-        <p className="ficha__fact">
-          <strong>Duración:</strong> {formatDuration(durationMinutes)}
+      <div className="ficha__body">
+        {cancelled ? <p className="ficha__desc">Esta actividad está cancelada.</p> : null}
+        {expired ? (
+          <p className="ficha__desc">Esta actividad ya no forma parte de la programación vigente.</p>
+        ) : null}
+        {band === 'stale' || band === 'unknown' ? (
+          <p className="ficha__desc">{freshnessCopy(band, event.lastCheckedAt)}</p>
+        ) : null}
+        <p className="ficha__desc">
+          {now === 0 || (notPlan && !next)
+            ? precision === 'exact'
+              ? formatMadridDateTime(event.startAt, { dateStyle: 'medium', timeStyle: 'short' })
+              : formatMadridDateTime(event.startAt, { dateStyle: 'medium' })
+            : eventWhenLabel(full, next)}
         </p>
-      ) : null}
-      <p className="ficha__desc">{event.venue}</p>
-      <p className="ficha__desc">
-        <a href={event.sourceUrl} rel="noopener noreferrer" target="_blank">
-          Fuente oficial
-        </a>
-      </p>
-      <div className="ficha__actions">
-        <a className="btn btn--primary" href={eventHref}>
-          Ver ficha
-        </a>
-        <a
-          className="btn btn--secondary"
-          href={walkingDirectionsUrl(event.coordinates)}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Cómo llegar
-        </a>
-        <ShareButton title={event.title} url={shareUrl} />
-        <button type="button" className="btn btn--secondary" onClick={onClose}>
-          Cerrar
-        </button>
+        {description ? <p className="ficha__desc">{description}</p> : null}
+        {durationMinutes && durationMinutes < 24 * 60 ? (
+          <p className="ficha__fact">
+            <strong>Duración:</strong> {formatDuration(durationMinutes)}
+          </p>
+        ) : null}
+        <p className="ficha__desc">{event.venue}</p>
+        <p className="ficha__desc">
+          <a href={event.sourceUrl} rel="noopener noreferrer" target="_blank">
+            Fuente oficial
+          </a>
+        </p>
+      </div>
+      <div className="ficha__footer">
+        {variant === 'mobile' && onToggleSave ? (
+          <FavoriteButton saved={saved} onToggle={onToggleSave} name={event.title} />
+        ) : null}
+        <div className="ficha__actions">
+          <a className="btn btn--primary" href={eventHref}>
+            Ver ficha
+          </a>
+          <a
+            className="btn btn--secondary"
+            href={walkingDirectionsUrl(event.coordinates)}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Cómo llegar
+          </a>
+          <ShareButton title={event.title} url={shareUrl} />
+          <button type="button" className="btn btn--secondary" onClick={onClose}>
+            Cerrar
+          </button>
+        </div>
       </div>
     </aside>
   );

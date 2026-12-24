@@ -787,20 +787,45 @@
   gap: var(--space-3);
 }
 
+.ficha__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.ficha__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
 .ficha--mobile {
   left: var(--space-3);
   right: var(--space-3);
   bottom: var(--space-3);
   border-radius: var(--radius-lg) var(--radius-lg) var(--radius-md) var(--radius-md);
   max-height: min(46%, 340px);
+  overflow: hidden;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  gap: var(--space-2);
+}
+
+.ficha--mobile .ficha__body {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow: auto;
-  padding-bottom: 0;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .ficha--mobile[data-snap='collapsed'] {
   max-height: 8.5rem;
 }
 
+.ficha--mobile[data-snap='collapsed'] .ficha__body,
+.ficha--mobile[data-snap='collapsed'] .ficha__footer,
 .ficha--mobile[data-snap='collapsed'] .ficha__desc,
 .ficha--mobile[data-snap='collapsed'] .ficha__fact,
 .ficha--mobile[data-snap='collapsed'] .ficha__credit,
@@ -812,10 +837,13 @@
 }
 
 .ficha--mobile[data-snap='medium'] {
-  max-height: min(46%, 340px);
+  /* Altura fija para que el pie (Guardar + acciones) quepa entero sin solape. */
+  height: min(58%, 312px);
+  max-height: min(58%, 312px);
 }
 
 .ficha--mobile[data-snap='expanded'] {
+  height: min(72%, 520px);
   max-height: min(72%, 520px);
 }
 
@@ -825,11 +853,12 @@
   align-items: center;
   width: 100%;
   min-height: 28px;
-  margin: calc(-1 * var(--space-2)) 0 0;
+  margin: calc(-1 * var(--space-1)) 0 0;
   padding: 0;
   border: 0;
   background: transparent;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .ficha__handle-bar {
@@ -844,14 +873,44 @@
   font-size: 0.92rem;
 }
 
-.ficha--mobile .ficha__actions {
-  position: sticky;
-  bottom: 0;
-  margin: var(--space-1) calc(-1 * var(--space-4)) 0;
-  padding: var(--space-3) var(--space-4) var(--space-4);
+.ficha--mobile .ficha__header {
+  flex-shrink: 0;
+}
+
+.ficha--mobile .ficha__footer {
+  margin: 0 calc(-1 * var(--space-3));
+  padding: var(--space-2) var(--space-3) 0;
   background: var(--color-surface);
   border-top: 1px solid var(--color-border);
-  z-index: 1;
+}
+
+.ficha--mobile .ficha__footer .fav-btn {
+  align-self: flex-start;
+  margin: 0;
+  color: var(--color-ink);
+}
+
+.ficha--mobile .ficha__actions {
+  position: static;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border-top: 0;
+}
+
+.ficha--mobile .ficha__actions .btn,
+.ficha--mobile .ficha__actions .share-btn,
+.ficha--mobile .ficha__actions .share-btn .btn {
+  width: 100%;
+}
+
+.ficha--mobile .ficha__actions .share-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
 }
 
 .ficha--desktop {
@@ -1031,8 +1090,14 @@
 }
 
 /* Información verificada del local: teléfono, precios con fecha y estado. */
-.ficha--mobile.ficha--servicio-info {
-  max-height: min(58vh, 480px);
+.ficha--mobile.ficha--servicio-info[data-snap='medium'] {
+  height: min(62%, 340px);
+  max-height: min(62%, 340px);
+}
+
+.ficha--mobile.ficha--servicio-info[data-snap='expanded'] {
+  height: min(78%, 540px);
+  max-height: min(78%, 540px);
 }
 
 .ficha__block {
