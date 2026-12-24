@@ -2,7 +2,11 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import AstroPWA from '@vite-pwa/astro';
-import { eventPagePattern, shellNavigationPattern } from './src/utils/serviceWorkerRoutes.ts';
+import {
+  eventPagePattern,
+  placePagePattern,
+  shellNavigationPattern,
+} from './src/utils/serviceWorkerRoutes.ts';
 
 /**
  * GitHub Pages: ajusta SITE y BASE al repositorio real.
@@ -86,7 +90,12 @@ export default defineConfig({
         // ejecución en lugar de inflar el precaché con decenas de páginas.
         // 404.html no es un directorio: el handler de barra final lo precachearía
         // como `404/`, esa URL no existe y la instalación del SW quedaría en rojo.
-        globIgnores: ['**/agenda/*/index.html', '**/404.html', '**/404/'],
+        globIgnores: [
+          '**/agenda/*/index.html',
+          '**/lugares/*/index.html',
+          '**/404.html',
+          '**/404/',
+        ],
         runtimeCaching: [
           {
             // Fichas de evento: red primero y, sin conexión, la última visitada
@@ -96,6 +105,16 @@ export default defineConfig({
             options: {
               cacheName: 'retiro-eventos',
               expiration: { maxEntries: 30, maxAgeSeconds: 60 * 60 * 24 * 7 },
+              precacheFallback: { fallbackURL: `${basePath}offline/` },
+            },
+          },
+          {
+            // Fichas de lugar: fuera del precaché inicial (~80 páginas).
+            urlPattern: placePagePattern(basePath),
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'retiro-lugares',
+              expiration: { maxEntries: 90, maxAgeSeconds: 60 * 60 * 24 * 30 },
               precacheFallback: { fallbackURL: `${basePath}offline/` },
             },
           },

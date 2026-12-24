@@ -110,6 +110,8 @@ describe('navegación servida por el service worker', () => {
     expect(config).toContain("handler: 'NetworkFirst'");
     expect(config).toContain("precacheFallback: { fallbackURL: `${basePath}offline/` }");
     // Las fichas siguen fuera del precaché: por eso necesitan ruta propia.
-    expect(config).toContain("globIgnores: ['**/agenda/*/index.html', '**/404.html', '**/404/']");
+    expect(config).toContain("'**/agenda/*/index.html'");
+    expect(config).toContain("'**/lugares/*/index.html'");
+    expect(config).toContain('urlPattern: placePagePattern(basePath)');
   });
 });

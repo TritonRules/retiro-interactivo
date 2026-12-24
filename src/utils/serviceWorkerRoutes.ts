@@ -20,3 +20,8 @@ export function shellNavigationPattern(basePath: string): RegExp {
 export function eventPagePattern(basePath: string): RegExp {
   return new RegExp(`${escapeForRegExp(basePath)}agenda/[^/]+/$`);
 }
+
+/** Fichas de lugar: `<base>lugares/<slug>/`, fuera del precaché inicial. */
+export function placePagePattern(basePath: string): RegExp {
+  return new RegExp(`${escapeForRegExp(basePath)}lugares/[^/]+/$`);
+}
