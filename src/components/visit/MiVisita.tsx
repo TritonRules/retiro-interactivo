@@ -11,7 +11,7 @@ import {
 import type { VisitPreset } from '../../utils/visitPresets';
 
 export interface VisitCatalogItem {
-  kind: 'place' | 'service';
+  kind: 'place' | 'service' | 'event';
   id: string;
   name: string;
   label: string;
@@ -49,6 +49,7 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
     const known = {
       places: new Set(catalog.filter((c) => c.kind === 'place').map((c) => c.id)),
       services: new Set(catalog.filter((c) => c.kind === 'service').map((c) => c.id)),
+      events: new Set(catalog.filter((c) => c.kind === 'event').map((c) => c.id)),
     };
     return pruneFavorites(favorites.items, known)
       .sort((a, b) => a.savedAt - b.savedAt)
@@ -57,8 +58,9 @@ export default function MiVisita({ catalog, presets, baseUrl }: Props) {
   }, [favorites.items, catalog, byKey]);
 
   const plan = useMemo(() => {
-    if (saved.length < 2) return null;
-    const points: RoutePoint[] = saved.map((item) => ({
+    const routeStops = saved.filter((item) => item.kind !== 'event');
+    if (routeStops.length < 2) return null;
+    const points: RoutePoint[] = routeStops.map((item) => ({
       key: `${item.kind}:${item.id}`,
       name: item.name,
       coordinates: item.coordinates,

@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EventLiveStatus from '../../components/events/EventLiveStatus';
+import SaveTargetButton from '../../components/visit/SaveTargetButton';
+import ShareButton from '../../components/share/ShareButton';
 import { eventsWithDetailPage, getEventBySlug } from '../../utils/events';
 import { eventDetailPath } from '../../utils/eventLinks';
 import { formatMadridDateTime } from '../../utils/datetime';
@@ -21,17 +23,15 @@ const generatedAt = new Date().toISOString();
 const isExpired =
   event.status === 'expired' || Date.parse(event.expiresAt) < Date.now();
 
-const robots =
-  isExpired || event.status === 'needs-review' || event.status === 'draft'
-    ? 'noindex,follow'
-    : 'index,follow';
+
+const description =
+  event.shortDescription.trim() !== event.title.trim() ? event.shortDescription : null;
 ---
 
 <BaseLayout
   title={event.title}
   description={event.shortDescription}
   canonicalPath={`/agenda/${event.slug}/`}
-  robots={robots}
 >
   <div class="page">
     <nav class="crumbs" aria-label="Migas">
@@ -44,7 +44,7 @@ const robots =
 
     <header class="page-hero">
       <h1>{event.title}</h1>
-      <p>{event.shortDescription}</p>
+      {description ? <p>{description}</p> : null}
       <EventLiveStatus client:load event={event} />
       <noscript>
         <p class="meta">
@@ -66,6 +66,8 @@ const robots =
       <p class="meta">Categoría: {getEventCategoryLabel(event.category)}</p>
       {event.priceNote ? <p class="meta">{event.priceNote}</p> : null}
       <p class="actions">
+        <SaveTargetButton client:load kind="event" id={event.id} name={event.title} />
+        <ShareButton client:load title={event.title} />
         {
           event.registrationUrl ? (
             <a class="btn" href={event.registrationUrl} rel="noopener noreferrer" target="_blank">
@@ -84,8 +86,8 @@ const robots =
     </header>
 
     <p class="source">
-      Fuente: {event.sourceName}. La fecha de consulta y el estado vigente se actualizan en el
-      navegador. El HTML estático no cambia entre visitas sin un nuevo despliegue.
+      Fuente: {event.sourceName}. El horario y la vigencia se actualizan en el navegador según
+      la última consulta a la fuente oficial.
     </p>
 
     {
@@ -141,6 +143,7 @@ const robots =
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-2);
+    align-items: center;
   }
   .source {
     margin-top: var(--space-8);
