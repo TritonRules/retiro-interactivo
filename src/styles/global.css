@@ -9,6 +9,7 @@
   --color-primary: #1b5e3b;
   --color-primary-soft: #e6f0ea;
   --color-accent: #c45c26;
+  --color-accent-text: #9a4318;
   --color-accent-soft: #f6ebe4;
   --color-water: #2f6f8f;
   --color-stone: #6b5b4f;
@@ -93,7 +94,7 @@ a {
 }
 
 a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 :focus-visible {
@@ -347,7 +348,7 @@ a:hover {
 }
 
 .site-footer {
-  padding: var(--space-4);
+  padding: var(--space-4) var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--color-border);
   color: var(--color-ink-muted);
   font-size: 0.85rem;
@@ -357,7 +358,7 @@ a:hover {
 .pwa-update {
   position: fixed;
   left: 50%;
-  bottom: var(--space-4);
+  bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
   transform: translateX(-50%);
   z-index: 60;
   display: flex;

@@ -4,13 +4,14 @@ import { eventWhenLabel } from '../../utils/eventPresentation';
 import { useParkClock } from '../../utils/useParkClock';
 import { useSheetDialog } from '../../utils/useSheetDialog';
 import { SheetHandle } from './SheetHandle';
-import { useSheetSnap } from '../../utils/useSheetSnap';
+import { useSheetSnap, type SheetSnap } from '../../utils/useSheetSnap';
 
 interface Props {
   events: MapEventPoint[];
   venue: string;
   onSelect: (eventId: string) => void;
   onClose: () => void;
+  onSnapChange?: (snap: SheetSnap) => void;
   variant: 'mobile' | 'desktop';
 }
 
@@ -25,10 +26,10 @@ function asEvent(event: MapEventPoint): ParkEvent {
 }
 
 /** Lista de los eventos agrupados en un mismo marcador (misma sede). */
-export function EventGroupSheet({ events, venue, onSelect, onClose, variant }: Props) {
+export function EventGroupSheet({ events, venue, onSelect, onClose, onSnapChange, variant }: Props) {
   const now = useParkClock();
   const dialogRef = useSheetDialog(onClose);
-  const sheet = useSheetSnap('medium');
+  const sheet = useSheetSnap('medium', onSnapChange);
   return (
     <aside
       ref={dialogRef}
@@ -40,7 +41,13 @@ export function EventGroupSheet({ events, venue, onSelect, onClose, variant }: P
       tabIndex={-1}
     >
       {variant === 'mobile' ? (
-        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+        <SheetHandle
+          snap={sheet.snap}
+          onCycle={sheet.cycle}
+          onKeyDown={sheet.onHandleKeyDown}
+          onExpand={sheet.expand}
+          onCollapse={sheet.collapse}
+        />
       ) : null}
       <div className="ficha__header">
         <div>

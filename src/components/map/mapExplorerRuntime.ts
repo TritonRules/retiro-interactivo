@@ -102,17 +102,25 @@ export interface MapOverlayPadding {
 export function readMapOverlayPadding(map: Map): MapOverlayPadding {
   const canvas = map.getContainer();
   const wrap = canvas.parentElement;
-  const sheet = wrap?.querySelector<HTMLElement>('.ficha--mobile');
+  const mobileSheet = wrap?.querySelector<HTMLElement>('.ficha--mobile');
+  const desktopSheet = wrap?.querySelector<HTMLElement>('.ficha--desktop');
   const route = document.querySelector<HTMLElement>('.route-active-card');
+  const walkPanel = document.querySelector<HTMLElement>('.walk-panel');
   const height = canvas.clientHeight || 1;
   const width = canvas.clientWidth || 1;
   const mobile = width < 768;
-  const bottom = sheet
-    ? Math.min(sheet.getBoundingClientRect().height + 16, height * 0.72)
+  const bottom = mobileSheet
+    ? Math.min(mobileSheet.getBoundingClientRect().height + 20, height * 0.72)
     : 28;
-  const top =
-    mobile && route ? Math.min(route.getBoundingClientRect().height + 12, height * 0.42) : 48;
-  return { top, right: 28, bottom, left: 28 };
+  const topOverlay = mobile ? (walkPanel ?? route) : null;
+  const top = topOverlay
+    ? Math.min(topOverlay.getBoundingClientRect().height + 12, height * 0.42)
+    : 48;
+  const right =
+    !mobile && desktopSheet
+      ? Math.min(desktopSheet.getBoundingClientRect().width + 24, width * 0.48)
+      : 28;
+  return { top, right, bottom, left: 28 };
 }
 
 export function boundsFromCoordinates(

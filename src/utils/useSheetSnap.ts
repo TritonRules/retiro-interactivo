@@ -1,4 +1,4 @@
-import { useCallback, useState, type KeyboardEvent } from 'react';
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react';
 
 export type SheetSnap = 'collapsed' | 'medium' | 'expanded';
 
@@ -9,8 +9,22 @@ export function nextSnap(current: SheetSnap, direction: 1 | -1): SheetSnap {
   return ORDER[Math.min(ORDER.length - 1, Math.max(0, index + direction))];
 }
 
-export function useSheetSnap(initial: SheetSnap = 'medium') {
+export function useSheetSnap(
+  initial: SheetSnap = 'medium',
+  onSnapChange?: (snap: SheetSnap) => void,
+) {
   const [snap, setSnap] = useState<SheetSnap>(initial);
+  const onSnapChangeRef = useRef(onSnapChange);
+  onSnapChangeRef.current = onSnapChange;
+  const mountedRef = useRef(false);
+
+  useEffect(() => {
+    if (!mountedRef.current) {
+      mountedRef.current = true;
+      return;
+    }
+    onSnapChangeRef.current?.(snap);
+  }, [snap]);
 
   const expand = useCallback(() => setSnap((current) => nextSnap(current, 1)), []);
   const collapse = useCallback(() => setSnap((current) => nextSnap(current, -1)), []);
@@ -42,7 +56,7 @@ export function useSheetSnap(initial: SheetSnap = 'medium') {
 }
 
 export function sheetSnapLabel(snap: SheetSnap): string {
-  if (snap === 'collapsed') return 'Ficha plegada. Pulsa para ver más.';
-  if (snap === 'expanded') return 'Ficha expandida. Pulsa para plegar.';
-  return 'Ficha a media altura. Pulsa para ampliar.';
+  if (snap === 'collapsed') return 'Ficha plegada. Pulsa o desliza hacia arriba para ver más.';
+  if (snap === 'expanded') return 'Ficha expandida. Pulsa o desliza hacia abajo para plegar.';
+  return 'Ficha a media altura. Pulsa o desliza para cambiar el tamaño.';
 }

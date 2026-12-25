@@ -12,13 +12,14 @@ import { getEventCategoryLabel } from '../../utils/categoryLabels';
 import { walkingDirectionsUrl } from '../../utils/directions';
 import { formatDuration } from '../../utils/routes';
 import { SheetHandle } from './SheetHandle';
-import { useSheetSnap } from '../../utils/useSheetSnap';
+import { useSheetSnap, type SheetSnap } from '../../utils/useSheetSnap';
 
 interface Props {
   event: MapEventPoint;
   eventHref: string;
   shareUrl?: string;
   onClose: () => void;
+  onSnapChange?: (snap: SheetSnap) => void;
   variant: 'mobile' | 'desktop';
   saved?: boolean;
   onToggleSave?: () => void;
@@ -39,13 +40,14 @@ export function EventSheet({
   eventHref,
   shareUrl,
   onClose,
+  onSnapChange,
   variant,
   saved = false,
   onToggleSave,
 }: Props) {
   const now = useParkClock();
   const dialogRef = useSheetDialog(onClose);
-  const sheet = useSheetSnap('medium');
+  const sheet = useSheetSnap('medium', onSnapChange);
   const full = asEvent(event);
   const durationMinutes =
     event.endAt && event.startAt
@@ -74,7 +76,13 @@ export function EventSheet({
       tabIndex={-1}
     >
       {variant === 'mobile' ? (
-        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+        <SheetHandle
+          snap={sheet.snap}
+          onCycle={sheet.cycle}
+          onKeyDown={sheet.onHandleKeyDown}
+          onExpand={sheet.expand}
+          onCollapse={sheet.collapse}
+        />
       ) : null}
       <div className="ficha__header">
         <div>
