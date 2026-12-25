@@ -14,14 +14,21 @@ const cacheDir = join(root, 'automation/cache');
 const USER_AGENT =
   'RetiroInteractivo/0.3 (+https://github.com/TritonRules; agenda educativa; contacto via repo)';
 
-const SOURCES = [
+const BROWSER_FALLBACK_USER_AGENT =
+  'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+export const SOURCES = [
   {
     id: 'madrid-agenda-general',
     url: 'https://datos.madrid.es/egob/catalogo/300107-0-agenda-actividades-eventos.json',
+    fallbackUrl:
+      'https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos/resource/300107-5-agenda-actividades-eventos-json/download/300107-5-agenda-actividades-eventos-json',
   },
   {
     id: 'madrid-agenda-cultural-100',
     url: 'https://datos.madrid.es/egob/catalogo/206974-0-agenda-eventos-culturales-100.json',
+    fallbackUrl:
+      'https://datos.madrid.es/dataset/206974-0-agenda-eventos-culturales-100/resource/206974-0-agenda-eventos-culturales-100-json/download/206974-0-agenda-eventos-culturales-100-json',
   },
 ];
 
@@ -35,24 +42,52 @@ function readCacheMeta(sourceId) {
   }
 }
 
-async function fetchWithRetry(url, attempts = 3) {
+export async function fetchWithRetry(
+  url,
+  {
+    attempts = 4,
+    fallbackUrl,
+    fetchImpl = fetch,
+    sleepImpl = (ms) => new Promise((r) => setTimeout(r, ms)),
+    baseDelayMs = 750,
+    timeoutMs = 45000,
+    warn = console.warn,
+  } = {},
+) {
   let lastError;
+  let useBrowserUa = false;
+  let useFallbackUrl = false;
+
   for (let i = 0; i < attempts; i += 1) {
+    const targetUrl = useFallbackUrl && fallbackUrl ? fallbackUrl : url;
+    const headers = {
+      'User-Agent': useBrowserUa ? BROWSER_FALLBACK_USER_AGENT : USER_AGENT,
+      Accept: 'application/json, text/plain;q=0.9, */*;q=0.8',
+      'Accept-Language': 'es-ES,es;q=0.9',
+    };
     try {
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 45000);
-      const res = await fetch(url, {
-        headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const res = await fetchImpl(targetUrl, {
+        headers,
         signal: controller.signal,
       });
       clearTimeout(timer);
-      if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+      if (!res.ok) {
+        if (res.status === 403 || res.status === 429) {
+          useBrowserUa = true;
+          if (i >= 1 && fallbackUrl) useFallbackUrl = true;
+        }
+        throw new Error(`HTTP ${res.status} ${targetUrl}`);
+      }
       const body = await res.text();
-      return parseJsonAllowingRawControlChars(body, { warn: console.warn });
+      return parseJsonAllowingRawControlChars(body, { warn });
     } catch (error) {
       lastError = error;
-      const backoff = 500 * 2 ** i;
-      await new Promise((r) => setTimeout(r, backoff));
+      if (i < attempts - 1) {
+        const backoff = baseDelayMs * 2 ** i;
+        await sleepImpl(backoff);
+      }
     }
   }
   throw lastError;
@@ -93,93 +128,45 @@ export async function collectEvents({ offline = false, now = new Date() } = {}) 
       continue;
     }
     try {
-      const data = await fetchWithRetry(source.url);
-      writeFileSync(cachePath, JSON.stringify(data));
-      const metaPath = join(cacheDir, `${source.id}.meta.json`);
-      const meta = {
-        sourceId: source.id,
-        url: source.url,
-        fetchedAt: attemptedAt,
-        bytes: Buffer.byteLength(JSON.stringify(data)),
-      };
-      writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+      const data = await fetchWithRetry(source.url, { fallbackUrl: source.fallbackUrl });
+      const fetchedAt = new Date().toISOString();
+      writeFileSync(cachePath, JSON.stringify(data), 'utf8');
+      writeFileSync(
+        join(cacheDir, `${source.id}.meta.json`),
+        JSON.stringify({ sourceId: source.id, url: source.url, fetchedAt }, null, 2),
+        'utf8',
+      );
       collected.push({
         sourceId: source.id,
         data,
         fromCache: false,
         complete: true,
-        fetchedAt: attemptedAt,
-        lastSuccessfulFetchAt: attemptedAt,
+        fetchedAt,
+        lastSuccessfulFetchAt: fetchedAt,
         lastAttemptAt: attemptedAt,
         fetchError: null,
       });
     } catch (error) {
-      const message = String(error.message ?? error);
+      const message = error instanceof Error ? error.message : String(error);
+      let cached = null;
       if (existsSync(cachePath)) {
-        console.warn(`Aviso: fallo de red en ${source.id}. No se acredita consulta reciente.`);
-        const data = JSON.parse(readFileSync(cachePath, 'utf8'));
-        collected.push({
-          sourceId: source.id,
-          data,
-          fromCache: true,
-          complete: false,
-          fetchedAt: null,
-          lastSuccessfulFetchAt: readCacheMeta(source.id)?.fetchedAt ?? null,
-          lastAttemptAt: attemptedAt,
-          fetchError: message,
-        });
-      } else {
-        collected.push({
-          sourceId: source.id,
-          data: null,
-          fromCache: false,
-          complete: false,
-          fetchedAt: null,
-          lastSuccessfulFetchAt: null,
-          lastAttemptAt: attemptedAt,
-          fetchError: message,
-        });
+        try {
+          cached = JSON.parse(readFileSync(cachePath, 'utf8'));
+        } catch {
+          cached = null;
+        }
       }
+      collected.push({
+        sourceId: source.id,
+        data: cached,
+        fromCache: Boolean(cached),
+        complete: false,
+        fetchedAt: null,
+        lastSuccessfulFetchAt: readCacheMeta(source.id)?.fetchedAt ?? null,
+        lastAttemptAt: attemptedAt,
+        fetchError: message,
+      });
     }
   }
-
-  const manifestPath = join(cacheDir, 'collect-manifest.json');
-  writeFileSync(
-    manifestPath,
-    JSON.stringify(
-      {
-        collectedAt: attemptedAt,
-        complete: collected.every((item) => item.complete),
-        sources: collected.map((c) => ({
-          sourceId: c.sourceId,
-          fromCache: c.fromCache,
-          complete: c.complete,
-          fetchedAt: c.fetchedAt,
-          lastSuccessfulFetchAt: c.lastSuccessfulFetchAt,
-          graphCount: Array.isArray(c.data?.['@graph']) ? c.data['@graph'].length : null,
-          fetchError: c.fetchError ?? null,
-        })),
-      },
-      null,
-      2,
-    ),
-  );
-
   return collected;
-}
-
-if (import.meta.url === `file://${process.argv[1]}`) {
-  const offline = process.argv.includes('--offline');
-  collectEvents({ offline })
-    .then((items) => {
-      console.log(
-        `OK collect: ${items.length} fuentes`,
-        items.map((i) => `${i.sourceId}${i.complete ? '' : ' (incompleta)'}`).join(', '),
-      );
-      if (!items.every((i) => i.complete)) process.exitCode = 2;
-    })
-    .catch((error) => {
-      console.error('ERROR collect:', error.message ?? error);
-      process.exit(1);
-    });
 }

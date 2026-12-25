@@ -8,7 +8,7 @@ import { useSheetDialog } from '../../utils/useSheetDialog';
 import { walkingDirectionsUrl } from '../../utils/directions';
 import { formatDuration } from '../../utils/routes';
 import { SheetHandle } from './SheetHandle';
-import { useSheetSnap } from '../../utils/useSheetSnap';
+import { useSheetSnap, type SheetSnap } from '../../utils/useSheetSnap';
 
 const VideoBlock = lazy(() => import('../media/VideoBlock'));
 
@@ -17,6 +17,7 @@ interface Props {
   placeHref: string;
   shareUrl?: string;
   onClose: () => void;
+  onSnapChange?: (snap: SheetSnap) => void;
   variant: 'mobile' | 'desktop';
   saved?: boolean;
   onToggleSave?: () => void;
@@ -27,13 +28,14 @@ export function PlaceSheet({
   placeHref,
   shareUrl,
   onClose,
+  onSnapChange,
   variant,
   saved = false,
   onToggleSave,
 }: Props) {
   const credit = formatArtworkCredit(place);
   const dialogRef = useSheetDialog(onClose);
-  const sheet = useSheetSnap('medium');
+  const sheet = useSheetSnap('medium', onSnapChange);
   return (
     <aside
       ref={dialogRef}
@@ -45,7 +47,13 @@ export function PlaceSheet({
       tabIndex={-1}
     >
       {variant === 'mobile' ? (
-        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+        <SheetHandle
+          snap={sheet.snap}
+          onCycle={sheet.cycle}
+          onKeyDown={sheet.onHandleKeyDown}
+          onExpand={sheet.expand}
+          onCollapse={sheet.collapse}
+        />
       ) : null}
       <div className="ficha__header">
         <div>

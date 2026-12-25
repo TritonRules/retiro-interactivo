@@ -1178,22 +1178,36 @@ export default function MapExplorer({
         .filter((stop): stop is StopRef => Boolean(stop))
     : [];
 
+  const recenterSelection = () => {
+    if (!selection || !ready || walking) return;
+    if (selection.kind === 'place') {
+      const place = places.find((item) => item.id === selection.id);
+      if (place) focusCoordinates(place.coordinates);
+    } else if (selection.kind === 'service') {
+      const service = services.find((item) => item.id === selection.id);
+      if (service) focusCoordinates(service.coordinates);
+    } else if (selection.kind === 'event') {
+      const event = events.find((item) => item.id === selection.id);
+      if (event) focusCoordinates(event.coordinates);
+    } else if (selection.kind === 'eventGroup') {
+      const group = eventGroups.find((item) => item.id === selection.id);
+      if (group) focusCoordinates(group.coordinates);
+    }
+  };
+
   useEffect(() => {
     if (!selection || !ready || walking) return;
     const frame = window.requestAnimationFrame(() => {
-      if (selection.kind === 'place') {
-        const place = places.find((item) => item.id === selection.id);
-        if (place) focusCoordinates(place.coordinates);
-      } else if (selection.kind === 'service') {
-        const service = services.find((item) => item.id === selection.id);
-        if (service) focusCoordinates(service.coordinates);
-      } else if (selection.kind === 'event') {
-        const event = events.find((item) => item.id === selection.id);
-        if (event) focusCoordinates(event.coordinates);
-      }
+      recenterSelection();
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [selection, ready, walking, places, services, events, isDesktop]);
+  }, [selection, ready, walking, places, services, events, eventGroups, isDesktop]);
+
+  const handleSheetSnapChange = () => {
+    window.requestAnimationFrame(() => {
+      recenterSelection();
+    });
+  };
 
   return (
     <section className="mapa-explorer" aria-label="Mapa del Parque del Retiro">
@@ -1391,6 +1405,7 @@ export default function MapExplorer({
             onToggleSave={() => favorites.toggle('place', selectedPlace.id)}
             shareUrl={shareUrlFor({ lugar: selectedPlace.slug })}
             onClose={closeSheet}
+            onSnapChange={handleSheetSnapChange}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1401,6 +1416,7 @@ export default function MapExplorer({
             onToggleSave={() => favorites.toggle('service', selectedService.id)}
             shareUrl={shareUrlFor({ servicio: selectedService.id })}
             onClose={closeSheet}
+            onSnapChange={handleSheetSnapChange}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1410,6 +1426,7 @@ export default function MapExplorer({
             venue={selectedEventGroup.events[0].venue}
             onSelect={(id) => setSelection({ kind: 'event', id })}
             onClose={closeSheet}
+            onSnapChange={handleSheetSnapChange}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}
@@ -1421,6 +1438,7 @@ export default function MapExplorer({
             onToggleSave={() => favorites.toggle('event', selectedEvent.id)}
             shareUrl={shareUrlFor({ evento: selectedEvent.slug })}
             onClose={closeSheet}
+            onSnapChange={handleSheetSnapChange}
             variant={isDesktop ? 'desktop' : 'mobile'}
           />
         ) : null}

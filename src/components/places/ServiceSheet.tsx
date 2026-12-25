@@ -16,13 +16,14 @@ import { ShareButton } from '../share/ShareButton';
 import { getServiceLabel, serviceColor } from '../../utils/serviceTypes';
 import { useSheetDialog } from '../../utils/useSheetDialog';
 import { SheetHandle } from './SheetHandle';
-import { useSheetSnap } from '../../utils/useSheetSnap';
+import { useSheetSnap, type SheetSnap } from '../../utils/useSheetSnap';
 import { formatPublicDate, publicSourceName } from '../../utils/publicText';
 
 interface Props {
   service: ParkService;
   shareUrl?: string;
   onClose: () => void;
+  onSnapChange?: (snap: SheetSnap) => void;
   variant: 'mobile' | 'desktop';
   /** «Mi visita»: si está guardado y cómo alternarlo (sin ellos no se muestra el botón). */
   saved?: boolean;
@@ -126,13 +127,14 @@ export function ServiceSheet({
   service,
   shareUrl,
   onClose,
+  onSnapChange,
   variant,
   today = todayIso(),
   saved = false,
   onToggleSave,
 }: Props) {
   const dialogRef = useSheetDialog(onClose);
-  const sheet = useSheetSnap('medium');
+  const sheet = useSheetSnap('medium', onSnapChange);
   const fromOsm = service.origin === 'osm';
   const info = service.info;
   const hours = formatOpeningHours(service.openingHours);
@@ -156,7 +158,13 @@ export function ServiceSheet({
       tabIndex={-1}
     >
       {variant === 'mobile' ? (
-        <SheetHandle snap={sheet.snap} onCycle={sheet.cycle} onKeyDown={sheet.onHandleKeyDown} />
+        <SheetHandle
+          snap={sheet.snap}
+          onCycle={sheet.cycle}
+          onKeyDown={sheet.onHandleKeyDown}
+          onExpand={sheet.expand}
+          onCollapse={sheet.collapse}
+        />
       ) : null}
       <div className="ficha__header">
         <div>

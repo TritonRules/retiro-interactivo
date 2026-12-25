@@ -354,6 +354,7 @@
      sube por encima de la banda que ocupa. */
   --geo-status-attrib-band: 0rem;
   bottom: calc(var(--space-3) + var(--geo-status-attrib-band));
+  margin-bottom: env(safe-area-inset-bottom, 0px);
   z-index: 3;
   max-width: min(70%, 280px);
   margin: 0;
@@ -455,26 +456,6 @@
   color: var(--color-ink-muted);
 }
 
-.pwa-update {
-  position: fixed;
-  left: 50%;
-  bottom: var(--space-4);
-  transform: translateX(-50%);
-  z-index: 60;
-  display: flex;
-  gap: var(--space-2);
-  align-items: center;
-  padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius-pill);
-  background: var(--color-ink);
-  color: #fff;
-  box-shadow: var(--shadow-lg);
-  font-size: 0.9rem;
-}
-
-.pwa-update[hidden] {
-  display: none;
-}
 
 .pwa-update button {
   min-height: 36px;
@@ -804,7 +785,7 @@
 .ficha--mobile {
   left: var(--space-3);
   right: var(--space-3);
-  bottom: var(--space-3);
+  bottom: calc(var(--space-3) + env(safe-area-inset-bottom, 0px));
   border-radius: var(--radius-lg) var(--radius-lg) var(--radius-md) var(--radius-md);
   max-height: min(46%, 340px);
   overflow: hidden;
@@ -852,13 +833,20 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  min-height: 28px;
+  min-height: 32px;
   margin: calc(-1 * var(--space-1)) 0 0;
   padding: 0;
   border: 0;
+  border-radius: var(--radius-sm);
   background: transparent;
-  cursor: pointer;
+  cursor: grab;
+  touch-action: none;
   flex-shrink: 0;
+}
+
+.ficha__handle:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: -2px;
 }
 
 .ficha__handle-bar {
@@ -891,6 +879,7 @@
 }
 
 .ficha--mobile .ficha__actions {
+  align-items: start;
   position: static;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1050,7 +1039,20 @@
 
 .share-btn__feedback {
   font-size: 0.82rem;
+  font-weight: 600;
   color: var(--color-ink-muted);
+}
+
+.share-btn__feedback:empty {
+  display: none;
+}
+
+.share-btn__feedback[data-state='ok'] {
+  color: var(--color-primary);
+}
+
+.share-btn__feedback[data-state='error'] {
+  color: var(--color-danger);
 }
 
 /* Ficha de servicio: compacta (horario, accesibilidad, fuente). */
@@ -1192,7 +1194,7 @@
   font-size: 0.75rem;
   font-weight: 700;
   background: var(--color-accent-soft);
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .status-pill--verified {
@@ -1248,11 +1250,16 @@
 }
 
 .route-active-card__stops button {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
   border: 1px solid var(--color-border);
   background: var(--color-surface);
+  color: var(--color-ink);
   border-radius: var(--radius-sm);
-  padding: 0.35rem 0.55rem;
-  font-size: 0.8rem;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 600;
   cursor: pointer;
 }
 
