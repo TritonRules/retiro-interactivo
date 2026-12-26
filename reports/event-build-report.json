@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-24T11:32:27.961Z",
+  "ranAt": "2026-12-26T11:00:01.481Z",
   "offline": false,
   "steps": {
     "collect": "ok",
@@ -8,13 +8,10 @@
     "validate": "ok",
     "publish": "ok"
   },
-  "added": [
-    "evt-50346030",
-    "evt-50523701"
-  ],
+  "added": [],
   "changed": [
+    "evt-50346030",
     "evt-50478643",
-    "evt-50477257",
     "evt-12048589",
     "evt-50431989",
     "evt-50509339",
@@ -23,6 +20,7 @@
     "evt-50477223",
     "evt-50477254",
     "evt-50477251",
+    "evt-50500562",
     "evt-50415948",
     "evt-11769616",
     "evt-50432000",
@@ -33,25 +31,23 @@
     "evt-50509342",
     "evt-50477201",
     "evt-50478653",
-    "evt-12756707",
     "evt-50068928",
+    "evt-12756707",
     "evt-50478655",
     "evt-50516932",
-    "evt-50499715",
     "evt-11769588",
     "evt-50343435",
     "evt-50500570",
     "evt-50487543",
     "evt-50478500",
-    "evt-50477260",
-    "evt-50499646",
+    "evt-50523701",
     "evt-50500560",
     "evt-50477229",
     "evt-50080228",
     "evt-50477207",
     "evt-50487541",
-    "evt-50174253",
     "evt-50174257",
+    "evt-50174253",
     "evt-50500569",
     "evt-12048875",
     "evt-50477232",
@@ -62,19 +58,23 @@
     "evt-50149638",
     "evt-11771349",
     "evt-50517387",
-    "evt-50500562",
     "evt-50140512",
     "evt-50509336",
     "evt-50477210",
     "evt-50500561",
-    "evt-50202482",
     "evt-50149656",
     "evt-50520329",
     "evt-50522544",
     "evt-50501332"
   ],
-  "removed": [],
-  "discarded": 2320,
+  "removed": [
+    "evt-50477257",
+    "evt-50499715",
+    "evt-50477260",
+    "evt-50499646",
+    "evt-50202482"
+  ],
+  "discarded": 2250,
   "duplicates": 60,
   "errors": [],
   "published": true,
@@ -85,19 +85,19 @@
       "sourceId": "madrid-agenda-general",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-24T11:32:27.961Z",
-      "lastSuccessfulFetchAt": "2026-12-24T11:32:27.961Z",
+      "fetchedAt": "2026-12-26T11:00:05.058Z",
+      "lastSuccessfulFetchAt": "2026-12-26T11:00:05.058Z",
       "fetchError": null,
-      "graphCount": 1311
+      "graphCount": 1286
     },
     {
       "sourceId": "madrid-agenda-cultural-100",
       "complete": true,
       "fromCache": false,
-      "fetchedAt": "2026-12-24T11:32:27.961Z",
-      "lastSuccessfulFetchAt": "2026-12-24T11:32:27.961Z",
+      "fetchedAt": "2026-12-26T11:00:07.968Z",
+      "lastSuccessfulFetchAt": "2026-12-26T11:00:07.968Z",
       "fetchError": null,
-      "graphCount": 1130
+      "graphCount": 1080
     }
   ],
   "discardSamples": [
@@ -185,16 +185,6 @@
     {
       "discarded": true,
       "discardReasons": [
-        "fuera-ambito",
-        "sin-localizacion"
-      ],
-      "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50499730",
-      "title": "A salvar la Navidad"
-    },
-    {
-      "discarded": true,
-      "discardReasons": [
         "fuera-ambito"
       ],
       "sourceId": "madrid-agenda-general",
@@ -207,8 +197,8 @@
         "fuera-ambito"
       ],
       "sourceId": "madrid-agenda-general",
-      "sourceEventId": "50511596",
-      "title": "Acercándonos a la Inteligencia Artificial"
+      "sourceEventId": "50524096",
+      "title": "Abraza tu trauma y que no me salpique"
     },
     {
       "discarded": true,
@@ -237,21 +227,42 @@
       "sourceId": "madrid-agenda-general",
       "sourceEventId": "50498696",
       "title": "Actividad infantil: 'El Pozo Mágico'."
+    },
+    {
+      "discarded": true,
+      "discardReasons": [
+        "fuera-ambito"
+      ],
+      "sourceId": "madrid-agenda-general",
+      "sourceEventId": "50410916",
+      "title": "Actividades Cuerpo y Mente - Deporte en la Calle - Distrito de Villaverde"
     }
   ],
   "duplicateSamples": [
+    {
+      "reason": "title-start-venue",
+      "keptId": "evt-50478500",
+      "droppedId": "evt-50523876",
+      "fingerprint": "imaginando las cuatro estaciones|2027-01-02T18:00:00+01:00|centro cultural casa de vacas retiro|18:00"
+    },
+    {
+      "reason": "title-start-venue",
+      "keptId": "evt-50477210",
+      "droppedId": "evt-50523944",
+      "fingerprint": "un rayo de luz|2027-01-03T18:00:00+01:00|centro cultural casa de vacas retiro|18:00"
+    },
+    {
+      "reason": "sourceEventId",
+      "keptId": "evt-50346030",
+      "droppedId": "evt-50346030",
+      "sourceEventId": "50346030",
+      "merged": true
+    },
     {
       "reason": "sourceEventId",
       "keptId": "evt-50478643",
       "droppedId": "evt-50478643",
       "sourceEventId": "50478643",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50477257",
-      "droppedId": "evt-50477257",
-      "sourceEventId": "50477257",
       "merged": true
     },
     {
@@ -330,44 +341,30 @@
       "droppedId": "evt-11769616",
       "sourceEventId": "11769616",
       "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50432000",
-      "droppedId": "evt-50432000",
-      "sourceEventId": "50432000",
-      "merged": true
-    },
-    {
-      "reason": "sourceEventId",
-      "keptId": "evt-50477226",
-      "droppedId": "evt-50477226",
-      "sourceEventId": "50477226",
-      "merged": true
     }
   ],
-  "publishedCount": 61,
+  "publishedCount": 56,
   "publication": {
     "schemaVersion": 1,
-    "publishedAt": "2026-12-24T11:32:27.961Z",
-    "datasetHash": "3c0e6d8a5122b504d76e1ec2aaf8b0afb533d2fd177811e8e5842cc4f2410e06",
+    "publishedAt": "2026-12-26T11:00:01.481Z",
+    "datasetHash": "2f58ef1c0374814e08008f051d125dfeaf92938c25c66ae7cab52da52a7fa1a4",
     "coverageHorizonDays": 90,
     "sources": [
       {
         "sourceId": "madrid-agenda-general",
-        "lastSuccessfulFetchAt": "2026-12-24T11:32:27.961Z",
-        "lastAttemptAt": "2026-12-24T11:32:27.961Z",
+        "lastSuccessfulFetchAt": "2026-12-26T11:00:05.058Z",
+        "lastAttemptAt": "2026-12-26T11:00:01.481Z",
         "fromCache": false,
         "fetchError": null
       },
       {
         "sourceId": "madrid-agenda-cultural-100",
-        "lastSuccessfulFetchAt": "2026-12-24T11:32:27.961Z",
-        "lastAttemptAt": "2026-12-24T11:32:27.961Z",
+        "lastSuccessfulFetchAt": "2026-12-26T11:00:07.968Z",
+        "lastAttemptAt": "2026-12-26T11:00:01.481Z",
         "fromCache": false,
         "fetchError": null
       }
     ]
   },
-  "publishedUpcoming": 57
+  "publishedUpcoming": 56
 }

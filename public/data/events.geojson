@@ -6,6 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.6861797800993257,
+          40.40943503279114
+        ]
+      },
+      "properties": {
+        "id": "evt-50346030",
+        "slug": "90-anos-de-la-declaracion-del-parque-del-retiro-como-bien-de-interes-cul",
+        "title": "90 años de la declaración del Parque del Retiro como Bien de Interés Cultural",
+        "startAt": "2027-01-13T10:00:00+01:00",
+        "status": "published",
+        "venue": "Centro de Información y Educación Ambiental El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.6789381,
           40.4167401
         ]
@@ -17,24 +35,6 @@
         "startAt": "2026-12-28T00:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6866962,
-          40.4187197
-        ]
-      },
-      "properties": {
-        "id": "evt-50477257",
-        "slug": "animales-50477257",
-        "title": "Animales",
-        "startAt": "2026-12-24T12:30:00+01:00",
-        "status": "published",
-        "venue": "Teatro de Títeres de El Retiro"
       }
     },
     {
@@ -179,6 +179,24 @@
         "startAt": "2026-12-27T18:00:00+01:00",
         "status": "published",
         "venue": "Teatro de Títeres de El Retiro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6840988,
+          40.4192106
+        ]
+      },
+      "properties": {
+        "id": "evt-50500562",
+        "slug": "clic-clac-mu-50500562",
+        "title": "Clic, Clac, Mú!",
+        "startAt": "2026-12-27T18:00:00+01:00",
+        "status": "published",
+        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -371,10 +389,10 @@
         ]
       },
       "properties": {
-        "id": "evt-12756707",
-        "slug": "el-truco-de-las-etiquetas-12756707",
+        "id": "evt-50068928",
+        "slug": "el-truco-de-las-etiquetas-50068928",
         "title": "El truco de las etiquetas",
-        "startAt": "2027-03-04T16:00:00+01:00",
+        "startAt": "2027-01-21T16:00:00+01:00",
         "status": "published",
         "venue": "Jardines de El Buen Retiro"
       }
@@ -389,10 +407,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50068928",
-        "slug": "el-truco-de-las-etiquetas-50068928",
+        "id": "evt-12756707",
+        "slug": "el-truco-de-las-etiquetas-12756707",
         "title": "El truco de las etiquetas",
-        "startAt": "2027-01-21T16:00:00+01:00",
+        "startAt": "2027-03-04T16:00:00+01:00",
         "status": "published",
         "venue": "Jardines de El Buen Retiro"
       }
@@ -431,24 +449,6 @@
         "startAt": "2026-12-26T12:00:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50499715",
-        "slug": "entre-voces-y-marionetas-50499715",
-        "title": "Entre voces y marionetas",
-        "startAt": "2026-12-23T18:00:00+01:00",
-        "status": "expired",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
     {
@@ -546,34 +546,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6866962,
-          40.4187197
-        ]
-      },
-      "properties": {
-        "id": "evt-50477260",
-        "slug": "la-ratita-presumida-50477260",
-        "title": "La ratita presumida",
-        "startAt": "2026-12-23T12:30:00+01:00",
-        "status": "expired",
-        "venue": "Teatro de Títeres de El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.6840988,
           40.4192106
         ]
       },
       "properties": {
-        "id": "evt-50499646",
-        "slug": "las-1001-diosas-del-mundo-50499646",
-        "title": "Las 1001 Diosas del Mundo",
-        "startAt": "2026-12-22T18:30:00+01:00",
-        "status": "expired",
+        "id": "evt-50523701",
+        "slug": "lika-nono-garcia-aysu-cogur-and-pablo-hernandez-ramos-retiro-50523701",
+        "title": "LIKÀ: Nono García, Aysu Çöğür and Pablo Hernández Ramos - Retiro",
+        "startAt": "2027-01-29T19:00:00+01:00",
+        "status": "published",
         "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     },
@@ -677,10 +659,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50174253",
-        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174253",
+        "id": "evt-50174257",
+        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174257",
         "title": "Objetivo Biodiversidad: iniciación a la fotografía",
-        "startAt": "2027-02-04T16:00:00+01:00",
+        "startAt": "2027-03-19T16:00:00+01:00",
         "status": "published",
         "venue": "Jardines de El Buen Retiro"
       }
@@ -695,10 +677,10 @@
         ]
       },
       "properties": {
-        "id": "evt-50174257",
-        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174257",
+        "id": "evt-50174253",
+        "slug": "objetivo-biodiversidad-iniciacion-a-la-fotografia-50174253",
         "title": "Objetivo Biodiversidad: iniciación a la fotografía",
-        "startAt": "2027-03-19T16:00:00+01:00",
+        "startAt": "2027-02-04T16:00:00+01:00",
         "status": "published",
         "venue": "Jardines de El Buen Retiro"
       }
@@ -893,24 +875,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50500562",
-        "slug": "titeres-guillermo-50500562",
-        "title": "Títeres Guillermo",
-        "startAt": "2026-12-27T17:30:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
         "id": "evt-50140512",
         "slug": "ultramaro-psicoplasticismo-50140512",
         "title": "Ultramaro. Psicoplasticismo",
@@ -983,24 +947,6 @@
         ]
       },
       "properties": {
-        "id": "evt-50202482",
-        "slug": "visita-guiada-a-la-fuente-del-berro-50202482",
-        "title": "Visita guiada a la Fuente del Berro",
-        "startAt": "2026-12-23T10:30:00+01:00",
-        "status": "expired",
-        "venue": "Aula ambiental La Cabaña del Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.679318,
-          40.409123
-        ]
-      },
-      "properties": {
         "id": "evt-50149656",
         "slug": "yincana-navidena-50149656",
         "title": "Yincana Navideña",
@@ -1061,42 +1007,6 @@
         "startAt": "2027-01-04T11:30:00+01:00",
         "status": "published",
         "venue": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6861797800993257,
-          40.40943503279114
-        ]
-      },
-      "properties": {
-        "id": "evt-50346030",
-        "slug": "90-anos-de-la-declaracion-del-parque-del-retiro-como-bien-de-interes-cul",
-        "title": "90 años de la declaración del Parque del Retiro como Bien de Interés Cultural",
-        "startAt": "2027-01-13T10:00:00+01:00",
-        "status": "published",
-        "venue": "Centro de Información y Educación Ambiental El Retiro"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.6840988,
-          40.4192106
-        ]
-      },
-      "properties": {
-        "id": "evt-50523701",
-        "slug": "lika-nono-garcia-aysu-cogur-and-pablo-hernandez-ramos-retiro-50523701",
-        "title": "LIKÀ: Nono García, Aysu Çöğür and Pablo Hernández Ramos - Retiro",
-        "startAt": "2027-01-29T19:00:00+01:00",
-        "status": "published",
-        "venue": "Centro Cultural Casa de Vacas (Retiro)"
       }
     }
   ]
